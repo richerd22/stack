@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stack.cold.fyi/sitemap.xml

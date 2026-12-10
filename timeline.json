@@ -1,0 +1,422 @@
+[
+ {
+  "date": "1874",
+  "label": "Siemens cone loudspeaker patent",
+  "detail": "The first patent to describe a cone loudspeaker.",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1915-12-24",
+  "label": "First electric PA at a concert",
+  "detail": "Jensen and Pridham's Magnavox system, about 10 watts, amplifies a Christmas carol concert at San Francisco City Hall.",
+  "source_url": "https://www.prosoundweb.com/100-years-counting/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1921-03-04",
+  "label": "First amplified inaugural address",
+  "detail": "Bell Telephone wires the Capitol's east portico for Warren Harding; the speaker box is known as the Bellampliphone.",
+  "source_url": "https://www.ohiohistory.org/?p=18489",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1921-11-11",
+  "label": "A PA joined to the phone network",
+  "detail": "Harding's words at the Armistice Day ceremony at Arlington are carried by telephone wires to crowds in New York and San Francisco.",
+  "source_url": "https://www.ohiohistory.org/?p=18489",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1925",
+  "label": "The hornless cone loudspeaker",
+  "detail": "Rice and Kellogg of General Electric describe the direct-radiating cone speaker.",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1926",
+  "label": "Meikyoku Kissa Lion opens in Tokyo",
+  "detail": "The classical listening cafe opens in Shibuya. It was razed in the 1945 firebombing and reopened in 1950.",
+  "source_url": "https://www.smithsonianmag.com/travel/why-gen-z-is-trading-night-clubs-for-japanese-style-listening-bars-180988044/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1929",
+  "label": "The first jazz kissa",
+  "detail": "Blackbird opens near the University of Tokyo.",
+  "source_url": "https://www.nationalgeographic.com/culture/article/japanese-jazz-kissa-cafe",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1935",
+  "label": "The Shearer Horn",
+  "detail": "MGM builds its own two-way cinema loudspeaker after Western Electric fails to deliver one; it wins an Academy technical award the next year.",
+  "source_url": "https://www.audioheritage.org/html/profiles/lmco/shearer.htm",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1945",
+  "label": "Voice of the Theatre",
+  "detail": "Altec Lansing introduces the cinema speaker series that early rock sound companies later took on the road.",
+  "source_url": "https://www.theatrecrafts.com/bhc/equipment/altec-lansing-voice-of-the-theatre",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1950",
+  "label": "Hedley Jones's amplifier",
+  "detail": "Around 1950 Hedley Jones built a powerful amplifier with a three-band equalizer, and Tom Wong wired it to a turntable and speakers as Tom the Great Sebastian.",
+  "source_url": "https://99percentinvisible.org/episode/511-wickedest-sound/transcript/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1955",
+  "label": "Duke Vin starts Britain's first sound",
+  "detail": "Vincent Forbes bought a speaker and an amplifier and began playing Saturday night house parties in Ladbroke Grove.",
+  "source_url": "https://londonmuseum.org.uk/collections/v/object-1007386/duke-vin-first-uk-sound-system-operator",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1959",
+  "label": "Coxsone presses \"Easy Snapping\"",
+  "detail": "With US R&B records running short, Clement Dodd pressed and sold Theophilus Beckford's record; Studio One followed in 1962.",
+  "source_url": "https://99percentinvisible.org/episode/511-wickedest-sound/transcript/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1961",
+  "label": "Foldback at a Judy Garland show",
+  "detail": "McCune Audio sends a mix back to the stage at the San Francisco Civic Auditorium, described as one of the first recognized uses of foldback.",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1965",
+  "label": "Stereo comes to the discotheque",
+  "detail": "Alex Rosner builds stereo systems for two pavilions at the New York World's Fair, by his own account the first stereo disco systems. Reverb dates them to 1964.",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1965-08-15",
+  "label": "The Beatles at Shea Stadium",
+  "detail": "55,600 people and a vocals-only PA; the stadium sound trade is commonly dated from this show.",
+  "source_url": "https://www.mixonline.com/recording/music-production/beatles-shea-stadium-429036",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1967",
+  "label": "Crown DC300",
+  "detail": "A solid-state power amplifier from Elkhart, Indiana, credited with launching the era of the modern high-power amplifier.",
+  "source_url": "https://www.mixonline.com/technology/1967-crown-international-dc-300-power-amplifier-377968",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1967-08",
+  "label": "WEM's 1,000-watt PA at Windsor",
+  "detail": "Charlie Watkins runs 10 amplifiers and 20 loudspeakers at the National Jazz & Blues Festival; a breach-of-the-peace charge over the volume is dismissed.",
+  "source_url": "https://www.soundonsound.com/people/charlie-watkins",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1968",
+  "label": "Tubby's Home Town Hi-Fi",
+  "detail": "By 1968 Osbourne Ruddock, King Tubby, was operating his own sound system from Waterhouse.",
+  "source_url": "https://nlj.gov.jm/REGGAE%20EXHIBITION/King%20Tubby.htm",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1969",
+  "label": "The wedge",
+  "detail": "Bill Hanley is widely credited with the floor speaker angled up at the performer, from his work with Neil Young and Buffalo Springfield.",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1969-08",
+  "label": "Woodstock",
+  "detail": "Bill Hanley's system, designed for 200,000 people and about 10,000 watts, plays to 400,000 or more.",
+  "source_url": "https://www.shure.com/es-LATAM/articulos/the-history-of-the-sound-at-woodstock",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1970-02-14",
+  "label": "First Loft party",
+  "detail": "David Mancuso holds the first Loft party in New York. Tweeter arrays over the dancefloor follow about a year later.",
+  "source_url": "https://reverb.com/news/the-disco-soundsystems-that-birthed-modern-dance-music",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1971",
+  "label": "Clair hangs a PA for Elvis Presley",
+  "detail": "Clair hangs a two-way, 360-degree mono cluster on an aluminum frame for Elvis Presley's shows.",
+  "source_url": "https://fohonline.com/?p=381315",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1971",
+  "label": "Tony Andrews at the first Glastonbury",
+  "detail": "Andrews, aged 22, works the first Glastonbury and his amplifiers fail. He co-founds Turbosound in 1978.",
+  "source_url": "https://www.prosoundweb.com/evolving-sonic-landscape-funktion-one-co-founder-tony-andrews-on-the-history-influence-of-sound-systems-at-glastonbury-festival/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1973",
+  "label": "Sound systems join Notting Hill Carnival",
+  "detail": "Leslie Palmer invited static sound systems in as the carnival's fifth discipline.",
+  "source_url": "https://nhcarnival.org/?p=152",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1973-08-11",
+  "label": "The Sedgwick Avenue party",
+  "detail": "Cindy Campbell's back-to-school party at 1520 Sedgwick Avenue in the Bronx, with her brother Kool Herc playing through two six-foot speakers.",
+  "source_url": "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1974-03-23",
+  "label": "The Wall of Sound debuts",
+  "detail": "The Grateful Dead's system of more than 600 speakers first plays at the Cow Palace; it is retired that October and the band stops touring for 18 months.",
+  "source_url": "https://mcintoshlabs.com/about/news/mcintosh-and-the-grateful-deads-wall-of-sound",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1974-04-06",
+  "label": "California Jam",
+  "detail": "Tycobrahe's 54,000-watt system plays to more than 200,000 people at Ontario Motor Speedway.",
+  "source_url": "https://www.prosoundweb.com/history-files-tycobrahe-sound-company-and-the-california-jam/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1976-05-31",
+  "label": "The Who at Charlton",
+  "detail": "The Who play The Valley in London. Louder gives 126 dB at 100 feet; Guinness's 2025 feature gives 120 dBA at 50 m in its text and 126 in its list.",
+  "source_url": "https://www.guinnessworldrecords.com/news/2025/4/the-drummer-louder-than-a-jet-engine-musicians-who-reached-peak-decibel-levels",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1978",
+  "label": "Paradise Garage opens",
+  "detail": "The New York club officially opens on Valentine's Day weekend with a Richard Long and Associates system. It closed in 1987.",
+  "source_url": "https://reverb.com/news/the-disco-soundsystems-that-birthed-modern-dance-music",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1983",
+  "label": "UREI 1620 released",
+  "detail": "The rotary mixer based on the Bozak circuit comes out. RBMA's mixer history calls it the de facto standard for house DJs.",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1984",
+  "label": "C.HEIL.TEA founded",
+  "detail": "Christian Heil founds the company that becomes L-Acoustics.",
+  "source_url": "https://www.popsci.com/gear/l-acoustics-concert-sound-concepts-line-array-history-hyriss-immersive-audio-launch",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1985",
+  "label": "El Rey de Rocha founded",
+  "detail": "The picó began in Rocha, Arjona, and moved to Cartagena the next year.",
+  "source_url": "https://sonic-street-technologies.com/the-super-picos-of-cartagena/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1985",
+  "label": "A stage with no wedges",
+  "detail": "Mix dates Marty Garcia's Ear Monitors to 1985 and calls Todd Rundgren's Utopia tour that year the first wedgeless stage with every band member on them.",
+  "source_url": "https://www.mixonline.com/technology/1985-future-sonics-ear-monitors-first-ear-monitoring-system-383726",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1987",
+  "label": "Yamaha DMP7",
+  "detail": "Yamaha releases what its history page calls its first digital mixer; a Yamaha training page gives the fully digital DMP7D of 1991 that title.",
+  "source_url": "https://usa.yamaha.com/products/contents/proaudio/about/history/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1988",
+  "label": "Wave field synthesis introduced",
+  "detail": "A.J. Berkhout introduces the concept at Delft University of Technology.",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/d_de_vries_mm_boone_wave_field_synthesis_and_analysis_the_state_of_the_art.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1992",
+  "label": "Funktion-One founded",
+  "detail": "Tony Andrews and John Newsham leave Turbosound and start Funktion-One in Dorking, Surrey.",
+  "source_url": "https://www.prosoundweb.com/evolving-sonic-landscape-funktion-one-co-founder-tony-andrews-on-the-history-influence-of-sound-systems-at-glastonbury-festival/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1992",
+  "label": "V-DOSC and the Heil-Urban paper",
+  "detail": "Heil and Urban present their line-source paper at the AES convention in Vienna; V-DOSC is introduced the same year.",
+  "source_url": "https://www.popsci.com/gear/l-acoustics-concert-sound-concepts-line-array-history-hyriss-immersive-audio-launch",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1992-05-22",
+  "label": "Castlemorton Common",
+  "detail": "A stopped travelers' convoy ended up on a Worcestershire common, where several free party rigs played for a week to a crowd put at 20,000 to 30,000.",
+  "source_url": "https://ra.co/news/77299",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1994",
+  "label": "\"Repetitive beats\" enters the statute book",
+  "detail": "Section 63 of the Criminal Justice and Public Order Act let police direct people to leave open-air gatherings of 100 or more with amplified music at night.",
+  "source_url": "https://legislation.gov.uk/ukpga/1994/33/section/63/enacted",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1995",
+  "label": "Meyer MSL-4",
+  "detail": "Meyer Sound's first self-powered, high-level sound reinforcement loudspeaker, by the maker's date.",
+  "source_url": "https://meyersound.com/about/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1997-03-26",
+  "label": "Jamaica's Noise Abatement Act",
+  "detail": "The Act restricts sound audible beyond 100 meters and ends entertainment near dwellings at 2 a.m.",
+  "source_url": "https://laws.moj.gov.jm/library/statute/the-noise-abatement-act/download",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1998",
+  "label": "NIOSH sets 85 dBA",
+  "detail": "NIOSH's revised criteria recommend 85 dBA as an eight-hour time-weighted average with a 3 dB exchange rate.",
+  "source_url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1999",
+  "label": "fabric opens with a vibrating floor",
+  "detail": "Room 1 opens in London with Bodysonic transducers under the dancefloor and a quadraphonic speaker layout.",
+  "source_url": "https://mixmag.net/read/fabric-upgrades-vibrating-room-1-dancefloor-first-time-in-25-years-1999-opening-news",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2001-09",
+  "label": "Wavefront Sculpture Technology paper",
+  "detail": "Urban, Heil and Bauman set out the conditions for a stack of boxes to act as one line source (AES paper 5488).",
+  "source_url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006",
+  "label": "Audinate spun out",
+  "detail": "The research institute NICTA spins out Audinate to commercialize its Dante audio networking.",
+  "source_url": "https://www.audinate.com/about/history",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006",
+  "label": "Eminent Technology rotary woofer",
+  "detail": "Eminent Technology says it introduced the world's first rotary woofer, the TRW-17 (maker's claim).",
+  "source_url": "https://eminent-tech.com/history/eminenthistory.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006-05-12",
+  "label": "Meyer Constellation launches",
+  "detail": "An active acoustics system that changes a room's apparent reverberation, launched at Zellerbach Hall.",
+  "source_url": "https://meyersound.com/about/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2013-07-18",
+  "label": "Despacio debuts in Manchester",
+  "detail": "Seven 11-foot stacks on McIntosh amplifiers surround the audience for three vinyl-only nights at New Century Hall.",
+  "source_url": "https://www.mcintoshlabs.com/about/news/Despacio-Powered-by-McIntosh",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-04-11",
+  "label": "Minneapolis earplug ordinance",
+  "detail": "The city council passes an ordinance on free earplugs at bars and clubs with live music, effective April 19 and covering about 185 venues.",
+  "source_url": "https://www.mprnews.org/story/2014/04/11/free-earplugs-minneapolis",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015",
+  "label": "L-ISA introduced",
+  "detail": "L-Acoustics' object-based live sound system.",
+  "source_url": "https://www.avnetwork.com/news/scn-hall-of-fame-2025-christian-heil",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-08-07",
+  "label": "France lowers its limit",
+  "detail": "Decree 2017-1244 cuts the limit from 105 dB(A) to 102 dB(A) and adds 118 dB(C), each over 15 minutes.",
+  "source_url": "https://www.banquedesterritoires.fr/les-lieux-de-musiques-amplifiees-et-les-festivals-vont-devoir-baisser-dun-ton",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-07-24",
+  "label": "Agent of change enters English planning policy",
+  "detail": "The principle is written into the National Planning Policy Framework as paragraph 182.",
+  "source_url": "https://www.musicvenuetrust.com/?p=5028",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-07-13",
+  "label": "US wireless mics leave 600 MHz",
+  "detail": "Wireless microphones have to be out of 617-652 MHz and 663-698 MHz.",
+  "source_url": "https://www.fcc.gov/node/228899",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-08-21",
+  "label": "Clair Global acquires Eighth Day Sound",
+  "detail": "One of a run of purchases that also took in Showco (2000), Britannia Row (2017), Sound Image (2023) and four companies in 2025.",
+  "source_url": "https://www.prosoundweb.com/clair-global-announces-acquisition-of-eighth-day-sound/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-03-02",
+  "label": "WHO venue standard",
+  "detail": "The WHO publishes its Global standard for safe listening venues and events, recommending a maximum average of 100 decibels.",
+  "source_url": "https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-09-06",
+  "label": "Pará recognizes aparelhagens",
+  "detail": "The state's Legislative Assembly approved a bill declaring aparelhagens intangible cultural heritage.",
+  "source_url": "https://diariodopara.com.br/para/aparelhagens-agora-sao-patrimonio-cultural-imaterial-do-para",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-07-24",
+  "label": "Sphere Immersive Sound announced",
+  "detail": "Sphere Entertainment announces a HOLOPLOT system of 167,000 individually amplified drivers (official figure).",
+  "source_url": "https://www.nasdaq.com/press-release/sphere-entertainment-unveils-the-most-advanced-concert-grade-audio-system-in-the",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-10-18",
+  "label": "Berghain's main-room system replaced",
+  "detail": "Mixmag reports that Funktion-One has replaced the main-room system after 18 years.",
+  "source_url": "https://mixmag.net/read/berghain-updates-soundsystem-funktion-one-news",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-02-15",
+  "label": "FCC adopts WMAS rules",
+  "detail": "The FCC adopts rules for Wireless Multichannel Audio Systems; they take effect November 18, 2024.",
+  "source_url": "https://www.mixonline.com/news/fcc-allows-wmas-improving-wireless-mic-use",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-08",
+  "label": "East Java caps sound horeg",
+  "detail": "The provincial government set limits of 120 dB for sound systems and 85 dB for mobile units in parades.",
+  "source_url": "https://www.dawn.com/news/1936883",
+  "era": "2000-now"
+ }
+]

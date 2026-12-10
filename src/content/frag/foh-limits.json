@@ -1,0 +1,250 @@
+[
+ {
+  "place": "World (WHO)",
+  "limit": "100 dB(A) 15-minute average; 140 dB(C) peak suggested alongside",
+  "how": "LAeq,15 min moving average at a reference position at about audience head height; LCpeak for momentary levels",
+  "law": "WHO Global standard for safe listening venues and events (recommendation)",
+  "year": "2022",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf"
+ },
+ {
+  "place": "World (WHO), children's events",
+  "limit": "94 dB(A) 15-minute average at most; 90 or lower preferred for young children; 120 dB(C) peak",
+  "how": "LAeq,15 min at a reference position, as the main WHO limit",
+  "law": "WHO Global standard for safe listening venues and events (recommendation)",
+  "year": "2022",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf"
+ },
+ {
+  "place": "Switzerland, tier 1",
+  "limit": "Up to 93 dB(A) hourly average with no notification",
+  "how": "LAeq over any 60 minutes at the loudest audience spot, ear height, A-weighted",
+  "law": "V-NISSG (law)",
+  "year": "",
+  "source_url": "https://www.zh.ch/de/umwelt-tiere/laerm-schall/schall-laser.html"
+ },
+ {
+  "place": "Switzerland, tier 2",
+  "limit": "Up to 96 dB(A) hourly average; above 93 the event is reported 14 days ahead, with free earplugs, warning notices and monitoring",
+  "how": "LAeq over any 60 minutes at the loudest audience spot, ear height, A-weighted",
+  "law": "V-NISSG (law)",
+  "year": "",
+  "source_url": "https://www.bag.admin.ch/de/schall-anforderungen-v-nissg"
+ },
+ {
+  "place": "Switzerland, top tier",
+  "limit": "100 dB(A) hourly average; never above 125 dB(A) maximum",
+  "how": "LAeq over any 60 minutes at the loudest audience spot, ear height; LAFmax for the maximum; above 96 dB(A) and over 3 hours, LAeq,5min recorded and kept 6 months",
+  "law": "V-NISSG (law)",
+  "year": "",
+  "source_url": "https://www.bag.admin.ch/de/schall-anforderungen-v-nissg"
+ },
+ {
+  "place": "Switzerland, events only for under-16s",
+  "limit": "93 dB hourly average (amplified events aimed only at under-16s)",
+  "how": "Hourly level, as the other Swiss tiers",
+  "law": "V-NISSG, as summarized by Canton Zurich (law)",
+  "year": "",
+  "source_url": "https://www.zh.ch/de/umwelt-tiere/laerm-schall/schall-laser.html"
+ },
+ {
+  "place": "France",
+  "limit": "102 dB(A) and 118 dB(C), each over 15 minutes",
+  "how": "15-minute average at any place open to the public; continuous recording and display above 300 capacity, nightclubs excepted",
+  "law": "Decree 2017-1244 of August 7, 2017 (law)",
+  "year": "2017",
+  "source_url": "https://www.banquedesterritoires.fr/les-lieux-de-musiques-amplifiees-et-les-festivals-vont-devoir-baisser-dun-ton"
+ },
+ {
+  "place": "France, activities for children up to age 6",
+  "limit": "94 dB(A) and 104 dB(C) over 15 minutes",
+  "how": "15-minute average",
+  "law": "Decree 2017-1244 of August 7, 2017 (law)",
+  "year": "2017",
+  "source_url": "https://www.banquedesterritoires.fr/les-lieux-de-musiques-amplifiees-et-les-festivals-vont-devoir-baisser-dun-ton"
+ },
+ {
+  "place": "Belgium - Flanders, category 1",
+  "limit": "Up to 85 dB(A) 15-minute average: no formalities",
+  "how": "LAeq,15min",
+  "law": "VLAREM II (law)",
+  "year": "",
+  "source_url": "https://publicaties.vlaanderen.be/view-file/59162"
+ },
+ {
+  "place": "Belgium - Flanders, category 2",
+  "limit": "Above 85, up to 95 dB(A) 15-minute average",
+  "how": "LAeq,15min; measured through the whole event or held by a limiter, level visible to the operator, maximum posted",
+  "law": "VLAREM II (law)",
+  "year": "",
+  "source_url": "https://publicaties.vlaanderen.be/view-file/59162"
+ },
+ {
+  "place": "Belgium - Flanders, category 3",
+  "limit": "Above 95, up to 100 dB(A) hourly average",
+  "how": "LAeq,60min; permission from the municipality, level recorded unless a limiter is fitted, free earplugs",
+  "law": "VLAREM II (law)",
+  "year": "",
+  "source_url": "https://publicaties.vlaanderen.be/view-file/59162"
+ },
+ {
+  "place": "Netherlands",
+  "limit": "103 dB(A) 15-minute average",
+  "how": "Average per 15 minutes; assumes visitors wear earplugs that take off 15 dB",
+  "law": "Covenant on preventing hearing damage from amplified music (voluntary; first agreements 2014, 103 dB set 2018, fourth version signed December 6, 2023)",
+  "year": "2018",
+  "source_url": "https://nos.nl/nieuwsuur/artikel/2321925-maximaal-veilig-geluidsniveau-bij-concerten-blijkt-alleen-veilig-met-oordoppen"
+ },
+ {
+  "place": "Netherlands, children's events (public health advice)",
+  "limit": "88 dB(A) 15-minute average",
+  "how": "LAeq,15 min",
+  "law": "GGD public health factsheet (advice, not the covenant)",
+  "year": "2025",
+  "source_url": "https://veiligheidsregiogroningen.nl/app/uploads/2026/02/Factsheet_Gehoorschadepreventie_bij_evenementen.pdf"
+ },
+ {
+  "place": "Germany",
+  "limit": "99 dB 30-minute average and 135 dB peak, for venues running between 95 and 99 dB; information to the audience from 85 dB",
+  "how": "Half-hour average at the loudest spot open to the public; level shown to the sound operator",
+  "law": "DIN 15905-5 (industry standard, not a statute), as described by the City of Hamburg",
+  "year": "",
+  "source_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/verbraucherschutz/gesundheit-umwelt/laerm/freizeitlaerm-88328"
+ },
+ {
+  "place": "Norway",
+  "limit": "99 dB(A) 30-minute average; 130 dB(C) peak; warning threshold 92 dB",
+  "how": "LAeq,30min across the whole audience area; LCpeak",
+  "law": "Helsedirektoratet guide Musikkanlegg og helse (national guidance)",
+  "year": "2011",
+  "source_url": "https://www.helsebiblioteket.no/innhold/nasjonale-veiledere/musikkanlegg"
+ },
+ {
+  "place": "Norway, neighbors (up to 6 event days a year)",
+  "limit": "Day 80 dB under 2 hours, 75 dB over; evening 75 / 70 dB; night maximum 55 dB",
+  "how": "LAeq,30min free field outside noise-sensitive buildings; LAFmax at night",
+  "law": "Helsedirektoratet guide Musikkanlegg og helse (national guidance)",
+  "year": "2011",
+  "source_url": "https://www.helsebiblioteket.no/innhold/nasjonale-veiledere/musikkanlegg"
+ },
+ {
+  "place": "Sweden, no children under 13 admitted",
+  "limit": "100 dB(A) average; 115 dB(A) maximum",
+  "how": "LAeq,T and LAFmax",
+  "law": "FoHMFS 2014:15 (guideline values under the Environmental Code)",
+  "year": "2014",
+  "source_url": "https://www.folkhalsomyndigheten.se/contentassets/af078ffb8b8c41e5ad7c35de0e20420d/fohmfs-2014-15.pdf"
+ },
+ {
+  "place": "Sweden, children and adults admitted",
+  "limit": "97 dB(A) average; 110 dB(A) maximum",
+  "how": "LAeq,T and LAFmax",
+  "law": "FoHMFS 2014:15 (guideline values under the Environmental Code)",
+  "year": "2014",
+  "source_url": "https://www.folkhalsomyndigheten.se/contentassets/af078ffb8b8c41e5ad7c35de0e20420d/fohmfs-2014-15.pdf"
+ },
+ {
+  "place": "Austria",
+  "limit": "Audience kept back from loudspeakers where the level there exceeds 100 dB(A)",
+  "how": "LAeq",
+  "law": "Laermschutzrichtlinie fuer Veranstaltungen (guideline), as summarized by Wiggins and Liston",
+  "year": "2011",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/8._liston_k.pdf"
+ },
+ {
+  "place": "UK, audiences",
+  "limit": "No legal limit; 107 dB(A) event average and 140 dB(C) peak recommended",
+  "how": "LAeq over the whole event, anywhere in the audience",
+  "law": "HSE event safety guidance (guidance)",
+  "year": "",
+  "source_url": "https://www.hse.gov.uk/event-safety/noise.htm"
+ },
+ {
+  "place": "Great Britain, workers",
+  "limit": "80 and 85 dB(A) action values; 87 dB(A) limit",
+  "how": "Daily or weekly personal exposure, at the ear with hearing protection counted",
+  "law": "Control of Noise at Work Regulations 2005 (law)",
+  "year": "2005",
+  "source_url": "https://hse.gov.uk/noise/regulations.htm"
+ },
+ {
+  "place": "Ireland, workers",
+  "limit": "80 / 85 / 87 dB(A); peaks 135 / 137 / 140 dB(C)",
+  "how": "Daily or weekly personal exposure",
+  "law": "HSA guide The Noise of Music (regulator guidance to the law)",
+  "year": "2009",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ },
+ {
+  "place": "UK off-site, urban stadiums or arenas, 1 to 3 concert days a year",
+  "limit": "75 dB(A) Music Noise Level",
+  "how": "15-minute period, 1 m from the facade of noise-sensitive premises, 09:00-23:00",
+  "law": "Noise Council Code of Practice on Environmental Noise Control at Concerts (guidance used in licensing)",
+  "year": "",
+  "source_url": "https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf"
+ },
+ {
+  "place": "UK off-site, other urban and rural venues, 1 to 3 days",
+  "limit": "65 dB(A) Music Noise Level",
+  "how": "15-minute period, 1 m from the facade of noise-sensitive premises, 09:00-23:00",
+  "law": "Noise Council Code of Practice on Environmental Noise Control at Concerts (guidance used in licensing)",
+  "year": "",
+  "source_url": "https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf"
+ },
+ {
+  "place": "UK off-site, any venue, 4 to 12 days",
+  "limit": "No more than 15 dB(A) above background",
+  "how": "15-minute period, 1 m from the facade of noise-sensitive premises, 09:00-23:00",
+  "law": "Noise Council Code of Practice on Environmental Noise Control at Concerts (guidance used in licensing)",
+  "year": "",
+  "source_url": "https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf"
+ },
+ {
+  "place": "UK off-site, after 23:00",
+  "limit": "Not audible indoors with windows open",
+  "how": "Inside noise-sensitive premises; bass note: 70 dB in the 63 or 125 Hz octave band satisfactory, 80 dB or more a significant disturbance",
+  "law": "Noise Council Code of Practice on Environmental Noise Control at Concerts (guidance used in licensing)",
+  "year": "",
+  "source_url": "https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf"
+ },
+ {
+  "place": "USA, workers (recommended)",
+  "limit": "85 dB(A) 8-hour average; 100 dB(A) for 15 minutes",
+  "how": "Personal dose, time-weighted average, 3 dB exchange rate",
+  "law": "NIOSH recommended exposure limit, Pub. 98-126 (recommendation)",
+  "year": "1998",
+  "source_url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf"
+ },
+ {
+  "place": "USA, workers (enforceable)",
+  "limit": "90 dB(A) 8-hour average",
+  "how": "Personal dose, 5 dB exchange rate",
+  "law": "OSHA permissible exposure limit, as described by NIOSH (law)",
+  "year": "",
+  "source_url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf"
+ },
+ {
+  "place": "Minneapolis, USA",
+  "limit": "No dB limit; free earplugs at bars, clubs and performance venues with live music",
+  "how": "",
+  "law": "City ordinance passed April 11, 2014, effective April 19, a condition of the liquor license",
+  "year": "2014",
+  "source_url": "https://www.mprnews.org/story/2014/04/11/free-earplugs-minneapolis"
+ },
+ {
+  "place": "San Francisco, USA",
+  "limit": "No dB limit; earplugs must be available in venues above a certain size",
+  "how": "",
+  "law": "City requirement, as reported in the Bulletin of the WHO",
+  "year": "2002",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7265940"
+ },
+ {
+  "place": "Jamaica",
+  "limit": "No dB limit; sound must not carry beyond 100 m from its source where it could reasonably annoy people nearby; entertainment near homes, hotels or guest houses ends by 2 a.m.",
+  "how": "Audibility at 100 m from the source",
+  "law": "Noise Abatement Act (law)",
+  "year": "1997",
+  "source_url": "https://laws.moj.gov.jm/library/statute/the-noise-abatement-act/download"
+ }
+]

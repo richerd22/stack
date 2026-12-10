@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How loud is a concert in decibels?",
+  "a": "A WHO Bulletin paper says people at concerts, nightclubs and bars are exposed to levels that regularly exceed a continuous equivalent level of 100 dB. A trial at an Amsterdam outdoor festival, published in 2016, measured a time-averaged 100 dBA over four and a half hours. The WHO's 2022 venue standard recommends an average of no more than 100 dB over 15 minutes.",
+  "section": "loudness"
+ },
+ {
+  "q": "What does a front of house engineer do, and how is that different from a monitor engineer?",
+  "a": "The front of house engineer mixes what the audience hears, from the mixing position out in the room; touring systems engineer Brendan Hines puts their focus on the console, the mix and how the system is tuned. The monitor engineer mixes what the performers hear on stage.",
+  "section": "desk"
+ },
+ {
+  "q": "Why do singers wear earpieces on stage?",
+  "a": "The earpieces are in-ear monitors, which carry the performer's own mix in place of floor wedges. Mix magazine lists the reasons they caught on as less freight, cleaner stages, lower volume on stage and better monitor mixes.",
+  "section": "desk"
+ },
+ {
+  "q": "What causes microphone feedback?",
+  "a": "Feedback happens when sound entering a microphone comes out of a loudspeaker, is picked up by the microphone again and goes round the loop until it rings. Shure says each doubling of open microphones cuts the system's overall gain by 3 dB, and automatic feedback reducers find and cut the frequencies that are feeding back.",
+  "section": "desk"
+ },
+ {
+  "q": "Is there a legal decibel limit for concerts?",
+  "a": "It depends on the country, and most have none for audiences. A December 2018 scan found 18 legal instruments worldwide, 12 of them in Europe; France sets 102 dB(A) and 118 dB(C) over 15 minutes by decree, and Switzerland caps the hourly level at 100 dB(A). The UK's safety regulator says there is no specific legislation for audiences and recommends an event average of no more than 107 dB(A).",
+  "section": "rules"
+ },
+ {
+  "q": "Do earplugs work at concerts?",
+  "a": "In a randomized trial of 51 people at an Amsterdam festival averaging 100 dBA, 8% of the earplug group had a temporary hearing threshold shift against 42% of the unprotected group. Tinnitus afterward was reported by 12% of the earplug group and 40% of the others.",
+  "section": "loudness"
+ },
+ {
+  "q": "What was the loudest concert ever, and did Guinness stop the record?",
+  "a": "The claims were not measured the same way and the accounts conflict: The Who's 1976 Charlton show is given as 126 dB at 100 feet, as 126 dB with no distance, or as 120 dBA at 50 m. Press reports say Guinness removed the loudest band record so as not to encourage hearing damage, but disagree on when, and Guinness's own 2025 feature still lists a loudest band entry, Manowar's 139 dBA soundcheck in 2008.",
+  "section": "loudness"
+ },
+ {
+  "q": "Why did 600 MHz wireless microphones become illegal in the US, and what is WMAS?",
+  "a": "After an incentive auction completed in April 2017 reassigned the 600 MHz band, wireless microphones had to leave 617-652 MHz and 663-698 MHz by July 13, 2020. WMAS, which the FCC adopted rules for in February 2024, is a wideband digital system that carries many microphone and in-ear channels in one block up to 6 MHz wide in the TV bands.",
+  "section": "desk"
+ }
+]

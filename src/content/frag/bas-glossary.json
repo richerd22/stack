@@ -1,0 +1,122 @@
+[
+ {
+  "term": "PA (public address)",
+  "definition": "Gear that amplifies a source and spreads it to a larger audience. Also called a sound reinforcement system.",
+  "section": "basics",
+  "source_url": "https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html"
+ },
+ {
+  "term": "Signal chain",
+  "definition": "The order sound travels through a system: microphone or player, console, processing, amplifier, loudspeaker.",
+  "section": "basics",
+  "source_url": "https://www.thomann.co.uk/onlineexpert_page_choosing_a_pa_system_sound_sources_signal_paths.html"
+ },
+ {
+  "term": "Mixing console",
+  "definition": "The mixer, board or desk: every source gets a channel with level and tone controls, and the channels are blended.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "DI box",
+  "definition": "Takes an instrument cable in and gives the mixer a signal on an XLR connector.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Power amplifier",
+  "definition": "Raises the mixer's small signal enough to drive a loudspeaker.",
+  "section": "basics",
+  "source_url": "https://www.thomann.co.uk/onlineexpert_page_choosing_a_pa_system_sound_sources_signal_paths.html"
+ },
+ {
+  "term": "Passive speaker",
+  "definition": "A loudspeaker with no amplifier inside; it needs an external one.",
+  "section": "basics",
+  "source_url": "https://andertons.co.uk/pa-system-guide"
+ },
+ {
+  "term": "Powered speaker",
+  "definition": "A loudspeaker with its amplifier built in. Also called active.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Crossover",
+  "definition": "Splits one signal into frequency bands so each driver gets only the range it is built for.",
+  "section": "basics",
+  "source_url": "https://andertons.co.uk/pa-system-guide"
+ },
+ {
+  "term": "Bi-amp / tri-amp",
+  "definition": "Separate amplifiers for each band after the crossover. Woodstock's cabinets were tri-amped in 1969.",
+  "section": "basics",
+  "source_url": "https://www.cepro.com/news/mcintosh_recalls_woodstock_festivals_50th_anniversary/11088/"
+ },
+ {
+  "term": "Equalizer (EQ)",
+  "definition": "Boosts or cuts chosen frequency bands.",
+  "section": "basics",
+  "source_url": "https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html"
+ },
+ {
+  "term": "Compressor",
+  "definition": "Evens out changes in volume.",
+  "section": "basics",
+  "source_url": "https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html"
+ },
+ {
+  "term": "Limiter",
+  "definition": "A ceiling on signal level that protects amplifiers and speakers. Woodstock ran four LA-2A limiters ahead of its power amps.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/es-LATAM/articulos/the-history-of-the-sound-at-woodstock"
+ },
+ {
+  "term": "DSP",
+  "definition": "Digital signal processing, often inside the amplifier, used to fit the output to the speakers and the room.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Mains",
+  "definition": "The main loudspeakers facing the audience, usually either side of the stage.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Monitor (wedge)",
+  "definition": "A speaker pointed at the performers so they can hear themselves; the wedge is the floor version.",
+  "section": "basics",
+  "source_url": "https://reverb.com/news/charlie-watkins-wem-pa-and-the-rise-of-festival-sound"
+ },
+ {
+  "term": "Delay tower",
+  "definition": "Speakers set far out in the audience and fed a delayed signal so they line up with sound arriving from the stage.",
+  "section": "basics",
+  "source_url": "https://www.prosoundweb.com/history-files-tycobrahe-sound-company-and-the-california-jam/"
+ },
+ {
+  "term": "Slave amp",
+  "definition": "Charlie Watkins' name for a WEM transistor amplifier built to be added to other amplifiers, so one PA could grow by stacking more of them.",
+  "section": "history",
+  "source_url": "https://www.soundonsound.com/people/charlie-watkins"
+ },
+ {
+  "term": "Ground stack",
+  "definition": "Speakers piled up from the floor: bass cabinets at the bottom, mids and highs on top, sometimes on scaffolding.",
+  "section": "history",
+  "source_url": "https://www.prosoundweb.com/modern-pioneers-the-history-of-pa-part-2/3/"
+ },
+ {
+  "term": "Flown PA",
+  "definition": "Speakers hung in the air from a frame or grid above the audience.",
+  "section": "history",
+  "source_url": "https://fohonline.com/?p=381315"
+ },
+ {
+  "term": "Quadraphonic",
+  "definition": "Four speaker groups around the audience with sound moved between them, as Pink Floyd did with the Azimuth Co-ordinator.",
+  "section": "history",
+  "source_url": "https://collections.vam.ac.uk/item/O76817/sound-equipment-azimuth-azimuth-co-ordinator/"
+ }
+]

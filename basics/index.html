@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What a sound system is | The Stack</title><meta name="description" content="A sound system does three things in a row: it turns sound into an electrical signal, makes that signal bigger, and turns it back into sound pointed at people. Bell engineers described it that way in 1923, and a stadium rig still works that way with more boxes at every step. Most tours do not own tho"><link rel="canonical" href="https://stack.cold.fyi/basics/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0a0b"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="What a sound system is | The Stack"><meta property="og:description" content="A sound system does three things in a row: it turns sound into an electrical signal, makes that signal bigger, and turns it back into sound pointed at people. Bell engineers described it that way in 1923, and a stadium rig still works that way with more boxes at every step. Most tours do not own tho"><meta property="og:url" content="https://stack.cold.fyi/basics/">
+<meta property="og:image" content="https://stack.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-stencil-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('stack-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What a sound system is", "description": "A sound system does three things in a row: it turns sound into an electrical signal, makes that signal bigger, and turns it back into sound pointed at people. Bell engineers described it that way in 1923, and a stadium rig still works that way with more boxes at every step. Most tours do not own tho", "url": "https://stack.cold.fyi/basics/", "inLanguage": "en", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://stack.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Stack: how sound systems work", "url": "https://stack.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Stack", "item": "https://stack.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "What a sound system is", "item": "https://stack.cold.fyi/basics/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a PA system and how does it work?", "acceptedAnswer": {"@type": "Answer", "text": "A PA, or public address system, turns sound into an electrical signal, amplifies it and turns it back into sound aimed at an audience. The chain runs from microphone or player to mixing console, processing, power amplifier and loudspeaker, and it is the same in principle for one speaker or a stadium."}}, {"@type": "Question", "name": "What is the difference between active and passive speakers?", "acceptedAnswer": {"@type": "Answer", "text": "An active, or powered, speaker has its amplifier built in and needs mains power at every box. A passive speaker has no amplifier inside, is lighter, and one external amplifier can run several of them."}}, {"@type": "Question", "name": "What does a crossover do in a speaker system?", "acceptedAnswer": {"@type": "Answer", "text": "A crossover divides one signal into frequency bands and sends each to the driver built for it: highs to tweeters, mids to woofers, lows to subwoofers. Bill Hanley's Woodstock cabinets in 1969 were crossed over at 50 Hz and 8 kHz."}}, {"@type": "Question", "name": "Which sound companies has Clair Global bought?", "acceptedAnswer": {"@type": "Answer", "text": "Showco in 2000, Britannia Row Productions in 2017, Eighth Day Sound in 2020 and Sound Image in 2023, followed in 2025 by LD Systems, Ampco Flashlight Group, Wichie Sound and Clearwing. Most kept their own names as brands within the group."}}]}</script><style>@font-face{font-family:'Big Shoulders Stencil';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/big-shoulders-stencil-latin-900-normal.woff2) format('woff2')}@font-face{font-family:'Big Shoulders Stencil';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-stencil-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Stack: flight-case black, stencil lettering, a VU-meter amber. The hub's instrument is a four-way stack you can sweep. */
+:root{
+  color-scheme:dark;
+  --bg:#0a0a0b; --paper:#141416; --paper2:#1e1e21; --ink:#f1ece2; --muted:#9d988e; --line:rgba(241,236,226,.13); --beam:#ffb000; --beam-ink:#170f00; --red:#ff4a3a; --blue:#5fe08a; --link:#ffb000; --hl:#3a2a00; --case:#060607; --case2:#111113; --etch:#b3ad9f; --glow:rgba(255,176,0,.28);
+  --f-display:"Big Shoulders Stencil","Oswald","Arial Narrow",Impact,sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#f1ede4; --paper:#faf7f0; --paper2:#e3ddcf; --ink:#141312; --muted:#625c52; --line:rgba(20,19,18,.16); --beam:#0b6b45; --beam-ink:#ffffff; --red:#c0391b; --blue:#a35a00; --link:#0a5a3a; --hl:#f3dc8a; --glow:rgba(11,107,69,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#f1ede4; --paper:#faf7f0; --paper2:#e3ddcf; --ink:#141312; --muted:#625c52; --line:rgba(20,19,18,.16); --beam:#0b6b45; --beam-ink:#ffffff; --red:#c0391b; --blue:#a35a00; --link:#0a5a3a; --hl:#f3dc8a; --glow:rgba(11,107,69,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.9rem,9.4vw,7rem)/.98 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);text-shadow:0 0 28px var(--glow);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.rig{max-width:37rem;width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:1rem;align-items:stretch}
+.boxes{min-height:clamp(17rem,34vw,25rem);display:flex;flex-direction:column;gap:5px;background:#050506;padding:7px;border-radius:5px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.box{position:relative;background:#19191c;border:1px solid #2c2c31;border-radius:3px;display:flex;align-items:center;justify-content:center;gap:9%;padding:.5rem;transition:border-color .12s,box-shadow .12s}
+.box::before,.box::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#3a3a40;top:5px}.box::before{left:5px}.box::after{right:5px}
+.box i{display:block;border-radius:50%;aspect-ratio:1;background:radial-gradient(circle,#0a0a0b 0 22%,#232327 23% 58%,#0e0e10 59% 66%,#2a2a2f 67%);transition:box-shadow .12s}
+.box span{position:absolute;left:7px;bottom:4px;font:800 .7rem/1 var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:#6b6b72}
+.b-hi{flex:1.1}.b-hi i{width:24%;border-radius:4px;aspect-ratio:2.6;background:linear-gradient(#0a0a0b,#26262b 45%,#0a0a0b)}
+.b-mid{flex:1.6}.b-mid i{width:30%}.b-low{flex:2.2}.b-low i{width:38%}.b-sub{flex:3}.b-sub i{width:43%}
+.box.on{border-color:#ffb000;box-shadow:0 0 22px rgba(255,176,0,.35),inset 0 0 18px rgba(255,176,0,.12)}.box.on span{color:#ffb000}
+.box.on i{box-shadow:0 0 0 2px rgba(255,176,0,.55),0 0 16px rgba(255,176,0,.4)}
+.rig.play .box.on i{animation:thump var(--t,.2s) ease-in-out infinite alternate}
+@keyframes thump{to{transform:scale(1.045)}}
+@media (prefers-reduced-motion:reduce){.rig.play .box.on i{animation:none}}
+.rd{background:var(--case);color:#f1ece2;border:1px solid rgba(241,236,226,.14);border-radius:5px;padding:.9rem 1rem;font-family:var(--f-mono);min-width:0}
+.rd p{display:flex;justify-content:space-between;gap:.6rem;margin:.35rem 0;font:400 .72rem/1.35 var(--f-mono);color:#9d988e}
+.rd p b{color:#f1ece2;font-weight:600;text-align:right}
+.rd .hz{display:block;border-bottom:1px solid rgba(241,236,226,.16);padding-bottom:.5rem;margin:0 0 .5rem}
+.rd .hz output{display:block;font:900 clamp(2rem,7vw,2.9rem)/1 var(--f-display);color:#ffb000;letter-spacing:.01em}
+.rd .hz b{display:block;text-align:left;font:800 1rem/1.2 var(--f-display);letter-spacing:.12em;text-transform:uppercase;margin-top:.2rem}
+.rd input[type=range]{width:100%;accent-color:#ffb000;margin:.5rem 0 .2rem}
+.rd .ctl{display:block;margin-top:.5rem}.rd .ctl span{display:block;font-size:.62rem;line-height:1.4;margin-top:.5rem}
+.rd button{font:600 .7rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:#ffb000;color:#170f00;border:0;border-radius:3px;padding:.6rem .8rem;cursor:pointer}
+.rd button[aria-pressed=true]{background:#ff4a3a;color:#fff}
+@media (max-width:420px){.rig{grid-template-columns:minmax(0,7.5rem) minmax(0,1fr);gap:.7rem}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn+sup.fn::before{content:",";margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#170f00}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Stack</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Channel list</p><ol><li><a href="/basics/" aria-current=page class=on><span class="tn">01</span><span class="tt">What a sound system is</span><span class="td">10 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From the megaphone to the Wall of Sound</span><span class="td">12 min</span></a></li><li><a href="/culture/"><span class="tn">03</span><span class="tt">Sound system culture: Kingston to London</span><span class="td">12 min</span></a></li><li><a href="/world/"><span class="tn">04</span><span class="tt">The street systems: the Bronx, free parties, pico and beyond</span><span class="td">12 min</span></a></li><li><a href="/speakers/"><span class="tn">05</span><span class="tt">How a loudspeaker works</span><span class="td">10 min</span></a></li><li><a href="/bass/"><span class="tn">06</span><span class="tt">Bass: why low end plays by different rules</span><span class="td">8 min</span></a></li><li><a href="/array/"><span class="tn">07</span><span class="tt">The line array and what came after</span><span class="td">11 min</span></a></li><li><a href="/clubs/"><span class="tn">08</span><span class="tt">The famous rooms and the people who built them</span><span class="td">13 min</span></a></li><li><a href="/rooms/"><span class="tn">09</span><span class="tt">Why the room matters more than the speakers</span><span class="td">10 min</span></a></li><li><a href="/desk/"><span class="tn">10</span><span class="tt">The desk: front of house, monitors and the people</span><span class="td">11 min</span></a></li><li><a href="/loudness/"><span class="tn">11</span><span class="tt">Loudness, decibels and your ears</span><span class="td">11 min</span></a></li><li><a href="/rules/"><span class="tn">12</span><span class="tt">The rules: noise limits around the world</span><span class="td">10 min</span></a></li><li><a href="/systems/"><span class="tn">DB</span><span class="tt">Famous systems</span><span class="td"></span></a></li><li><a href="/makers/"><span class="tn">DB</span><span class="tt">Every maker</span><span class="td"></span></a></li><li><a href="/limits/"><span class="tn">DB</span><span class="tt">Noise limits by country</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">01</span> · about 10 min · updated December 2026</p>
+<h1>What a sound system is</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-is-a-pa-system">What is a PA system?</a></li><li><a href="#what-does-each-box-in-the-chain-do">What does each box in the chain do?</a></li><li><a href="#what-is-the-difference-between-passive-and-powered-speakers">What is the difference between passive and powered speakers?</a></li><li><a href="#what-does-a-crossover-do">What does a crossover do?</a></li><li><a href="#what-does-the-processing-do">What does the processing do?</a></li><li><a href="#what-are-mains-subs-fills-delays-and-monitors">What are mains, subs, fills, delays and monitors?</a></li><li><a href="#what-does-a-system-look-like-in-a-theater-an-arena-and-a-stadium">What does a system look like in a theater, an arena and a stadium?</a></li><li><a href="#who-owns-the-gear">Who owns the gear?</a></li><li><a href="#how-big-is-the-business">How big is the business?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A sound system does three things in a row: it turns sound into an electrical signal, makes that signal bigger, and turns it back into sound pointed at people. Bell engineers described it that way in 1923, and a stadium rig still works that way with more boxes at every step. Most tours do not own those boxes. They hire them from sound companies, and one of those companies, Clair Global, has bought at least eight other firms since 2000.</p>
+<h3 id="what-is-a-pa-system">What is a PA system?<a class="anchor" href="#what-is-a-pa-system" aria-label="Link to this">#</a></h3>
+<p><strong>PA</strong> is short for public address, and the trade's other name for it is a <strong>sound reinforcement system</strong>: gear that amplifies a source and spreads it to a larger audience than the source could reach alone. The principles are the same for one microphone and one speaker as for a stadium.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>The cleanest description is more than a century old. In 1923 two Bell System engineers, I. W. Green and J. P. Maxfield, split their public address system into three parts: "pick-up" apparatus near the person speaking turns speech into electric current, a vacuum tube amplifier boosts that current, and a "receiver-projector" turns it back into sound for the audience.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup><sup class="fn"><a href="#src-3" data-n="3">3</a></sup> Swap the tubes for transistors and the receiver-projector for a hang of loudspeakers and nothing in that sentence needs changing.</p>
+<p>The order the signal travels in is the <strong>signal chain</strong>. Everything a sound crew does, from choosing a microphone to aiming a delay tower, happens at one link of it.</p>
+<h3 id="what-does-each-box-in-the-chain-do">What does each box in the chain do?<a class="anchor" href="#what-does-each-box-in-the-chain-do" aria-label="Link to this">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Box</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Microphone, DI box or deck</td>
+<td>Gets the sound into the system as an electrical signal</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mixing console</td>
+<td>Gives every source a channel, sets its level and tone, blends them</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Processing</td>
+<td>Shapes and protects: EQ, compression, limiting, crossover, delay</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Power amplifier</td>
+<td>Makes the small signal big enough to move a speaker</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Loudspeaker</td>
+<td>Turns the signal back into sound</td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>microphone</strong> converts sound into an electrical signal.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> An instrument with a pickup goes through a <strong>DI box</strong>, which takes an instrument cable in and hands the mixer a signal on an XLR connector.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> A turntable, a media player or a keyboard skips the conversion, because what comes out of it is already electrical.</p>
+<p>The <strong>mixing console</strong> - mixer, board or desk, depending on who taught you - pre-amplifies the incoming signals and blends them, and can apply EQ and effects on the way.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> Each source gets its own channel with volume and tone controls, and the same console can build a separate mix for the performers to hear.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> What happens there, and who does it, has <a href="/desk/">its own chapter</a>.</p>
+<p>The <strong>power amplifier</strong> raises the mixer's signal enough to drive a loudspeaker. It can live inside the mixer, in a separate unit or inside the speaker cabinet.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The <strong>loudspeaker</strong> turns the signal back into sound, and two kinds of cable hold the chain together, signal cables and speaker cables.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup></p>
+<h3 id="what-is-the-difference-between-passive-and-powered-speakers">What is the difference between passive and powered speakers?<a class="anchor" href="#what-is-the-difference-between-passive-and-powered-speakers" aria-label="Link to this">#</a></h3>
+<p>It is a question of where the amplifier sits. A <strong>powered</strong> (or active) speaker has the amplifier built in; a <strong>passive</strong> speaker needs an external one.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> The trade-off follows from that. Every powered box needs a mains socket of its own. A passive box is lighter, and one amplifier can run several of them.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>The big touring systems went through this argument in the early 1970s, in a slightly different form. The question then was where to put the electronics that split and shape the signal. In Britain, Kelsey-Morris moved the crossover ahead of the power amplifier in 1971, and the original Midas PA sold to Supertramp in 1972 used active crossovers.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> The same year, John Meyer and Bob Cavin at McCune Sound Service built the JM-3, a three-way system with its amplifiers and electronics in an external rack.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></p>
+<p>The stadium systems in the table further down still drive their speakers from separate racks: 82 d&amp;b D80 amplifiers for the Red Hot Chili Peppers in 2022, and 136 L-Acoustics LA12X amplified controllers for Oasis in 2025.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup><sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<h3 id="what-does-a-crossover-do">What does a crossover do?<a class="anchor" href="#what-does-a-crossover-do" aria-label="Link to this">#</a></h3>
+<p>No single driver plays everything well. A <strong>crossover</strong> divides one signal into frequency bands and sends each to the driver built for it: highs to tweeters, mids to woofers, lows to subwoofers.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>Put a separate amplifier on each band and the system is <strong>bi-amped</strong> or <strong>tri-amped</strong>. Two festival rigs from the years when this was new show the idea with real numbers. Bill Hanley's Altec cabinets at Woodstock in 1969 were tri-amped, with crossover points at 50 Hz and 8 kHz.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> Tycobrahe's system at the California Jam in 1974 was bi-amped at 800 Hz, and each of its 2,000-watt amplifiers sent 1,500 watts to the lows and 500 to the highs.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup> The lopsided split is the useful part: low notes eat most of the power, which is one reason bass gets <a href="/bass/">a chapter to itself</a>.</p>
+<h3 id="what-does-the-processing-do">What does the processing do?<a class="anchor" href="#what-does-the-processing-do" aria-label="Link to this">#</a></h3>
+<p>It sits between the console and the amplifiers and has two jobs, tone and protection. An <strong>equalizer</strong> (EQ) boosts or cuts chosen frequency bands. A <strong>compressor</strong> evens out changes in volume.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> A <strong>limiter</strong> is the stricter relative: it sets a ceiling the signal is not allowed through, which keeps a dropped microphone or an excited guitarist from taking out the amplifiers and drivers downstream.</p>
+<p>Woodstock had all of it in 1969, in boxes you could count on two hands. Four Teletronix LA-2A tube limiters sat between the mixers and the power amplifiers, and two Shure M63 units handled EQ.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup></p>
+<p>Today most of that lives in software. <strong>DSP</strong> - digital signal processing - built into a professional amplifier lets the crew fit the amplifier's output to the speakers and the room.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> On the Red Hot Chili Peppers' 2022 stadium tour, the alignment and tuning of the whole system was done inside its d&amp;b D80 amplifiers, driven from the maker's R1 remote software.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup></p>
+<h3 id="what-are-mains-subs-fills-delays-and-monitors">What are mains, subs, fills, delays and monitors?<a class="anchor" href="#what-are-mains-subs-fills-delays-and-monitors" aria-label="Link to this">#</a></h3>
+<p>They are the same loudspeakers given different jobs by where they point.</p>
+<ul>
+<li><strong>Mains</strong> face the audience, usually from either side of the stage.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></li>
+<li><strong>Subwoofers</strong> reproduce the deep lows: kick drum, bass, synths.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></li>
+<li><strong>Fills</strong> cover the places the mains miss. A front fill plays to the first rows, which sit underneath or inside the main hangs. An out-fill or side hang covers seats wide of the stage.</li>
+<li><strong>Delays</strong> are speakers placed far out in the audience. Sound from the stage takes time to walk there, so the signal to the delay speakers is held back until the two line up.</li>
+<li><strong>Monitors</strong> sit on the floor and play toward the performers.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> The angled floor box is the <strong>wedge</strong>.</li>
+</ul>
+<p>The Oasis stadium system of 2025 had every one of these on a single plot: main arrays, side hangs, rear hangs for the seats at 270 degrees, ground subs in cardioid stacks, front-fills, out-fills, "shadow-fills" at the mix position, and delay towers.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>Delays are older than they look. At the California Jam in 1974, Tycobrahe put an auxiliary array 1,000 feet from the stage and fed it through an 859 millisecond delay. The trade article printed that June says it turned out not to be needed.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup></p>
+<p>Two companies have a claim on the wedge. In Britain, Charlie Watkins of WEM told the story of Roger Chapman of Family, who could not hear his vocals, propping a 1x12 monitor on a rolled-up towel. The story is told as the first wedge.<sup class="fn"><a href="#src-14" data-n="14">14</a></sup> In Pennsylvania, Clair Brothers introduced what it called slant monitors in 1970 and took them out with Blood, Sweat &amp; Tears.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup> On a current stadium tour much of that job has moved into the performers' ears: Green Day's 2024 tour carried 12 in-ear mixes.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup></p>
+<h3 id="what-does-a-system-look-like-in-a-theater-an-arena-and-a-stadium">What does a system look like in a theater, an arena and a stadium?<a class="anchor" href="#what-does-a-system-look-like-in-a-theater-an-arena-and-a-stadium" aria-label="Link to this">#</a></h3>
+<p>The trade press prints the parts lists, so the scale can be read straight off real tours and rooms. Model names are the makers'; counts are per side where marked.</p>
+<table>
+<thead>
+<tr>
+<th>Scale</th>
+<th>Show or room</th>
+<th>Mains</th>
+<th>Subs</th>
+<th>Fills and delays</th>
+<th>Amps and desk</th>
+<th>Supplier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Club</td>
+<td>Zebulon, Los Angeles, house system, 2018<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></td>
+<td>2 L-Acoustics ARCS Wide and 1 ARCS Focus per side</td>
+<td>2 SB18i flown behind each array</td>
+<td>5XT and X8 for the bar and lounge; X12 wedges, 4 monitor mixes</td>
+<td>5 LA4X</td>
+<td>Installed by Rat Sound Systems</td>
+</tr>
+<tr>
+<td>Theater</td>
+<td>Little Big Town, 2020, at Carnegie Hall<sup class="fn"><a href="#src-18" data-n="18">18</a></sup></td>
+<td>6 d&amp;b V-Series per side, ground-stacked</td>
+<td>4 SL-Series</td>
+<td>8 Y10P for fills, suites and balcony; the hall's own cluster for the top balcony</td>
+<td>DiGiCo SD10</td>
+<td>Rented from Firehouse Productions</td>
+</tr>
+<tr>
+<td>Small arena</td>
+<td>Theo Von, 2024<sup class="fn"><a href="#src-19" data-n="19">19</a></sup></td>
+<td>12 L-Acoustics K3 per side</td>
+<td>8 SB18</td>
+<td>9 Kara II per side as outfill; 4 X8 front fills</td>
+<td>12 LA12X</td>
+<td>AVL Productions</td>
+</tr>
+<tr>
+<td>Arena</td>
+<td>Sam Fender, UK and Ireland, 2025<sup class="fn"><a href="#src-20" data-n="20">20</a></sup></td>
+<td>12 K1 over 4 K2 per side</td>
+<td>8 KS28 flown per side, 20 more on the ground</td>
+<td>Side hangs of 16 K2; 12 Kara per side upstage; 6 Kara center fill; 8 A10 lip fills; 3 A15 out-fill per side; 4 delay hangs of 8 K2 in bigger rooms</td>
+<td>-</td>
+<td>Adlib</td>
+</tr>
+<tr>
+<td>Stadium</td>
+<td>Red Hot Chili Peppers, 2022<sup class="fn"><a href="#src-9" data-n="9">9</a></sup></td>
+<td>20 d&amp;b GSL8 per side</td>
+<td>30 SL-SUBs, flown and in a ground array</td>
+<td>Side hangs of 16 + 4 GSL8/GSL12; 10 Y10P front fills; 4 delay positions of 12 KSL8</td>
+<td>82 D80; Yamaha PM5000 analog console</td>
+<td>Clair Global with Eighth Day Sound</td>
+</tr>
+<tr>
+<td>Stadium</td>
+<td>Oasis, 2025<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></td>
+<td>4 K1-SB over 14 K1 over 2 K2 per side</td>
+<td>48 KS28 on the ground in 16 cardioid stacks of 3; 16 K1-SB side sub hangs</td>
+<td>12 K2 per side rear hangs; 6 K3 front-fills; 20 A15 out-fills; typically 4 delay towers of 12 K1 over 4 K2</td>
+<td>136 LA12X</td>
+<td>Britannia Row</td>
+</tr>
+</tbody>
+</table>
+<p>The club is a bar and restaurant by day and a stage at night, and its whole system runs off five amplifiers in a rack onstage.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<p>The theater tour carried little. Little Big Town's 30 dates in 2020 brought a small amount of PA, rented more where needed and otherwise used a different house system at each stop.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup> The show's level was set in rehearsal, in a 1,000-seat theater in Nashville, to a C-weighted range of 95 to 106 dB - a working range for that show, not a measurement of record.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup></p>
+<p>A comedian needs a full arena system too. Theo Von's 2024 tour of arenas, many of them on college campuses, is spoken word, and it still carried 12 boxes a side with outfills, subs and front fills.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup></p>
+<p>The stadium grows outward more than upward. The Oasis main hang is 20 boxes a side; the delay towers behind it add 16 boxes each, there were six of them in Manchester, and where the roof allowed it the system added ring delays of eight to 11 further hangs.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> The run was 41 stadium shows in 17 cities between July 4 and November 23, 2025.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>Digital is not compulsory at the top. The Chili Peppers' front-of-house console in 2022 was a Yamaha PM5000, an analog desk, and Green Day's stadium tour in 2024 mixed out front, most nights, on a Rupert Neve Designs 5088 analog console, with an Avid S6L on monitors.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup><sup class="fn"><a href="#src-16" data-n="16">16</a></sup></p>
+<p>The Oasis counts come from an L-Acoustics release, so they are the maker's list of its own boxes.</p>
+<p>Club systems have <a href="/clubs/">a chapter of their own</a>.</p>
+<h3 id="who-owns-the-gear">Who owns the gear?<a class="anchor" href="#who-owns-the-gear" aria-label="Link to this">#</a></h3>
+<p>Usually not the band. The arrangement goes back to the Four Seasons. Gene and Roy Clair, two brothers running sound at a college in Lancaster, Pennsylvania, met Frankie Valli there after a 1966 show, and were soon on the road with his group for $100 a show, travel and hotels included.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup> They knew of nobody else touring a sound system that way and assumed they were among the first.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup> The sound company owns the boxes, the amplifiers, the consoles and the cable, and sends them out with a crew. How that crew fits into the rest of a tour is in <a href="https://run.cold.fyi/">the touring guide</a>.</p>
+<p>The Clairs' company, now Clair Global and based in Lititz, Pennsylvania, has spent this century buying other firms in the trade:<sup class="fn"><a href="#src-23" data-n="23">23</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Company</th>
+<th>Based</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2000</td>
+<td>Showco<sup class="fn"><a href="#src-23" data-n="23">23</a></sup></td>
+<td>Founded in Dallas</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>Britannia Row Productions<sup class="fn"><a href="#src-24" data-n="24">24</a></sup><sup class="fn"><a href="#src-25" data-n="25">25</a></sup></td>
+<td>UK</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>Eighth Day Sound Systems<sup class="fn"><a href="#src-26" data-n="26">26</a></sup></td>
+<td>Cleveland</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>Sound Image<sup class="fn"><a href="#src-27" data-n="27">27</a></sup></td>
+<td>-</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>LD Systems; Ampco Flashlight Group; Wichie Sound; Clearwing<sup class="fn"><a href="#src-28" data-n="28">28</a></sup></td>
+<td>-; -; Puerto Rico; Milwaukee and Phoenix</td>
+</tr>
+</tbody>
+</table>
+<p>The bought companies mostly keep their names. Eighth Day stayed a "stand-alone brand under the Clair Global umbrella", alongside Britannia Row in the UK, JPJ in Australia and AudioRent Clair in Switzerland.<sup class="fn"><a href="#src-26" data-n="26">26</a></sup> Sound Image, entering its 52nd year when it joined, kept its branding, equipment, staff and locations.<sup class="fn"><a href="#src-27" data-n="27">27</a></sup> The Eighth Day deal was due to close in April 2020, was delayed by the pandemic and was restructured before it went through that August.<sup class="fn"><a href="#src-26" data-n="26">26</a></sup> The group names now sit side by side in tour credits: the Oasis shows were supplied by "Britannia Row Productions (a Clair Global brand)", and Green Day's by Eighth Day Sound/Clair Global.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup><sup class="fn"><a href="#src-16" data-n="16">16</a></sup></p>
+<p>Clair is not alone in this. In November 2018 Solotech bought the UK's SSE Audio Group and kept its SSE Audio, Capital Sound, Wigwam and Sigma Products brands.<sup class="fn"><a href="#src-29" data-n="29">29</a></sup> Solotech's own release that day counted about 1,200 employees at 13 locations in Canada, the US and Europe.<sup class="fn"><a href="#src-30" data-n="30">30</a></sup></p>
+<p>Nobody has published what any of it cost. The Showco, Britannia Row and SSE deals were all announced without a price.<sup class="fn"><a href="#src-23" data-n="23">23</a></sup><sup class="fn"><a href="#src-24" data-n="24">24</a></sup><sup class="fn"><a href="#src-29" data-n="29">29</a></sup></p>
+<h3 id="how-big-is-the-business">How big is the business?<a class="anchor" href="#how-big-is-the-business" aria-label="Link to this">#</a></h3>
+<p>The public numbers count loudspeakers, not sound companies. The analyst firm Futuresource Consulting estimates the professional loudspeaker market, across every sector, at $3.3 billion in 2025, and forecasts it passing $4 billion by 2029, with touring and rental the fastest-growing part.<sup class="fn"><a href="#src-31" data-n="31">31</a></sup> Its estimate for touring and rental loudspeakers alone is about $574 million in 2024, or roughly 180,000 boxes, rising to about $760 million by 2029.<sup class="fn"><a href="#src-32" data-n="32">32</a></sup> Both are estimates, and neither says what the sound companies themselves take in.</p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What is a PA system and how does it work?</dt><dd>A PA, or public address system, turns sound into an electrical signal, amplifies it and turns it back into sound aimed at an audience. The chain runs from microphone or player to mixing console, processing, power amplifier and loudspeaker, and it is the same in principle for one speaker or a stadium.</dd><dt>What is the difference between active and passive speakers?</dt><dd>An active, or powered, speaker has its amplifier built in and needs mains power at every box. A passive speaker has no amplifier inside, is lighter, and one external amplifier can run several of them.</dd><dt>What does a crossover do in a speaker system?</dt><dd>A crossover divides one signal into frequency bands and sends each to the driver built for it: highs to tweeters, mids to woofers, lows to subwoofers. Bill Hanley&#x27;s Woodstock cabinets in 1969 were crossed over at 50 Hz and 8 kHz.</dd><dt>Which sound companies has Clair Global bought?</dt><dd>Showco in 2000, Britannia Row Productions in 2017, Eighth Day Sound in 2020 and Sound Image in 2023, followed in 2025 by LD Systems, Ampco Flashlight Group, Wichie Sound and Clearwing. Most kept their own names as brands within the group.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=stack.cold.fyi%20-%20basics">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><span></span><a class="nx" href="/history/"><span>Next</span>From the megaphone to the Wall of Sound</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html" rel="noopener" target="_blank">Yamaha Music Australia: Sound Systems 101</a></li><li id="src-2" value="2"><a href="https://www.worldradiohistory.com/Archive-Bell-System-Technical-Journal/20s/Bell-1923b.o.pdf" rel="noopener" target="_blank">Journal of the A.I.E.E., via World Radio History (I. W. Green and J. P. Maxfield): Public Address Systems (April 1923)</a></li><li id="src-3" value="3"><a href="https://www.nokia.com/bell-labs/publications-and-media/publications/public-address-systems/" rel="noopener" target="_blank">Nokia Bell Labs: Public Address Systems (Bell System, April 1, 1923)</a></li><li id="src-4" value="4"><a href="https://www.thomann.co.uk/onlineexpert_page_choosing_a_pa_system_sound_sources_signal_paths.html" rel="noopener" target="_blank">Thomann: Choosing a PA System - Sound Sources &amp; Signal Paths</a></li><li id="src-5" value="5"><a href="https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29" rel="noopener" target="_blank">Crutchfield: Intro to live sound equipment (2026-08-20)</a></li><li id="src-6" value="6"><a href="https://andertons.co.uk/pa-system-guide" rel="noopener" target="_blank">Andertons: Ultimate Guide to PA Systems</a></li><li id="src-7" value="7"><a href="https://www.muzines.co.uk/articles/history-of-pa/8458" rel="noopener" target="_blank">One Two Testing (Ben Duncan), via mu:zines: History of PA (Part 2), July 1984</a></li><li id="src-8" value="8"><a href="https://www.prosoundweb.com/modern-pioneers-the-history-of-pa-part-2/3/" rel="noopener" target="_blank">ProSoundWeb (Andy Coules): Modern Pioneers: The History Of PA, Part 2, page 3 (2015-01-15)</a></li><li id="src-9" value="9"><a href="https://www.prosoundweb.com/clair-global-supporting-red-hot-chili-peppers-unlimited-love-tour-with-db-gsl/" rel="noopener" target="_blank">ProSoundWeb: Clair Global Supporting Red Hot Chili Peppers Unlimited Love Tour With d&amp;b GSL (2022-10-12)</a></li><li id="src-10" value="10"><a href="https://www.usitt.org/news/l-acoustics-k-series-concert-sound-system-a-rock-n-roll-star-on-oasis-live-25" rel="noopener" target="_blank">USITT Industry News (L-Acoustics release): L-Acoustics K Series Concert Sound System a &#x27;Rock &#x27;n&#x27; Roll Star&#x27; on Oasis Live &#x27;25 (2025-11-24)</a></li><li id="src-11" value="11"><a href="https://www.cepro.com/news/mcintosh_recalls_woodstock_festivals_50th_anniversary/11088/" rel="noopener" target="_blank">CE Pro (Robert Archer): McIntosh Recalls Woodstock on Festival&#x27;s 50th Anniversary (2019-07-19)</a></li><li id="src-12" value="12"><a href="https://www.prosoundweb.com/history-files-tycobrahe-sound-company-and-the-california-jam/" rel="noopener" target="_blank">ProSoundWeb (Wayne Yentis, from Recording Engineer/Producer, June 1974): History Files: Tycobrahe Sound Company And The California Jam</a></li><li id="src-13" value="13"><a href="https://www.shure.com/es-LATAM/articulos/the-history-of-the-sound-at-woodstock" rel="noopener" target="_blank">Shure (Michael Pettersen): The History of the Sound at Woodstock (2019-08-13)</a></li><li id="src-14" value="14"><a href="https://reverb.com/news/charlie-watkins-wem-pa-and-the-rise-of-festival-sound" rel="noopener" target="_blank">Reverb News (Gary Cooper): Charlie Watkins&#x27; WEM PA and the Rise of Festival Sound (2021-01-08)</a></li><li id="src-15" value="15"><a href="https://fohonline.com/?p=381315" rel="noopener" target="_blank">Front of House (David K. Kennedy): The History of P.A. Loudspeakers, Part 3 (2025-05-29)</a></li><li id="src-16" value="16"><a href="https://www.usitt.org/news/green-day-are-saviors-stadium-punk-rock-eighth-day-sound-audio-rig" rel="noopener" target="_blank">USITT Industry News (from ET Now): Green Day are the Saviors of Stadium Punk Rock with Eighth Day Sound Audio Rig (2024-11-21)</a></li><li id="src-17" value="17"><a href="https://www.prosoundweb.com/rat-sound-outfits-zebulon-with-l-acoustics/" rel="noopener" target="_blank">ProSoundWeb: Rat Sound Outfits Zebulon With L-Acoustics (2018-04-19)</a></li><li id="src-18" value="18"><a href="https://www.prosoundweb.com/the-path-to-carnegie-hall-shaping-theatre-sound-for-little-big-town/" rel="noopener" target="_blank">ProSoundWeb: The Path To Carnegie Hall: Shaping Theatre Sound For Little Big Town (2020-02-11)</a></li><li id="src-19" value="19"><a href="https://www.prosoundweb.com/avl-productions-takes-l-acoustics-on-the-road-with-comedian-theo-von/" rel="noopener" target="_blank">ProSoundWeb: AVL Productions Takes L-Acoustics On The Road With Comedian Theo Von (2024-02-23)</a></li><li id="src-20" value="20"><a href="https://lsionline.co.uk/news/l-acoustics-powers-sam-fender-arena-tour" rel="noopener" target="_blank">LSi Online: L-Acoustics powers Sam Fender arena tour (2025-05-20)</a></li><li id="src-21" value="21"><a href="https://prosoundweb.com/history-files-the-genesis-of-clair-bros-to-today/" rel="noopener" target="_blank">ProSoundWeb (Jeff MacKay): History Files: The Genesis Of Clair Bros To Today (2013-11-20)</a></li><li id="src-22" value="22"><a href="https://prosoundweb.com/history-files-the-genesis-of-clair-bros-to-today/2/" rel="noopener" target="_blank">ProSoundWeb (Jeff MacKay): History Files: The Genesis Of Clair Bros To Today, page 2 (2013-11-20)</a></li><li id="src-23" value="23"><a href="https://lsionline.com/news/vari-lite-sells-showco-to-clair-bros-7ff3es" rel="noopener" target="_blank">LSi Online: Vari-Lite sells Showco to Clair Bros (2000-11-01)</a></li><li id="src-24" value="24"><a href="https://lsionline.com/news/clair-global-acquires-britannia-row-productions" rel="noopener" target="_blank">LSi Online: Clair Global acquires Britannia Row Productions (2017-05-10)</a></li><li id="src-25" value="25"><a href="https://www.clairglobal.com/press-articles/clair-global-acquires-britannia-row-productions" rel="noopener" target="_blank">Clair Global: Clair Global acquires Britannia Row Productions (press release, 2017-05-09)</a></li><li id="src-26" value="26"><a href="https://www.prosoundweb.com/clair-global-announces-acquisition-of-eighth-day-sound/" rel="noopener" target="_blank">ProSoundWeb: Clair Global Announces Acquisition Of Eighth Day Sound (2020-08-21)</a></li><li id="src-27" value="27"><a href="https://lsionline.com/sound-image-joins-clair-global-group" rel="noopener" target="_blank">LSi Online: Sound Image joins Clair Global Group (2023-07-04)</a></li><li id="src-28" value="28"><a href="https://www.mixonline.com/business/clair-global-acquires-clearwing" rel="noopener" target="_blank">Mix: Clair Global Acquires Clearwing (August 2025)</a></li><li id="src-29" value="29"><a href="https://www.prosoundweb.com/solotech-acquires-sse-audio-group/" rel="noopener" target="_blank">ProSoundWeb: Solotech Acquires SSE Audio Group (2018-11-28)</a></li><li id="src-30" value="30"><a href="https://newswire.ca/news-releases/solotech-acquires-uk-based-sse-audio-group-and-confirms-its-global-leadership-701432721.html" rel="noopener" target="_blank">Solotech (CNW/Newswire release): Solotech acquires UK-based SSE Audio Group and confirms its global leadership (2018-11-28)</a></li><li id="src-31" value="31"><a href="https://www.futuresource-consulting.com/the-source/industry-pulse/professional-loudspeakers-scale-up-as-live-events-venues-and-infrastructure-push-growth-beyond-4-billion/" rel="noopener" target="_blank">Futuresource Consulting: Professional loudspeakers scale up as live events, venues and infrastructure push growth beyond $4 billion (2026-01-25)</a></li><li id="src-32" value="32"><a href="https://www.futuresource-consulting.com/the-source/industry-pulse/live-sound-s-split-personality-boom-at-the-top-squeeze-in-the-middle/" rel="noopener" target="_blank">Futuresource Consulting: Live sound&#x27;s split personality: boom at the top, squeeze in the middle (2026-03-10)</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any manufacturer, sound company, venue, artist or agency named here. General information, not medical, legal or safety advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 289 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=stack.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("stack-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sy", "#systems"], ["ma", "#makers"], ["li", "#limits"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the stack: sweep a frequency, light the box that carries it, work out the wavelength; optional tone */
+  var rig = $("rig");
+  if (rig) {
+    var sl = $("i-hz"), tone = $("tone"), ctx = null, osc = null, gain = null;
+    var bands = [[100, "sub", "Subs"], [300, "low", "Bass"], [3000, "mid", "Mids"], [1e9, "hi", "Highs"]];
+    var what = [[45, "The bottom of a pipe organ"], [80, "Kick drum, sub bass"], [160, "Bass guitar"], [300, "The body of a snare"], [1000, "The human voice"], [3000, "Where speech gets its edge"], [8000, "Cymbals, consonants"], [1e9, "Air and shimmer"]];
+    var hz = function () { return 20 * Math.pow(1000, sl.value / 1000); };
+    var level = function (f) { return f < 60 ? 0.2 : f < 150 ? 0.12 : f < 1000 ? 0.06 : 0.035; };
+    function draw() {
+      var f = hz(), m = 343 / f, b = bands.filter(function (x) { return f < x[0]; })[0], w = what.filter(function (x) { return f < x[0]; })[0];
+      $("r-hz").textContent = f < 1000 ? Math.round(f) + " Hz" : (f / 1000).toFixed(f < 10000 ? 2 : 1) + " kHz";
+      $("r-box").textContent = b[2]; $("r-what").textContent = w[1];
+      $("r-wl").textContent = m >= 1 ? m.toFixed(1) + " m \u00b7 " + (m * 3.281).toFixed(1) + " ft" : (m * 100).toFixed(1) + " cm \u00b7 " + (m * 39.37).toFixed(1) + " in";
+      all(".box", rig).forEach(function (el) { el.classList.toggle("on", el.dataset.b === b[1]); });
+      rig.style.setProperty("--t", Math.max(0.06, Math.min(0.5, 12 / f)) + "s");
+      if (osc) { osc.frequency.setTargetAtTime(f, ctx.currentTime, 0.02); gain.gain.setTargetAtTime(level(f), ctx.currentTime, 0.03); }
+    }
+    function stop() { if (osc) { try { gain.gain.setTargetAtTime(0, ctx.currentTime, 0.02); osc.stop(ctx.currentTime + 0.15); } catch (e) {} osc = null; } rig.classList.remove("play"); tone.setAttribute("aria-pressed", "false"); tone.textContent = "Hear it"; }
+    sl.addEventListener("input", draw);
+    tone.addEventListener("click", function () {
+      if (osc) return stop();
+      try {
+        ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+        if (ctx.state === "suspended") ctx.resume();
+        osc = ctx.createOscillator(); gain = ctx.createGain(); gain.gain.value = 0;
+        osc.type = "sine"; osc.connect(gain); gain.connect(ctx.destination); osc.start();
+        rig.classList.add("play"); tone.setAttribute("aria-pressed", "true"); tone.textContent = "Stop"; draw();
+      } catch (e) { tone.hidden = true; }
+    });
+    document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); });
+    draw();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

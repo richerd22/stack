@@ -1,0 +1,134 @@
+[
+ {
+  "term": "Front of house (FOH)",
+  "definition": "The audience side of a show. The FOH mixing position sits out in the room with the crowd.",
+  "section": "desk",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/8._liston_k.pdf"
+ },
+ {
+  "term": "FOH engineer",
+  "definition": "The person who mixes what the audience hears.",
+  "section": "desk",
+  "source_url": "https://pro.harman.com/insights/entertainment/touring/on-tour-with-front-of-house-tech-and-systems-engineer-brendan-hines/"
+ },
+ {
+  "term": "Monitor engineer",
+  "definition": "The person who mixes what the performers hear on stage.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Systems engineer",
+  "definition": "The person responsible for how the PA is rigged, powered, controlled, time-aligned and tuned.",
+  "section": "desk",
+  "source_url": "https://pro.harman.com/insights/entertainment/touring/on-tour-with-front-of-house-tech-and-systems-engineer-brendan-hines/"
+ },
+ {
+  "term": "Foldback",
+  "definition": "Sending a mix back to the stage so performers can hear themselves.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Wedge",
+  "definition": "A floor loudspeaker angled up at the performer.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Side fills",
+  "definition": "Speakers at the edges of the stage that fire a full mix across it.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "In-ear monitors (IEMs)",
+  "definition": "Earphones, often custom-molded, that carry a performer's mix in place of wedges.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Feedback",
+  "definition": "The squeal when sound from a loudspeaker is picked up again by the microphone feeding it and goes round the loop until it rings.",
+  "section": "desk",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/feedback-fact-and-fiction"
+ },
+ {
+  "term": "Gain before feedback",
+  "definition": "How loud a system can go before it rings. Shure says overall gain drops 3 dB each time the number of open microphones doubles.",
+  "section": "desk",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/feedback-fact-and-fiction"
+ },
+ {
+  "term": "Snake (multicore)",
+  "definition": "A thick cable that carries every stage signal to the console; digital consoles replaced it with fiber or network cable.",
+  "section": "desk",
+  "source_url": "https://lsionline.com/news/webb-and-doyle-introduce-digico-rsquo-s-d5-live-at-plasa--rda1v7"
+ },
+ {
+  "term": "Dante",
+  "definition": "Audinate's system for carrying many audio channels over network gear; Audinate was spun out of NICTA in 2006 to commercialize it.",
+  "section": "desk",
+  "source_url": "https://www.audinate.com/about/history"
+ },
+ {
+  "term": "Time alignment",
+  "definition": "Delaying speakers or drivers so that their sound arrives together.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/timing-is-everthing-lessons-learned-back-in-the-day-in-building-large-scale-loudspeaker-systems/"
+ },
+ {
+  "term": "Delay tower",
+  "definition": "A second set of speakers further back in a large crowd, delayed so its sound arrives together with the sound from the main PA.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/the-top-10-technical-concepts-you-should-know/"
+ },
+ {
+  "term": "WMAS",
+  "definition": "Wireless Multichannel Audio Systems: wideband digital wireless that carries many microphone and in-ear channels in one block of spectrum.",
+  "section": "desk",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-10-18/html/2024-23959.htm"
+ },
+ {
+  "term": "Decibel (dB)",
+  "definition": "A step on a ratio scale: 3 dB more is double the sound energy and 10 dB more is 10 times the energy.",
+  "section": "loudness",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ },
+ {
+  "term": "LAeq,T",
+  "definition": "The A-weighted equivalent continuous level: the steady level with the same energy as the real, varying sound over time T.",
+  "section": "loudness",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf"
+ },
+ {
+  "term": "Exchange rate",
+  "definition": "How many decibels halve the permitted exposure time: 3 for NIOSH, 5 for OSHA.",
+  "section": "loudness",
+  "source_url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf"
+ },
+ {
+  "term": "Temporary threshold shift",
+  "definition": "A short-lived drop in hearing after loud sound; the Amsterdam festival trial counted a drop of 10 dB or more.",
+  "section": "loudness",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145740"
+ },
+ {
+  "term": "Music Noise Level (MNL)",
+  "definition": "The UK Pop Code's measure of concert sound at neighbors' buildings, taken over 15 minutes at 1 m from the facade.",
+  "section": "rules",
+  "source_url": "https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf"
+ },
+ {
+  "term": "A-weighting, dB(A)",
+  "definition": "A filter that follows the way the human ear responds to different frequencies; readings taken with it are given in dB(A).",
+  "section": "loudness",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ },
+ {
+  "term": "C-weighting, dB(C)",
+  "definition": "A wide-band weighting used to measure peak, impact or explosive noise; readings taken with it are given in dB(C).",
+  "section": "loudness",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ }
+]

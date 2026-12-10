@@ -1,0 +1,116 @@
+[
+ {
+  "term": "RT60 (reverberation time)",
+  "definition": "How long a sound takes to fade by 60 dB after the source stops. Small rooms are typically under 1 second, concert halls often over 2.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Sabin",
+  "definition": "The unit of sound absorption: the absorption of one square foot of perfectly absorbing surface. Named for Wallace Sabine.",
+  "section": "rooms",
+  "source_url": "https://britannica.com/science/acoustics/Reverberation-time"
+ },
+ {
+  "term": "Absorption coefficient",
+  "definition": "A score from 0 to 1 for how much sound a surface soaks up. Zero is a perfect reflector, 1 is a perfect absorber such as an open window, and the score changes with frequency.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Diffusion",
+  "definition": "Spreading reflected sound over a wide area with a diffuser, a surface that reflects rather than absorbs, to break up hard reflections.",
+  "section": "rooms",
+  "source_url": "https://www.soundonsound.com/sound-advice/q-when-are-diffusors-good-idea"
+ },
+ {
+  "term": "Standing wave",
+  "definition": "A fixed pattern of loud and quiet spots that forms when the distance between parallel surfaces, or a multiple of it, equals the wavelength of a frequency.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Critical distance",
+  "definition": "The distance from a loudspeaker at which its direct sound and the room's reflections are equally loud. Beyond it the room dominates.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Agent of change",
+  "definition": "A planning principle: whoever introduces a change, such as new housing beside a music venue, is responsible for managing its noise impact.",
+  "section": "rooms",
+  "source_url": "https://www.designingbuildings.co.uk/wiki/Agent_of_change"
+ },
+ {
+  "term": "Jazz kissa",
+  "definition": "A Japanese cafe or bar built around listening to jazz records on a high-quality system. The first, Blackbird, opened in Tokyo in 1929.",
+  "section": "rooms",
+  "source_url": "https://www.nationalgeographic.com/culture/article/japanese-jazz-kissa-cafe"
+ },
+ {
+  "term": "Listening bar",
+  "definition": "A bar where recorded music played on a high-end system is the main event.",
+  "section": "rooms",
+  "source_url": "https://www.nationalgeographic.com/travel/article/what-are-listening-bars-and-where-to-find-the-best-in-tokyo"
+ },
+ {
+  "term": "Klipschorn",
+  "definition": "A large corner horn loudspeaker, 5 feet tall. Alex Rosner installed them at the Loft in New York.",
+  "section": "clubs",
+  "source_url": "https://uk.news.yahoo.com/shush-enjoy-music-listening-bars-093735235.html"
+ },
+ {
+  "term": "Tweeter array",
+  "definition": "A cluster of high-frequency drivers hung over a dancefloor. Alex Rosner built them for the Loft around 1971 at David Mancuso's urging: four JBL tweeters per box, crossed over at about 5 kHz.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview"
+ },
+ {
+  "term": "Bi-amplification and tri-amplification",
+  "definition": "Splitting the signal into two or three frequency bands and giving each its own amplifier.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview"
+ },
+ {
+  "term": "Rotary mixer",
+  "definition": "A DJ mixer with knobs for channel levels and no crossfader. The Bozak CMA-10-2DL and the UREI 1620 set the pattern.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers"
+ },
+ {
+  "term": "Crossfader",
+  "definition": "A horizontal fader that blends between two channels. It arrived in 1977 on the Citronic SMP101 and the GLI PMX 7000.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers"
+ },
+ {
+  "term": "Levan horn",
+  "definition": "The bass horn Richard Long built for the Paradise Garage, placed at the bottom of the arrays and named for DJ Larry Levan.",
+  "section": "clubs",
+  "source_url": "https://reverb.com/news/the-disco-soundsystems-that-birthed-modern-dance-music"
+ },
+ {
+  "term": "J-horn",
+  "definition": "Richard Long's handmade bass cabinet with a scoop at the bottom.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2016/05/richard-long-feature"
+ },
+ {
+  "term": "Dance Stack",
+  "definition": "Funktion-One's club stack, used in the first Berghain main-room system.",
+  "section": "clubs",
+  "source_url": "https://mixmag.net/read/berghain-updates-soundsystem-funktion-one-news"
+ },
+ {
+  "term": "Tactile floor",
+  "definition": "A dancefloor with transducers underneath that shake it, so bass is felt through the body. fabric in London opened with one in 1999.",
+  "section": "clubs",
+  "source_url": "https://mixmag.net/read/fabric-upgrades-vibrating-room-1-dancefloor-first-time-in-25-years-1999-opening-news"
+ },
+ {
+  "term": "Dolby Atmos",
+  "definition": "An audio format that places sounds as objects in a room, including overhead. Ministry of Sound ran a club residency with it through 2016.",
+  "section": "clubs",
+  "source_url": "https://www.soundonsound.com/techniques/dolby-atmos-ministry-sound"
+ }
+]

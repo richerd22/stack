@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What sound system does Berghain use?",
+  "a": "The main room has used Funktion-One since its first system, which Mixmag dates to 2005 and Funktion-One's Wikipedia entry to 2004. That system was replaced in 2023 after 18 years, and no model list for the new one has been published. Panorama Bar upstairs has had a custom Studt-Akustik system since 2017.",
+  "section": "clubs"
+ },
+ {
+  "q": "Who built the Paradise Garage sound system?",
+  "a": "Richard Long and Associates built and maintained it. David DePino says Long and DJ Larry Levan designed the system and the room was built around it, while Alex Rosner says he did the preliminary design and Long installed it.",
+  "section": "clubs"
+ },
+ {
+  "q": "Who invented the DJ mixer?",
+  "a": "Alex Rosner built an early mixer with headphone cueing, nicknamed Rosie, which Francis Grasso used in New York in the early 1970s. Around 1968 Rosner also suggested that Bozak adapt its ten-input mixer for stereo disco use, which led to the CMA-10-2DL. The crossfader arrived in 1977.",
+  "section": "clubs"
+ },
+ {
+  "q": "Who is Tony Andrews?",
+  "a": "Tony Andrews is a British loudspeaker designer who co-founded Turbosound in 1978 and Funktion-One in 1992. He worked on sound at Glastonbury from the first festival in 1971 and installed the first Funktion-One system at Berghain.",
+  "section": "clubs"
+ },
+ {
+  "q": "Why does the same DJ sound better in one club than another?",
+  "a": "Past a certain distance from the speakers, most of what a listener hears is the room's reflections. Hard surfaces such as concrete absorb only 1 to 3 percent of the sound that hits them, so an untreated room rings and blurs the music.",
+  "section": "rooms"
+ },
+ {
+  "q": "What is RT60?",
+  "a": "RT60 is reverberation time: how long a sound takes to decay by 60 dB after the source stops. Small rooms are typically under 1 second, concert halls often over 2 seconds, and churches can be far beyond 6.",
+  "section": "rooms"
+ },
+ {
+  "q": "Why does bass go through walls?",
+  "a": "Low frequencies have long wavelengths and pass through walls and floors more readily than high frequencies. That is why people outside a venue hear mostly bass.",
+  "section": "rooms"
+ },
+ {
+  "q": "What is the agent of change principle?",
+  "a": "It is a planning principle that makes whoever introduces a change responsible for managing its noise impact, so a developer building homes beside an existing venue pays for the mitigation. England added it to the National Planning Policy Framework on July 24, 2018, and Scotland announced it in February 2018. England's rewritten 2026 framework keeps it as policy P4 and names music venues.",
+  "section": "rooms"
+ }
+]

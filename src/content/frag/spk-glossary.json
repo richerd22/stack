@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Driver",
+  "definition": "The part of a loudspeaker that moves air: a voice coil in a magnet's field, attached to a cone or diaphragm.",
+  "section": "speakers",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/spk.html"
+ },
+ {
+  "term": "Voice coil",
+  "definition": "A coil of wire in a magnet's gap; the amplifier's current pushes it back and forth, and it drives the cone.",
+  "section": "speakers",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/spk.html"
+ },
+ {
+  "term": "Compression driver",
+  "definition": "A small diaphragm that squeezes air into the throat of a horn; about 30% efficient in practice, against a theoretical 50%.",
+  "section": "speakers",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf"
+ },
+ {
+  "term": "Horn",
+  "definition": "A tapered flare between a driver and the air that raises efficiency and controls where the sound goes.",
+  "section": "speakers",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/spk.html"
+ },
+ {
+  "term": "Efficiency",
+  "definition": "Acoustic power out divided by electrical power in.",
+  "section": "speakers",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf"
+ },
+ {
+  "term": "Bass reflex",
+  "definition": "A vented or ported cabinet whose tuned port adds output near its tuning frequency; about 3 dB more efficient than a sealed box of the same size.",
+  "section": "speakers",
+  "source_url": "https://blogs.qsc.com/live-sound/?p=3025"
+ },
+ {
+  "term": "Sealed box",
+  "definition": "An airtight cabinet that traps the driver's rear wave; bass rolls off at 12 dB per octave below its resonance.",
+  "section": "speakers",
+  "source_url": "https://blogs.qsc.com/live-sound/?p=3025"
+ },
+ {
+  "term": "Class D",
+  "definition": "A switching amplifier whose output transistors are fully on or off, using pulse-width modulation; over 90% efficient, and not digital.",
+  "section": "speakers",
+  "source_url": "https://www.soundonsound.com/techniques/what-class-d-amplification"
+ },
+ {
+  "term": "FIR filter",
+  "definition": "A digital filter defined by its own impulse response that can shape phase as well as level, at the cost of delay.",
+  "section": "speakers",
+  "source_url": "https://www.prosoundweb.com/another-tool-in-the-box-a-conceptual-explanation-of-fir-filters/"
+ },
+ {
+  "term": "Mutual coupling",
+  "definition": "Subwoofers placed within a quarter to half wavelength of each other acting as one larger source, for up to 6 dB more output.",
+  "section": "bass",
+  "source_url": "https://blogs.qsc.com/live-sound/what-does-subwoofers-mutual-coupling-mean/"
+ },
+ {
+  "term": "Power alley",
+  "definition": "The strip down the middle between left and right sub stacks where their outputs add; cancellations sit on either side.",
+  "section": "bass",
+  "source_url": "https://www.prosoundweb.com/the-power-alley-discussion-solutions-to-the-troubling-interaction-of-subwoofers/"
+ },
+ {
+  "term": "Cardioid sub array",
+  "definition": "Subwoofers arranged with delay and a polarity flip so that bass cancels behind the array.",
+  "section": "bass",
+  "source_url": "https://www.prosoundweb.com/moving-air-inside-subwoofer-designs-configurations/4/"
+ },
+ {
+  "term": "End-fire array",
+  "definition": "Subwoofers in a row front to back, each delayed so that output builds toward the audience and cancels behind.",
+  "section": "bass",
+  "source_url": "https://www.prosoundweb.com/tech-talk-building-directional-subwoofer-arrays/"
+ },
+ {
+  "term": "Room mode",
+  "definition": "A standing wave between room surfaces at a frequency set by the room's dimensions, producing bass peaks and dips.",
+  "section": "bass",
+  "source_url": "https://www.soundonsound.com/techniques/room-improvement"
+ },
+ {
+  "term": "Line source",
+  "definition": "A tall, continuous source whose level falls about 3 dB per doubling of distance within its near field.",
+  "section": "array",
+  "source_url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf"
+ },
+ {
+  "term": "Point source",
+  "definition": "A source whose level falls 6 dB per doubling of distance, following the inverse square law.",
+  "section": "array",
+  "source_url": "https://www.prosoundweb.com/tech-topic-hyped-or-not/"
+ },
+ {
+  "term": "Wavefront Sculpture Technology",
+  "definition": "L-Acoustics' published conditions for a stack of boxes to behave as one continuous line source.",
+  "section": "array",
+  "source_url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf"
+ },
+ {
+  "term": "J-array",
+  "definition": "A line array with tapered splays: nearly straight at the top for long throw, curving more toward the bottom to cover the front.",
+  "section": "array",
+  "source_url": "https://www.prosoundweb.com/tech-topic-hyped-or-not/"
+ },
+ {
+  "term": "Object-based mixing",
+  "definition": "Placing each sound at a position in space and letting a processor work out which loudspeakers play it.",
+  "section": "array",
+  "source_url": "https://l-isa.l-acoustics.com/technology/overview"
+ },
+ {
+  "term": "Wave field synthesis",
+  "definition": "Rebuilding a sound's wavefront from many closely spaced small loudspeakers, after Huygens' principle.",
+  "section": "array",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/d_de_vries_mm_boone_wave_field_synthesis_and_analysis_the_state_of_the_art.pdf"
+ }
+]

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The line array and what came after | The Stack</title><meta name="description" content="In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil&#x27;s company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6"><link rel="canonical" href="https://stack.cold.fyi/array/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0a0b"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="The line array and what came after | The Stack"><meta property="og:description" content="In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil&#x27;s company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6"><meta property="og:url" content="https://stack.cold.fyi/array/">
+<meta property="og:image" content="https://stack.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-stencil-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('stack-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The line array and what came after", "description": "In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil's company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6", "url": "https://stack.cold.fyi/array/", "inLanguage": "en", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://stack.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Stack: how sound systems work", "url": "https://stack.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Stack", "item": "https://stack.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "The line array and what came after", "item": "https://stack.cold.fyi/array/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a line array lose only 3 dB per doubling of distance?", "acceptedAnswer": {"@type": "Answer", "text": "Only in its near field, above a frequency set by its height and out to a distance that grows with frequency. Lower down and further away it behaves like a point source and loses 6 dB per doubling."}}, {"@type": "Question", "name": "How many speakers are in Sphere in Las Vegas?", "acceptedAnswer": {"@type": "Answer", "text": "Sphere Entertainment says its system has about 1,600 fixed and 300 mobile HOLOPLOT modules containing 167,000 individually amplified drivers. Mix reported about 1,600 cabinets of nearly 100 drivers each. All the figures are official; no independent count has been published."}}]}</script><style>@font-face{font-family:'Big Shoulders Stencil';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/big-shoulders-stencil-latin-900-normal.woff2) format('woff2')}@font-face{font-family:'Big Shoulders Stencil';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-stencil-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Stack: flight-case black, stencil lettering, a VU-meter amber. The hub's instrument is a four-way stack you can sweep. */
+:root{
+  color-scheme:dark;
+  --bg:#0a0a0b; --paper:#141416; --paper2:#1e1e21; --ink:#f1ece2; --muted:#9d988e; --line:rgba(241,236,226,.13); --beam:#ffb000; --beam-ink:#170f00; --red:#ff4a3a; --blue:#5fe08a; --link:#ffb000; --hl:#3a2a00; --case:#060607; --case2:#111113; --etch:#b3ad9f; --glow:rgba(255,176,0,.28);
+  --f-display:"Big Shoulders Stencil","Oswald","Arial Narrow",Impact,sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#f1ede4; --paper:#faf7f0; --paper2:#e3ddcf; --ink:#141312; --muted:#625c52; --line:rgba(20,19,18,.16); --beam:#0b6b45; --beam-ink:#ffffff; --red:#c0391b; --blue:#a35a00; --link:#0a5a3a; --hl:#f3dc8a; --glow:rgba(11,107,69,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#f1ede4; --paper:#faf7f0; --paper2:#e3ddcf; --ink:#141312; --muted:#625c52; --line:rgba(20,19,18,.16); --beam:#0b6b45; --beam-ink:#ffffff; --red:#c0391b; --blue:#a35a00; --link:#0a5a3a; --hl:#f3dc8a; --glow:rgba(11,107,69,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.9rem,9.4vw,7rem)/.98 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);text-shadow:0 0 28px var(--glow);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.rig{max-width:37rem;width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:1rem;align-items:stretch}
+.boxes{min-height:clamp(17rem,34vw,25rem);display:flex;flex-direction:column;gap:5px;background:#050506;padding:7px;border-radius:5px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.box{position:relative;background:#19191c;border:1px solid #2c2c31;border-radius:3px;display:flex;align-items:center;justify-content:center;gap:9%;padding:.5rem;transition:border-color .12s,box-shadow .12s}
+.box::before,.box::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#3a3a40;top:5px}.box::before{left:5px}.box::after{right:5px}
+.box i{display:block;border-radius:50%;aspect-ratio:1;background:radial-gradient(circle,#0a0a0b 0 22%,#232327 23% 58%,#0e0e10 59% 66%,#2a2a2f 67%);transition:box-shadow .12s}
+.box span{position:absolute;left:7px;bottom:4px;font:800 .7rem/1 var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:#6b6b72}
+.b-hi{flex:1.1}.b-hi i{width:24%;border-radius:4px;aspect-ratio:2.6;background:linear-gradient(#0a0a0b,#26262b 45%,#0a0a0b)}
+.b-mid{flex:1.6}.b-mid i{width:30%}.b-low{flex:2.2}.b-low i{width:38%}.b-sub{flex:3}.b-sub i{width:43%}
+.box.on{border-color:#ffb000;box-shadow:0 0 22px rgba(255,176,0,.35),inset 0 0 18px rgba(255,176,0,.12)}.box.on span{color:#ffb000}
+.box.on i{box-shadow:0 0 0 2px rgba(255,176,0,.55),0 0 16px rgba(255,176,0,.4)}
+.rig.play .box.on i{animation:thump var(--t,.2s) ease-in-out infinite alternate}
+@keyframes thump{to{transform:scale(1.045)}}
+@media (prefers-reduced-motion:reduce){.rig.play .box.on i{animation:none}}
+.rd{background:var(--case);color:#f1ece2;border:1px solid rgba(241,236,226,.14);border-radius:5px;padding:.9rem 1rem;font-family:var(--f-mono);min-width:0}
+.rd p{display:flex;justify-content:space-between;gap:.6rem;margin:.35rem 0;font:400 .72rem/1.35 var(--f-mono);color:#9d988e}
+.rd p b{color:#f1ece2;font-weight:600;text-align:right}
+.rd .hz{display:block;border-bottom:1px solid rgba(241,236,226,.16);padding-bottom:.5rem;margin:0 0 .5rem}
+.rd .hz output{display:block;font:900 clamp(2rem,7vw,2.9rem)/1 var(--f-display);color:#ffb000;letter-spacing:.01em}
+.rd .hz b{display:block;text-align:left;font:800 1rem/1.2 var(--f-display);letter-spacing:.12em;text-transform:uppercase;margin-top:.2rem}
+.rd input[type=range]{width:100%;accent-color:#ffb000;margin:.5rem 0 .2rem}
+.rd .ctl{display:block;margin-top:.5rem}.rd .ctl span{display:block;font-size:.62rem;line-height:1.4;margin-top:.5rem}
+.rd button{font:600 .7rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:#ffb000;color:#170f00;border:0;border-radius:3px;padding:.6rem .8rem;cursor:pointer}
+.rd button[aria-pressed=true]{background:#ff4a3a;color:#fff}
+@media (max-width:420px){.rig{grid-template-columns:minmax(0,7.5rem) minmax(0,1fr);gap:.7rem}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn+sup.fn::before{content:",";margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#170f00}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Stack</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Channel list</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What a sound system is</span><span class="td">10 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From the megaphone to the Wall of Sound</span><span class="td">12 min</span></a></li><li><a href="/culture/"><span class="tn">03</span><span class="tt">Sound system culture: Kingston to London</span><span class="td">12 min</span></a></li><li><a href="/world/"><span class="tn">04</span><span class="tt">The street systems: the Bronx, free parties, pico and beyond</span><span class="td">12 min</span></a></li><li><a href="/speakers/"><span class="tn">05</span><span class="tt">How a loudspeaker works</span><span class="td">10 min</span></a></li><li><a href="/bass/"><span class="tn">06</span><span class="tt">Bass: why low end plays by different rules</span><span class="td">8 min</span></a></li><li><a href="/array/" aria-current=page class=on><span class="tn">07</span><span class="tt">The line array and what came after</span><span class="td">11 min</span></a></li><li><a href="/clubs/"><span class="tn">08</span><span class="tt">The famous rooms and the people who built them</span><span class="td">13 min</span></a></li><li><a href="/rooms/"><span class="tn">09</span><span class="tt">Why the room matters more than the speakers</span><span class="td">10 min</span></a></li><li><a href="/desk/"><span class="tn">10</span><span class="tt">The desk: front of house, monitors and the people</span><span class="td">11 min</span></a></li><li><a href="/loudness/"><span class="tn">11</span><span class="tt">Loudness, decibels and your ears</span><span class="td">11 min</span></a></li><li><a href="/rules/"><span class="tn">12</span><span class="tt">The rules: noise limits around the world</span><span class="td">10 min</span></a></li><li><a href="/systems/"><span class="tn">DB</span><span class="tt">Famous systems</span><span class="td"></span></a></li><li><a href="/makers/"><span class="tn">DB</span><span class="tt">Every maker</span><span class="td"></span></a></li><li><a href="/limits/"><span class="tn">DB</span><span class="tt">Noise limits by country</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">07</span> · about 11 min · updated December 2026</p>
+<h1>The line array and what came after</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-came-before-the-line-array">What came before the line array?</a></li><li><a href="#who-is-christian-heil">Who is Christian Heil?</a></li><li><a href="#what-makes-a-stack-of-boxes-a-line-source">What makes a stack of boxes a line source?</a></li><li><a href="#does-a-line-array-really-lose-only-3-db-per-doubling-of-distance">Does a line array really lose only 3 dB per doubling of distance?</a></li><li><a href="#why-do-line-arrays-hang-in-a-curve">Why do line arrays hang in a curve?</a></li><li><a href="#why-did-line-arrays-take-over-touring">Why did line arrays take over touring?</a></li><li><a href="#what-do-critics-say-about-line-arrays">What do critics say about line arrays?</a></li><li><a href="#what-is-immersive-or-object-based-live-sound">What is immersive or object-based live sound?</a></li><li><a href="#can-speakers-change-how-a-room-sounds">Can speakers change how a room sounds?</a></li><li><a href="#what-is-wave-field-synthesis">What is wave field synthesis?</a></li><li><a href="#how-many-speakers-are-in-sphere-in-las-vegas">How many speakers are in Sphere in Las Vegas?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil's company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6 dB for an ordinary speaker - but only above a certain frequency and only out to a certain distance, a limit the inventors printed in their own paper. Other makers soon built their own, and the curved hang became the shape of touring sound. The systems that followed stop treating speakers as left and right and place each sound in space.</p>
+<h3 id="what-came-before-the-line-array">What came before the line array?<a class="anchor" href="#what-came-before-the-line-array" aria-label="Link to this">#</a></h3>
+<p>A stack of speakers is an old idea. Harry Olson described the behavior of straight and curved line sources in <em>Elements of Acoustical Engineering</em> in 1940.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>The column loudspeaker, drivers stacked in one tall line, had a flaw. It narrowed the vertical coverage as promised, and it also threw secondary lobes of sound, off to the sides of the main beam, as loud as the beam itself.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<p>Concert systems went another way. Through the 1970s and 1980s the big rigs were clusters of boxes stacked or hung side by side, each covering its own patch, and where two boxes covered the same patch their outputs interfered. The results were comb filtering, hot spots and dead spots.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup> One step toward order was the shape of the cabinet: Meyer Sound's UPA-1 of 1980 was built as a trapezoid so that boxes could be tight-packed or splayed into arrays.<sup class="fn"><a href="#src-133" data-n="133">133</a></sup></p>
+<h3 id="who-is-christian-heil">Who is Christian Heil?<a class="anchor" href="#who-is-christian-heil" aria-label="Link to this">#</a></h3>
+<p>A physicist who ended up at concerts. Popular Science gives his doctorate as particle physics; Systems Contractor News says theoretical physics.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup><sup class="fn"><a href="#src-157" data-n="157">157</a></sup> The second account has a Pink Floyd concert pushing him toward working with bands.<sup class="fn"><a href="#src-157" data-n="157">157</a></sup> He founded a company called C.HEIL.TEA in September 1984. It became L-Acoustics, with headquarters at Marcoussis, south of Paris.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup></p>
+<p>In 1992 Heil and Marcel Urban presented a paper, "Sound Fields Radiated by Multiple Sound Sources Arrays", at the 92nd Audio Engineering Society convention in Vienna.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> The loudspeaker built on it, <strong>V-DOSC</strong>, the "Variable Curvature Line Source Array", dates from the same year.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup></p>
+<p>It caught on "first in France, then across Europe, then in the United States". Heil's own summary, three decades later: "This is the innovation that we brought to the industry."<sup class="fn"><a href="#src-157" data-n="157">157</a></sup></p>
+<h3 id="what-makes-a-stack-of-boxes-a-line-source">What makes a stack of boxes a line source?<a class="anchor" href="#what-makes-a-stack-of-boxes-a-line-source" aria-label="Link to this">#</a></h3>
+<p>The theory has a brand name, <strong>Wavefront Sculpture Technology</strong> (WST), and a paper that sets it out: Urban, Heil and Paul Bauman's presentation to the AES in New York in September 2001.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> It gives two conditions for a stack of separate boxes to act as a single continuous line. Either the radiating surfaces fill more than 80% of the array's height, or the sources sit less than half a wavelength apart.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<p>The second condition is easy for bass and very hard for treble. A half wavelength at high frequencies is a matter of millimeters, and no one can build drivers that small and that close. So the high end has to meet the first condition, and it has to meet a third: the wavefront leaving each box must be flat to within a quarter of a wavelength at the highest frequency. At 16 kHz that is about 5 millimeters.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<p>An ordinary horn fails that test, because the sound leaving its mouth is curved. That is why V-DOSC needed its DOSC waveguide, a part whose job is to deliver a flat wavefront where a horn would deliver a curved one.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> Stack enough flat ribbons with no gaps and the ear cannot tell them from one tall source.</p>
+<h3 id="does-a-line-array-really-lose-only-3-db-per-doubling-of-distance">Does a line array really lose only 3 dB per doubling of distance?<a class="anchor" href="#does-a-line-array-really-lose-only-3-db-per-doubling-of-distance" aria-label="Link to this">#</a></h3>
+<p>Sometimes. A <strong>point source</strong> spreads its energy over a sphere, and its level falls 6 dB each time the distance doubles. That is the inverse square law. An ideal <strong>line source</strong>, continuous and infinitely long, spreads over a cylinder and loses 3 dB.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> A real array is finite, so it is a hybrid, and the WST paper says where the change happens.</p>
+<p>Close to the array is the <strong>near field</strong>, where the wave is cylindrical and the loss is about 3 dB per doubling. Further out is the <strong>far field</strong>, where the array looks like a point and the loss is about 6 dB.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> The border between them moves out as frequency rises and with the square of the array's height. It also has a floor. Below a frequency set by the height there is no near field at all: a 4-meter array is a point source below about 80 Hz.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<p>Merlijn van Veen, who works for Meyer Sound, ran the numbers for a shorter hang in ProSoundWeb in 2023. A straight 2.5-meter array is a point source at every distance below about 135 Hz. The transition distance doubles with each octave and quadruples when the array's length doubles. He calls the 3 dB figure "very marketable".<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What it found</th>
+<th>Kind of evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Urban, Heil and Bauman, 2001<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></td>
+<td>3 dB per doubling in the near field, 6 dB in the far field; a 4 m array has no near field below about 80 Hz</td>
+<td>Theory, from the makers</td>
+</tr>
+<tr>
+<td>van Veen, 2023<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></td>
+<td>A 2.5 m straight array is a point source below about 135 Hz; curved, it trends to point-source behavior beyond roughly 8-16 m</td>
+<td>Prediction, anechoic</td>
+</tr>
+<tr>
+<td>Brown, 2010<sup class="fn"><a href="#src-158" data-n="158">158</a></sup></td>
+<td>Array about 1 m tall, measured from 1 m to 5.6 m: lows followed the inverse square law, highs followed the line-source rate</td>
+<td>Measurement</td>
+</tr>
+<tr>
+<td>Wiggins and Liston, 2021<sup class="fn"><a href="#src-159" data-n="159">159</a></sup></td>
+<td>From 30 cm to 3 m, a six-box line array fell about 3.4 dBA per doubling and a compact point-source box about 5.0 dBA</td>
+<td>Measurement: dummy head, A-weighted, one empty venue</td>
+</tr>
+</tbody>
+</table>
+<p>Pat Brown's measurement is the plainest statement of the hybrid. In his words, "the lower frequencies of the bandpass tracked the ISL, and the higher frequencies the IL" - inverse square law at the bottom, line-source behavior at the top. Line behavior reaches down "about 1-octave per doubling of length". His conclusion was that the small array did not fully defeat the inverse square law, but helped in the bands that carry speech.<sup class="fn"><a href="#src-158" data-n="158">158</a></sup></p>
+<p>The top end has its own problem. Air absorbs high frequencies, so over a long throw the treble can fall at 6 dB or more per doubling whatever the array is doing.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>The 2021 measurement has a point beyond the array question. Levels 30 cm from the loudspeakers were up to 8.6 dBA higher than at 1 meter, so that an hour at 1 meter is equivalent to about 8 minutes at 30 cm. The authors support keeping a minimum distance of about 1 meter between people and loudspeakers.<sup class="fn"><a href="#src-159" data-n="159">159</a></sup> More on that arithmetic is in <a href="/loudness/">the loudness chapter</a>.</p>
+<h3 id="why-do-line-arrays-hang-in-a-curve">Why do line arrays hang in a curve?<a class="anchor" href="#why-do-line-arrays-hang-in-a-curve" aria-label="Link to this">#</a></h3>
+<p>Because the audience is not all at the same distance. A hang with no splay between its boxes also makes high-frequency harshness worse.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>The classic shape is the <strong>J-array</strong>, with tapered splays: nearly straight at the top for the far seats, curving more toward the bottom to fill the front. For an audience whose back rows are a little over eight times as far away as its front, van Veen would expect about 1 degree between boxes at the top and at least 8 degrees at the bottom.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>The rule behind the curve is that the angle between boxes should be inversely proportional to the distance to the listeners they point at. Boxes aimed at the far seats are nearly parallel, so their outputs pile up. Boxes aimed at the front are splayed wide, so theirs spread out. In the same example the back rows are about 18 dB down on the front for a single speaker, and it takes at least 12 dB of steering from the array's shape to bring that to 6 dB or less.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>Heil and his co-authors call the field this produces "pseudo-cylindrical": 3 dB per doubling along the plane where the audience sits, which is the sculpture in the name.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> Van Veen argues that "pseudo-cylindrical" is the more accurate term for the whole business.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> The paper is plain about the cost. Curving an array extends its near field and lowers its level on axis, which trades throw for coverage.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<h3 id="why-did-line-arrays-take-over-touring">Why did line arrays take over touring?<a class="anchor" href="#why-did-line-arrays-take-over-touring" aria-label="Link to this">#</a></h3>
+<p>They fixed the old clusters' worst habit. Line arrays fitted with waveguides cut down the hot spots and dead spots.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup> Other makers built their own: JBL's VerTec arrived in 2000, d&amp;b audiotechnik's J-Series in 2006, Martin Audio's MLA in 2010 and RCF's HDL 20-A in 2012.<sup class="fn"><a href="#src-160" data-n="160">160</a></sup><sup class="fn"><a href="#src-161" data-n="161">161</a></sup><sup class="fn"><a href="#src-162" data-n="162">162</a></sup><sup class="fn"><a href="#src-135" data-n="135">135</a></sup></p>
+<p>A column of identical boxes on one frame also suits <a href="https://run.cold.fyi/">the way a tour travels</a>, and the makers have kept working on that side. L-Acoustics' K Series of 2008 improved weight and rigging, and the company says its L Series of 2023 needs "five times less action" to fly. One of its staff told Popular Science: "now you can spend time on site finessing things, not fixing them."<sup class="fn"><a href="#src-141" data-n="141">141</a></sup></p>
+<p>By its own count in 2024, L-Acoustics had systems in 10,000 venues and 12,500 registered users of its software.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup></p>
+<h3 id="what-do-critics-say-about-line-arrays">What do critics say about line arrays?<a class="anchor" href="#what-do-critics-say-about-line-arrays" aria-label="Link to this">#</a></h3>
+<p>Mostly that the headline number has been asked to carry too much. The 3 dB claim holds for some frequencies, over some distances, for arrays that are long enough, and the published work above says so in each case.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup><sup class="fn"><a href="#src-158" data-n="158">158</a></sup></p>
+<p>Three specific points recur. Bass is not controlled by the array unless the array is very long, which the WST paper itself states.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> The near field of a badly formed array can be rough: the same paper cites a 1997 measurement that found a 7 dB variation in level over one foot, close to an array of 23 drivers.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> And a hang with too little splay can sound harsh, because the treble is lost to the air over distance while the mid-highs arrive in full.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>Van Veen's assessment of a 2.5-meter curved array is that beyond roughly 8 to 16 meters "it's pretty much game-over" and it behaves like a point source. That is a prediction for anechoic conditions.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> None of this argues against the line array. It argues against the brochure.</p>
+<h3 id="what-is-immersive-or-object-based-live-sound">What is immersive or object-based live sound?<a class="anchor" href="#what-is-immersive-or-object-based-live-sound" aria-label="Link to this">#</a></h3>
+<p>A left-right system gives each listener a different mix depending on which hang is closer. <strong>Object-based mixing</strong> drops left and right. Each sound is an object placed at a position, and a processor works out which loudspeakers should play it. L-Acoustics, which introduced its version, L-ISA, in 2015, describes objects that are placed in space instead of assigned to a speaker, each with controls for pan, width, distance and elevation, so that a mix can move between systems of different sizes.<sup class="fn"><a href="#src-157" data-n="157">157</a></sup><sup class="fn"><a href="#src-163" data-n="163">163</a></sup></p>
+<p>In a concert hall this means at least five loudspeaker sources across the top of the stage in place of two. The benefits claimed for it are that a voice appears to come from the singer and not from the nearest hang, and that the mix needs less heavy equalization and compression to keep sounds apart.<sup class="fn"><a href="#src-164" data-n="164">164</a></sup></p>
+<p>d&amp;b audiotechnik's system is Soundscape, built on a signal engine called the DS100 with 64 inputs and 64 outputs and two pieces of software: En-Scene for placing objects and En-Space for emulating rooms.<sup class="fn"><a href="#src-164" data-n="164">164</a></sup> d&amp;b announced its official launch in February 2018, after almost five years of development.<sup class="fn"><a href="#src-165" data-n="165">165</a></sup> Meyer Sound released Spacemap Go in 2020.<sup class="fn"><a href="#src-133" data-n="133">133</a></sup></p>
+<p>The skeptics' line was written early. AudioTechnology's Christopher Holder, in 2018: "it's easy to dismiss immersive audio as the 3D glasses of live sound". Full 360-degree systems were rare then, and cost limited adoption.<sup class="fn"><a href="#src-164" data-n="164">164</a></sup> A working mixer's account in Sound On Sound adds two practical limits: spatial systems are "more expensive than stereo to fit and maintain", and "there is currently no simple way to take a mix from one object-based immersive format to another". Its example installations run from 12 speakers to more than 70.<sup class="fn"><a href="#src-166" data-n="166">166</a></sup></p>
+<p>It has reached big rooms all the same. Hans Zimmer used L-ISA at Resorts World Theatre in Las Vegas in September 2024.<sup class="fn"><a href="#src-157" data-n="157">157</a></sup></p>
+<h3 id="can-speakers-change-how-a-room-sounds">Can speakers change how a room sounds?<a class="anchor" href="#can-speakers-change-how-a-room-sounds" aria-label="Link to this">#</a></h3>
+<p>A related family of systems works on the room and leaves the mix alone. <strong>Active acoustics</strong> uses dozens of microphones and "scores of loudspeakers" to change a hall's apparent reverberation.<sup class="fn"><a href="#src-164" data-n="164">164</a></sup> Meyer Sound launched its version, Constellation, on May 12, 2006, at Zellerbach Hall.<sup class="fn"><a href="#src-133" data-n="133">133</a></sup> Holder's summary of it: "Pricey, powerful and potentially life changing."<sup class="fn"><a href="#src-164" data-n="164">164</a></sup> L-Acoustics has since added HYRISS, which combines active acoustics with spatial audio.<sup class="fn"><a href="#src-141" data-n="141">141</a></sup></p>
+<h3 id="what-is-wave-field-synthesis">What is wave field synthesis?<a class="anchor" href="#what-is-wave-field-synthesis" aria-label="Link to this">#</a></h3>
+<p>The most literal answer to the question of where a sound should appear to come from. <strong>Wave field synthesis</strong> was introduced by A.J. Berkhout at Delft University of Technology in 1988. It applies Huygens' principle: line a boundary with many small sources, drive each one correctly, and together they rebuild the original wavefront inside.<sup class="fn"><a href="#src-167" data-n="167">167</a></sup> A listener does not hear a phantom image between two speakers. The wave itself is reconstructed, so the source stays put as the listener walks around.</p>
+<p>The catch is the number of loudspeakers. A European research project, CARROUSO, ran from 2001 to 2003, and a cinema system using the technique opened in Ilmenau, Germany, on February 19, 2003.<sup class="fn"><a href="#src-167" data-n="167">167</a></sup> In 2007 TU Berlin fitted one of its larger lecture halls with 2,700 loudspeakers on 830 independent channels.<sup class="fn"><a href="#src-168" data-n="168">168</a></sup></p>
+<h3 id="how-many-speakers-are-in-sphere-in-las-vegas">How many speakers are in Sphere in Las Vegas?<a class="anchor" href="#how-many-speakers-are-in-sphere-in-las-vegas" aria-label="Link to this">#</a></h3>
+<p>The venue's answer is 167,000. Sphere Entertainment announced the system on July 24, 2023, as "Sphere Immersive Sound, powered by HOLOPLOT". By the announcement's figures it comprises about 1,600 permanently installed and 300 mobile HOLOPLOT X1 Matrix Array modules, containing 167,000 individually amplified drivers, for audiences of up to 20,000.<sup class="fn"><a href="#src-151" data-n="151">151</a></sup></p>
+<p>Mix's report at the time has about 1,600 cabinets of nearly 100 drivers each, and a proscenium array of 464 modules that the venue describes as the world's largest loudspeaker array.<sup class="fn"><a href="#src-169" data-n="169">169</a></sup></p>
+<p>None of it is visible. The system is "completely hidden behind Sphere's 160,000 square foot interior LED display plane", and software compensates for what the screen takes out of the sound on the way through.<sup class="fn"><a href="#src-151" data-n="151">151</a></sup><sup class="fn"><a href="#src-169" data-n="169">169</a></sup> The venue says it uses "3D Audio-Beamforming" and wave field synthesis, and lists "infrasound haptic seating" separately.<sup class="fn"><a href="#src-151" data-n="151">151</a></sup> <strong>Beamforming</strong> is the line array's idea taken to its end: time the signals to enough small drivers and the sound can be steered without moving anything. For a touring engineer who would prefer not to learn all of this in an afternoon, there is a preset that accepts a normal stereo mix.<sup class="fn"><a href="#src-169" data-n="169">169</a></sup></p>
+<p>Every one of those figures comes from Sphere or HOLOPLOT. No independent measurement of the system has been published.</p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Does a line array lose only 3 dB per doubling of distance?</dt><dd>Only in its near field, above a frequency set by its height and out to a distance that grows with frequency. Lower down and further away it behaves like a point source and loses 6 dB per doubling.</dd><dt>How many speakers are in Sphere in Las Vegas?</dt><dd>Sphere Entertainment says its system has about 1,600 fixed and 300 mobile HOLOPLOT modules containing 167,000 individually amplified drivers. Mix reported about 1,600 cabinets of nearly 100 drivers each. All the figures are official; no independent count has been published.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=stack.cold.fyi%20-%20array">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/bass/"><span>Previous</span>Bass: why low end plays by different rules</a><a class="nx" href="/clubs/"><span>Next</span>The famous rooms and the people who built them</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-133" value="133"><a href="https://meyersound.com/about/" rel="noopener" target="_blank">Meyer Sound: About</a></li><li id="src-135" value="135"><a href="https://www.rcf.it/en/timeline" rel="noopener" target="_blank">RCF: Timeline</a></li><li id="src-141" value="141"><a href="https://www.popsci.com/gear/l-acoustics-concert-sound-concepts-line-array-history-hyriss-immersive-audio-launch" rel="noopener" target="_blank">Popular Science: The physics of feeling - Inside the science and showcases of live sound pioneers L-Acoustics</a></li><li id="src-151" value="151"><a href="https://www.nasdaq.com/press-release/sphere-entertainment-unveils-the-most-advanced-concert-grade-audio-system-in-the" rel="noopener" target="_blank">Sphere Entertainment (via Nasdaq/PRNewswire): Sphere Entertainment unveils the most advanced concert-grade audio system</a></li><li id="src-155" value="155"><a href="https://www.prosoundweb.com/tech-topic-hyped-or-not/" rel="noopener" target="_blank">ProSoundWeb: Tech Topic - A Deep Dive Into The Behavior Of Line Arrays</a></li><li id="src-156" value="156"><a href="https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf" rel="noopener" target="_blank">L-Acoustics (AES Convention Paper 5488): Wavefront Sculpture Technology (Urban, Heil, Bauman, 2001)</a></li><li id="src-157" value="157"><a href="https://www.avnetwork.com/news/scn-hall-of-fame-2025-christian-heil" rel="noopener" target="_blank">Systems Contractor News: SCN Hall of Fame 2025 - Christian Heil</a></li><li id="src-158" value="158"><a href="https://www.prosoundtraining.com/site//line-array-attenuation-ideal-vis-actual/" rel="noopener" target="_blank">SynAudCon / Prosoundtraining: Line Array Attenuation - Ideal vs Actual</a></li><li id="src-159" value="159"><a href="https://nottingham-repository.worktribe.com/OutputFile/7675420" rel="noopener" target="_blank">Proceedings of the Institute of Acoustics: Sound pressure levels in close proximity to sound-reinforcement loudspeakers (Wiggins and Liston, 2021)</a></li><li id="src-160" value="160"><a href="https://www.tpimagazine.com/jbl-introduces-vertec-line-array-system-into-namm-tecnology-hall-of-fame/" rel="noopener" target="_blank">TPi: JBL introduces VerTec line array system into NAMM TECnology Hall of Fame (2019-01-24)</a></li><li id="src-161" value="161"><a href="https://lsionline.com/news/d-b-in-j-paris-siel-2006--ancy6n" rel="noopener" target="_blank">Lighting&amp;Sound International: d&amp;b in J&#x27;Paris - Siel 2006 (2006-02-06)</a></li><li id="src-162" value="162"><a href="https://www.prosoundweb.com/martin-audio-launches-mla-touring-system/" rel="noopener" target="_blank">ProSoundWeb: Martin Audio Launches MLA Touring System (2010-05-24)</a></li><li id="src-163" value="163"><a href="https://l-isa.l-acoustics.com/technology/overview" rel="noopener" target="_blank">L-Acoustics L-ISA: Technology overview</a></li><li id="src-164" value="164"><a href="https://www.audiotechnology.com/features/more-is-more-immersive-audio" rel="noopener" target="_blank">AudioTechnology: More is More - Immersive Audio</a></li><li id="src-165" value="165"><a href="https://www.dbaudio.com/global/en/about-db/press/newsroom/15022018-introducing-the-db-soundscape-the-evolution-of-the-listening-experience/" rel="noopener" target="_blank">d&amp;b audiotechnik: Introducing the d&amp;b Soundscape - the evolution of the listening experience (2018-02-15)</a></li><li id="src-166" value="166"><a href="https://www.soundonsound.com/techniques/spatial-audio-live-performance" rel="noopener" target="_blank">Sound On Sound: Spatial Audio For Live Performance (Halina Rice, September 2023)</a></li><li id="src-167" value="167"><a href="https://www.ioa.org.uk/system/files/proceedings/d_de_vries_mm_boone_wave_field_synthesis_and_analysis_the_state_of_the_art.pdf" rel="noopener" target="_blank">Proceedings of the Institute of Acoustics: Wave Field Synthesis and Analysis - The State of the Art (de Vries and Boone, 2003)</a></li><li id="src-168" value="168"><a href="https://www.aes.org/events/136/tours/?ID=3991" rel="noopener" target="_blank">Audio Engineering Society: AES Berlin 2014 technical tour - WellenFeld H 104, TU Berlin</a></li><li id="src-169" value="169"><a href="https://www.mixonline.com/live-sound/live-gear/hear-the-sphere-vegas-immersive-sound" rel="noopener" target="_blank">Mix: Hear the Sphere - Vegas Immersive Sound</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any manufacturer, sound company, venue, artist or agency named here. General information, not medical, legal or safety advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 289 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=stack.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("stack-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sy", "#systems"], ["ma", "#makers"], ["li", "#limits"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the stack: sweep a frequency, light the box that carries it, work out the wavelength; optional tone */
+  var rig = $("rig");
+  if (rig) {
+    var sl = $("i-hz"), tone = $("tone"), ctx = null, osc = null, gain = null;
+    var bands = [[100, "sub", "Subs"], [300, "low", "Bass"], [3000, "mid", "Mids"], [1e9, "hi", "Highs"]];
+    var what = [[45, "The bottom of a pipe organ"], [80, "Kick drum, sub bass"], [160, "Bass guitar"], [300, "The body of a snare"], [1000, "The human voice"], [3000, "Where speech gets its edge"], [8000, "Cymbals, consonants"], [1e9, "Air and shimmer"]];
+    var hz = function () { return 20 * Math.pow(1000, sl.value / 1000); };
+    var level = function (f) { return f < 60 ? 0.2 : f < 150 ? 0.12 : f < 1000 ? 0.06 : 0.035; };
+    function draw() {
+      var f = hz(), m = 343 / f, b = bands.filter(function (x) { return f < x[0]; })[0], w = what.filter(function (x) { return f < x[0]; })[0];
+      $("r-hz").textContent = f < 1000 ? Math.round(f) + " Hz" : (f / 1000).toFixed(f < 10000 ? 2 : 1) + " kHz";
+      $("r-box").textContent = b[2]; $("r-what").textContent = w[1];
+      $("r-wl").textContent = m >= 1 ? m.toFixed(1) + " m \u00b7 " + (m * 3.281).toFixed(1) + " ft" : (m * 100).toFixed(1) + " cm \u00b7 " + (m * 39.37).toFixed(1) + " in";
+      all(".box", rig).forEach(function (el) { el.classList.toggle("on", el.dataset.b === b[1]); });
+      rig.style.setProperty("--t", Math.max(0.06, Math.min(0.5, 12 / f)) + "s");
+      if (osc) { osc.frequency.setTargetAtTime(f, ctx.currentTime, 0.02); gain.gain.setTargetAtTime(level(f), ctx.currentTime, 0.03); }
+    }
+    function stop() { if (osc) { try { gain.gain.setTargetAtTime(0, ctx.currentTime, 0.02); osc.stop(ctx.currentTime + 0.15); } catch (e) {} osc = null; } rig.classList.remove("play"); tone.setAttribute("aria-pressed", "false"); tone.textContent = "Hear it"; }
+    sl.addEventListener("input", draw);
+    tone.addEventListener("click", function () {
+      if (osc) return stop();
+      try {
+        ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+        if (ctx.state === "suspended") ctx.resume();
+        osc = ctx.createOscillator(); gain = ctx.createGain(); gain.gain.value = 0;
+        osc.type = "sine"; osc.connect(gain); gain.connect(ctx.destination); osc.start();
+        rig.classList.add("play"); tone.setAttribute("aria-pressed", "true"); tone.textContent = "Stop"; draw();
+      } catch (e) { tone.hidden = true; }
+    });
+    document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); });
+    draw();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

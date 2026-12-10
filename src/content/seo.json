@@ -1,0 +1,72 @@
+{
+ "title": "The Stack: how sound systems work - speakers, bass, line arrays, sound system culture, clubs and loudness",
+ "description": "An independent, cited field guide to how sound systems work: every box in the chain, the Wall of Sound, Jamaican sound system culture, why bass goes through walls, the line array, the famous rooms, the desk and the noise limits.",
+ "paths": [
+  {
+   "who": "New to all of it",
+   "title": "The boxes",
+   "blurb": "What each box does, how a speaker moves air and why bass breaks the rules.",
+   "slugs": [
+    "basics",
+    "speakers",
+    "bass"
+   ]
+  },
+  {
+   "who": "Here for the culture",
+   "title": "The sound",
+   "blurb": "Kingston lawns, London blues dances, free parties, pic\u00f3 and sonideros.",
+   "slugs": [
+    "culture",
+    "world",
+    "history"
+   ]
+  },
+  {
+   "who": "Chasing a better room",
+   "title": "The room",
+   "blurb": "The line array, the clubs people talk about and why the room wins.",
+   "slugs": [
+    "array",
+    "clubs",
+    "rooms"
+   ]
+  },
+  {
+   "who": "Behind the desk or worried about your ears",
+   "title": "The level",
+   "blurb": "Front of house, decibels, what loud does to an ear and the limits.",
+   "slugs": [
+    "desk",
+    "loudness",
+    "rules"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a PA system and how does it work?",
+   "a": "A PA, or public address system, turns sound into an electrical signal, amplifies it and turns it back into sound aimed at an audience. The chain runs from microphone or player to mixing console, processing, power amplifier and loudspeaker, and it is the same in principle for one speaker or a stadium."
+  },
+  {
+   "q": "Who invented the sound system in Jamaica?",
+   "a": "Hedley Jones, a technician trained as an RAF radar engineer, built a powerful amplifier with a three-band equalizer around 1950, and Kingston hardware store owner Tom Wong wired it to a turntable and speakers. Wong, as Tom the Great Sebastian, is generally credited with the first real dancehall sound system. The scholar Julian Henriques calls Jones the inventor of the sound system set."
+  },
+  {
+   "q": "How long is a 40 Hz sound wave?",
+   "a": "About 23 feet. A wavelength is the speed of sound, 344 meters per second at sea level and 21 C, divided by the frequency, so a 20 Hz wave is about 17 meters long and a 20 kHz wave about 17 millimeters."
+  },
+  {
+   "q": "How loud is a concert in decibels?",
+   "a": "A WHO Bulletin paper says people at concerts, nightclubs and bars are exposed to levels that regularly exceed a continuous equivalent level of 100 dB. A trial at an Amsterdam outdoor festival, published in 2016, measured a time-averaged 100 dBA over four and a half hours. The WHO's 2022 venue standard recommends an average of no more than 100 dB over 15 minutes."
+  },
+  {
+   "q": "Who built the Paradise Garage sound system?",
+   "a": "Richard Long and Associates built and maintained it. David DePino says Long and DJ Larry Levan designed the system and the room was built around it, while Alex Rosner says he did the preliminary design and Long installed it."
+  },
+  {
+   "q": "What is a sound clash?",
+   "a": "A sound clash is a contest in which sound systems play against each other and the crowd decides the winner. Clashes were common in Jamaica by the 1950s, and Duke Vin won his first in Britain against Count Suckle at Lambeth Town Hall in 1956. Exclusive records and dubplates are the main weapons."
+  }
+ ]
+}

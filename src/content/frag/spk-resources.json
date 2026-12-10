@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Wavefront Sculpture Technology (Urban, Heil, Bauman, AES 2001)",
+  "url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf",
+  "why": "The primary document for the modern line array, including the limits its authors put on it."
+ },
+ {
+  "title": "A Deep Dive Into The Behavior Of Line Arrays (van Veen, ProSoundWeb, 2023)",
+  "url": "https://www.prosoundweb.com/tech-topic-hyped-or-not/",
+  "why": "A clear account of where the 3 dB per doubling claim holds and where it stops."
+ },
+ {
+  "title": "Direct Radiators Versus Horn Loading (Gander and Eargle, 1996)",
+  "url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf",
+  "why": "Horn and cone history with working numbers, by two JBL engineers."
+ },
+ {
+  "title": "The 'Power Alley' (Brusi, ProSoundWeb, 2024)",
+  "url": "https://www.prosoundweb.com/the-power-alley-discussion-solutions-to-the-troubling-interaction-of-subwoofers/",
+  "why": "Maps of what left and right subwoofer stacks do to an audience area."
+ },
+ {
+  "title": "Building Directional Subwoofer Arrays (Bush, ProSoundWeb, 2013)",
+  "url": "https://www.prosoundweb.com/tech-talk-building-directional-subwoofer-arrays/",
+  "why": "Cardioid and end-fire arrays with worked delays and spacings."
+ },
+ {
+  "title": "Sound pressure levels in close proximity to sound-reinforcement loudspeakers (Wiggins and Liston, 2021)",
+  "url": "https://nottingham-repository.worktribe.com/OutputFile/7675420",
+  "why": "An independent measurement of how level changes close to PA speakers."
+ }
+]

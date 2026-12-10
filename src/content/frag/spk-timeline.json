@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1874",
+  "label": "Siemens cone loudspeaker patent",
+  "detail": "The first patent to describe a cone loudspeaker.",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1925",
+  "label": "The hornless cone loudspeaker",
+  "detail": "Rice and Kellogg of General Electric describe the direct-radiating cone speaker.",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1967",
+  "label": "Crown DC300",
+  "detail": "A solid-state power amplifier from Elkhart, Indiana, credited with launching the era of the modern high-power amplifier.",
+  "source_url": "https://www.mixonline.com/technology/1967-crown-international-dc-300-power-amplifier-377968",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1984",
+  "label": "C.HEIL.TEA founded",
+  "detail": "Christian Heil founds the company that becomes L-Acoustics.",
+  "source_url": "https://www.popsci.com/gear/l-acoustics-concert-sound-concepts-line-array-history-hyriss-immersive-audio-launch",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1988",
+  "label": "Wave field synthesis introduced",
+  "detail": "A.J. Berkhout introduces the concept at Delft University of Technology.",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/d_de_vries_mm_boone_wave_field_synthesis_and_analysis_the_state_of_the_art.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1992",
+  "label": "V-DOSC and the Heil-Urban paper",
+  "detail": "Heil and Urban present their line-source paper at the AES convention in Vienna; V-DOSC is introduced the same year.",
+  "source_url": "https://www.popsci.com/gear/l-acoustics-concert-sound-concepts-line-array-history-hyriss-immersive-audio-launch",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1995",
+  "label": "Meyer MSL-4",
+  "detail": "Meyer Sound's first self-powered, high-level sound reinforcement loudspeaker, by the maker's date.",
+  "source_url": "https://meyersound.com/about/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2001-09",
+  "label": "Wavefront Sculpture Technology paper",
+  "detail": "Urban, Heil and Bauman set out the conditions for a stack of boxes to act as one line source (AES paper 5488).",
+  "source_url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006",
+  "label": "Eminent Technology rotary woofer",
+  "detail": "Eminent Technology says it introduced the world's first rotary woofer, the TRW-17 (maker's claim).",
+  "source_url": "https://eminent-tech.com/history/eminenthistory.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006-05-12",
+  "label": "Meyer Constellation launches",
+  "detail": "An active acoustics system that changes a room's apparent reverberation, launched at Zellerbach Hall.",
+  "source_url": "https://meyersound.com/about/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015",
+  "label": "L-ISA introduced",
+  "detail": "L-Acoustics' object-based live sound system.",
+  "source_url": "https://www.avnetwork.com/news/scn-hall-of-fame-2025-christian-heil",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-07-24",
+  "label": "Sphere Immersive Sound announced",
+  "detail": "Sphere Entertainment announces a HOLOPLOT system of 167,000 individually amplified drivers (official figure).",
+  "source_url": "https://www.nasdaq.com/press-release/sphere-entertainment-unveils-the-most-advanced-concert-grade-audio-system-in-the",
+  "era": "2000-now"
+ }
+]

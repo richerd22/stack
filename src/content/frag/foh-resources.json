@@ -1,0 +1,32 @@
+[
+ {
+  "title": "WHO: Global standard for safe listening venues and events (2022)",
+  "url": "https://www.who.int/publications/i/item/9789240043114",
+  "why": "The full 107-page text, with the six features and the measurement method."
+ },
+ {
+  "title": "ITU-T HSTP-SLD-Venue: Guidelines for safe listening at venues and events (2024)",
+  "url": "https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf",
+  "why": "The same standard in engineering language, a free PDF with microphone placement and the limits for children's events."
+ },
+ {
+  "title": "NIOSH: Criteria for a Recommended Standard: Occupational Noise Exposure (1998)",
+  "url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf",
+  "why": "Where the 85 dBA limit and the 3 dB exchange rate come from."
+ },
+ {
+  "title": "HSA Ireland: The Noise of Music (2009)",
+  "url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf",
+  "why": "A plain-language regulator's guide for venues, DJs and musicians, with typical levels by job."
+ },
+ {
+  "title": "Becky Pell: Hear At Last: A History Of Stage Monitoring (ProSoundWeb)",
+  "url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/",
+  "why": "A monitor engineer's account of foldback, wedges and in-ears, with names and dates."
+ },
+ {
+  "title": "Beach et al.: Regulations to reduce risk of hearing damage in concert venues (Bulletin of the WHO, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7265940",
+  "why": "A short open-access survey of what venue regulation exists and whether it is followed."
+ }
+]

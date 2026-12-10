@@ -1,0 +1,335 @@
+[
+ {
+  "name": "Canada-a-Go-Go and Carnival-a-Go-Go, New York World's Fair",
+  "place": "New York, USA",
+  "year": "1965",
+  "kind": "Venue",
+  "what": "Stereo discotheque systems for two fair pavilions. Rosner says they were the first stereo disco systems; Reverb dates them to 1964.",
+  "who": "Alex Rosner",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview"
+ },
+ {
+  "name": "The Loft",
+  "place": "New York, USA",
+  "year": "1970",
+  "kind": "Club",
+  "what": "Klipschorn loudspeakers, bi-amplified and tri-amplified. From about 1971, hung arrays of four JBL tweeters crossed over at about 5 kHz.",
+  "who": "Alex Rosner for David Mancuso",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview"
+ },
+ {
+  "name": "The Haven (\"Rosie\")",
+  "place": "New York, USA",
+  "year": "early 1970s",
+  "kind": "Club",
+  "what": "A red-painted custom stereo mixer with headphone cueing, level controls for two turntables and a tape deck, and a mic switch.",
+  "who": "Alex Rosner; played by Francis Grasso",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers"
+ },
+ {
+  "name": "Paradise Garage",
+  "place": "New York, USA",
+  "year": "1978",
+  "kind": "Club",
+  "what": "Richard Long and Associates system with Levan horn bass at the bottom of the arrays. Opened Valentine's Day weekend 1978; closed 1987. David DePino, quoted by Reverb, says the room was built to fit the system.",
+  "who": "Richard Long and Associates; DePino credits Long with Larry Levan, while Alex Rosner says he did the preliminary design",
+  "source_url": "https://reverb.com/news/the-disco-soundsystems-that-birthed-modern-dance-music"
+ },
+ {
+  "name": "Studio 54",
+  "place": "New York, USA",
+  "year": "",
+  "kind": "Club",
+  "what": "A Richard Long and Associates system, opened at about the same time as the Paradise Garage.",
+  "who": "Richard Long and Associates",
+  "source_url": "https://reverb.com/news/the-disco-soundsystems-that-birthed-modern-dance-music"
+ },
+ {
+  "name": "Zanzibar",
+  "place": "Newark, USA",
+  "year": "",
+  "kind": "Club",
+  "what": "A system built in the image of the Paradise Garage's. Tony Humphries played it.",
+  "who": "Richard Long",
+  "source_url": "https://daily.redbullmusicacademy.com/2016/05/richard-long-feature"
+ },
+ {
+  "name": "The Warehouse and \"The Box\"",
+  "place": "Chicago, USA",
+  "year": "",
+  "kind": "Club",
+  "what": "Richard Long systems, as named by RBMA.",
+  "who": "Richard Long",
+  "source_url": "https://daily.redbullmusicacademy.com/2016/05/richard-long-feature"
+ },
+ {
+  "name": "Eldorado Auto Skooter",
+  "place": "Coney Island, New York, USA",
+  "year": "",
+  "kind": "Venue",
+  "what": "A Richard Long system in a bumper-car arcade, reported in 2016 as the only Long system still surviving.",
+  "who": "Richard Long",
+  "source_url": "https://daily.redbullmusicacademy.com/2016/05/richard-long-feature"
+ },
+ {
+  "name": "Stereo",
+  "place": "Montreal, Canada",
+  "year": "1998",
+  "kind": "Club",
+  "what": "An afterhours club with a custom analog system inspired by the Paradise Garage.",
+  "who": "Angel Moraes with Brian Wilson",
+  "source_url": "https://www.bpm-mag.com/story/stereo-club-montreal-house-music-pioneer-angel-moares-passed-away"
+ },
+ {
+  "name": "Turbosound Festival System",
+  "place": "Glastonbury, UK",
+  "year": "mid-1970s",
+  "kind": "Concert system",
+  "what": "2 x 18-inch folded-horn bass, double 10-inch Turbo-loaded mid-high cabinets and horn-loaded compression drivers.",
+  "who": "Tony Andrews; Turbosound co-founded 1978 with Tim Isaac and John Newsham",
+  "source_url": "https://www.prosoundweb.com/evolving-sonic-landscape-funktion-one-co-founder-tony-andrews-on-the-history-influence-of-sound-systems-at-glastonbury-festival/"
+ },
+ {
+  "name": "The Glade, Glastonbury Festival",
+  "place": "Somerset, UK",
+  "year": "2023",
+  "kind": "Concert system",
+  "what": "Funktion-One Vero VX, first used at the festival here.",
+  "who": "Funktion-One (Tony Andrews)",
+  "source_url": "https://www.prosoundweb.com/evolving-sonic-landscape-funktion-one-co-founder-tony-andrews-on-the-history-influence-of-sound-systems-at-glastonbury-festival/"
+ },
+ {
+  "name": "Cielo",
+  "place": "New York, USA",
+  "year": "2015 (upgrade)",
+  "kind": "Club",
+  "what": "Funktion-One system, upgraded in 2015 with Tony Andrews visiting in person. Its owner called it the maker's first North American club; the original install date is not given.",
+  "who": "Funktion-One (Tony Andrews)",
+  "source_url": "https://lsionline.com/news/funktion-one-delivers-upgrades-to-major-venues-nqg0zn"
+ },
+ {
+  "name": "Output",
+  "place": "New York, USA",
+  "year": "2015 (upgrade)",
+  "kind": "Club",
+  "what": "Funktion-One system, upgraded in 2015 with Tony Andrews visiting in person; the original install date is not given.",
+  "who": "Funktion-One (Tony Andrews)",
+  "source_url": "https://lsionline.com/news/funktion-one-delivers-upgrades-to-major-venues-nqg0zn"
+ },
+ {
+  "name": "Berghain (main room)",
+  "place": "Berlin, Germany",
+  "year": "2005 (Mixmag) or 2004 (Wikipedia); replaced 2023",
+  "kind": "Club",
+  "what": "Funktion-One Dance Stacks, installed and tuned by Tony Andrews. Mixmag dates the first system to 2005; Funktion-One's Wikipedia entry lists 2004. Upgraded in 2015; replaced with a new Funktion-One system in 2023 after 18 years; no model list published.",
+  "who": "Funktion-One",
+  "source_url": "https://mixmag.net/read/berghain-updates-soundsystem-funktion-one-news"
+ },
+ {
+  "name": "Panorama Bar",
+  "place": "Berlin, Germany",
+  "year": "2017",
+  "kind": "Club",
+  "what": "A custom four-point linear array with six additional subwoofers, designed for a room of glass, concrete and tile.",
+  "who": "Studt-Akustik",
+  "source_url": "https://djmag.com/news/berghain-panorama-bar-has-installed-new-soundsystem-first-look"
+ },
+ {
+  "name": "fabric Room 1 (floor)",
+  "place": "London, UK",
+  "year": "1999; rebuilt 2025",
+  "kind": "Club",
+  "what": "Bodysonic transducers under the dancefloor with a quadraphonic speaker layout. In 2025, 36 Powersoft Mover transducers replaced the previous 450.",
+  "who": "Keith Reilly and Dave Parry (1999); fabric with Powersoft (2025)",
+  "source_url": "https://mixmag.net/read/fabric-upgrades-vibrating-room-1-dancefloor-first-time-in-25-years-1999-opening-news"
+ },
+ {
+  "name": "fabric Room 1 (speakers)",
+  "place": "London, UK",
+  "year": "2024 (upgrade)",
+  "kind": "Club",
+  "what": "Upgrade kept a 20-year-old Martin Audio W8L line array, four boxes, two a side, with new drivers, and added eight SHX218 subs under the stage, 10 iKON amplifiers and four FP12 booth monitors. Martin Audio has been in the room since about 2000.",
+  "who": "Martin Audio with fabric technical manager Matt Smith",
+  "source_url": "https://martin-audio.com/news/press-release/fabric-london-extends-enduring-relationship-with-martin-audio"
+ },
+ {
+  "name": "fabric Room 2",
+  "place": "London, UK",
+  "year": "2016",
+  "kind": "Club",
+  "what": "Pioneer Pro Audio XY Series on Powersoft K-series amplifiers, replacing a Martin Audio system; Pioneer says the old setup had been in for 14 years. Pioneer's release gives 26 speakers in the text and 32 in its itemized list.",
+  "who": "Pioneer Pro Audio",
+  "source_url": "https://www.pioneerdj.com/en/news/2016/pioneer-pro-audio-named-official-audio-partner-for-fabric-room-two/"
+ },
+ {
+  "name": "Ministry of Sound, The Box",
+  "place": "London, UK",
+  "year": "2016 (Atmos added)",
+  "kind": "Club",
+  "what": "Six custom five-way Martin Audio stacks, plus 16 CDD15 ceiling speakers on a 2.3 m grid added for a Dolby Atmos residency; the first night used 22 loudspeaker channels.",
+  "who": "Jason Baird (Martin Audio); Dolby",
+  "source_url": "https://martin-audio.com/news/press-release/the-development-of-the-ministry-of-sound-with-martin-audio"
+ },
+ {
+  "name": "Plastic People",
+  "place": "London, UK",
+  "year": "1990s-2015",
+  "kind": "Club",
+  "what": "A very dark room with a red Formula Sound mixer; who built the speakers is not recorded. Opened on Oxford Street, moved to Curtain Road, Shoreditch, and closed in January 2015.",
+  "who": "Ade Fakile (founder)",
+  "source_url": "https://factmag.com/2015/02/17/plastic-people-an-oral-history-fwd-cdr-co-op-ade"
+ },
+ {
+  "name": "Despacio",
+  "place": "Manchester, UK (debut)",
+  "year": "2013",
+  "kind": "Concert system",
+  "what": "Seven 11-foot stacks around the audience on McIntosh amplifiers, which the maker rates at nearly 50,000 watts. Vinyl only.",
+  "who": "James Murphy, David and Stephen Dewaele, John Klett, Jordan Acoustics, McIntosh",
+  "source_url": "https://www.mcintoshlabs.com/about/news/Despacio-Powered-by-McIntosh"
+ },
+ {
+  "name": "DC-10 Terrace",
+  "place": "Ibiza, Spain",
+  "year": "2010",
+  "kind": "Club",
+  "what": "Void Acoustics: eight triple-horn Air Motions and six Stasys X low-frequency cabinets, installed for Circo Loco nine days from order to completion. Later replaced by Loud Professional.",
+  "who": "Void Acoustics; installed by IbizaPA",
+  "source_url": "https://lsionline.com/news/void-turns-up-the-volume-in-ibiza-rtabnr"
+ },
+ {
+  "name": "Amnesia Terrace",
+  "place": "Ibiza, Spain",
+  "year": "2025 (rebuild)",
+  "kind": "Club",
+  "what": "KV2 Audio SL412 loudspeakers, VHD mid-bass and 16 VHD2.18J subwoofers, for a terrace the integrator describes as filled with 4,000 people at sunrise.",
+  "who": "KV2 Audio; integration by PLUSMUSIC",
+  "source_url": "https://edm.com/gear-tech/inside-rebuild-amnesia-legendary-ibiza-sound-system/"
+ },
+ {
+  "name": "Privilege",
+  "place": "Ibiza, Spain",
+  "year": "2017",
+  "kind": "Club",
+  "what": "Funktion-One Vero with new 32-inch bass horns, deployed for a 10-week Carl Cox and Resistance run.",
+  "who": "Funktion-One",
+  "source_url": "https://budx.mixmag.net/feature/ibizas-best-soundsystems"
+ },
+ {
+  "name": "Pacha",
+  "place": "Ibiza, Spain",
+  "year": "",
+  "kind": "Club",
+  "what": "d&b audiotechnik V-Series, tuned with the maker's R1 software.",
+  "who": "d&b audiotechnik",
+  "source_url": "https://budx.mixmag.net/feature/ibizas-best-soundsystems"
+ },
+ {
+  "name": "Hi Ibiza",
+  "place": "Ibiza, Spain",
+  "year": "",
+  "kind": "Club",
+  "what": "Adamson E12 arrays, S10 fills and E219 subs.",
+  "who": "Adamson",
+  "source_url": "https://budx.mixmag.net/feature/ibizas-best-soundsystems"
+ },
+ {
+  "name": "Ushuaia",
+  "place": "Ibiza, Spain",
+  "year": "",
+  "kind": "Club",
+  "what": "Adamson E15 arrays on custom towers.",
+  "who": "Adamson",
+  "source_url": "https://budx.mixmag.net/feature/ibizas-best-soundsystems"
+ },
+ {
+  "name": "Public Records, Sound Room",
+  "place": "Brooklyn, New York, USA",
+  "year": "2019",
+  "kind": "Club",
+  "what": "Four corner stacks, each with two Void Nexus XL subs, a custom OJAS Quad 15 enclosure, an Altec 1505B multicell horn and a FaitalPRO super-tweeter, on Void Bias and BGW amplifiers. Custom Isonoe mixer.",
+  "who": "Jason Ojeda (Global Audio) with Devon Turnbull (OJAS)",
+  "source_url": "https://www.prosoundweb.com/global-audio-adds-custom-sound-to-brooklyns-public-records-venue/"
+ },
+ {
+  "name": "Nowadays (outdoor)",
+  "place": "Queens, New York, USA",
+  "year": "2021",
+  "kind": "Club",
+  "what": "SBS Slammer R.T Series horn system in four ground stacks with 18-inch sub-bass horns, run without limiters or compressors, as described in the designer's awards entry.",
+  "who": "SBS Designs",
+  "source_url": "https://mondodrawards.com/2021/portfolio/nowadays/"
+ },
+ {
+  "name": "Precious Hall",
+  "place": "Japan",
+  "year": "",
+  "kind": "Club",
+  "what": "A Loft-style system that the owner built and brings in for special guests, as described by Colleen Murphy.",
+  "who": "Satoru Ogawa (owner)",
+  "source_url": "https://blog.pioneerdj.com/?p=5997"
+ },
+ {
+  "name": "Eagle",
+  "place": "Tokyo, Japan",
+  "year": "1967",
+  "kind": "Listening bar",
+  "what": "JBL 4344 MkII monitors, Accuphase C-280V preamp, Mark Levinson No.23.5L power amp and Yamaha GT-2000 turntables with Denon 103 cartridges. The jazz kissa opened in 1967.",
+  "who": "Masahiro Goto (owner)",
+  "source_url": "https://stereophile.com/content/brilliant-corners-23-japanese-kissaten"
+ },
+ {
+  "name": "Basie",
+  "place": "Ichinoseki, Japan",
+  "year": "1970s",
+  "kind": "Listening bar",
+  "what": "Custom speakers built by the owner in the 1970s, each described as the size of a refrigerator. Closed since the pandemic.",
+  "who": "Shoji Sugawara (owner)",
+  "source_url": "https://www.nationalgeographic.com/culture/article/japanese-jazz-kissa-cafe"
+ },
+ {
+  "name": "Black Forest",
+  "place": "Buenos Aires, Argentina",
+  "year": "2018",
+  "kind": "Listening bar",
+  "what": "Altec Lansing speakers on McIntosh amplifiers.",
+  "who": "Jali Wahlsten and Marcela Giscafre",
+  "source_url": "https://monocle.com/culture/global-audiophile-listening-bars/"
+ },
+ {
+  "name": "Spiritland",
+  "place": "London, UK",
+  "year": "",
+  "kind": "Listening bar",
+  "what": "A custom system reported in 2019, without a named source, to have cost close to GBP 500,000.",
+  "who": "Justin Greenslade built its set-up",
+  "source_url": "https://uk.news.yahoo.com/shush-enjoy-music-listening-bars-093735235.html"
+ },
+ {
+  "name": "Woodstock",
+  "place": "Bethel, New York, USA",
+  "year": "1969",
+  "kind": "Concert system",
+  "what": "16 loudspeaker arrays on 70-foot towers, driven by more than 20 McIntosh MC3500 valve amplifiers rated at 350 W each, with four modified Shure M67 mixers.",
+  "who": "Bill Hanley (Hanley Sound)",
+  "source_url": "https://www.shure.com/pt-BR/insights/the-history-of-the-sound-at-woodstock"
+ },
+ {
+  "name": "Wall of Sound (Grateful Dead)",
+  "place": "Cow Palace, California, USA (debut)",
+  "year": "1974",
+  "kind": "Concert system",
+  "what": "More than 600 speakers behind the band on 48 McIntosh MC2300 amplifiers, 28,800 W and 75 tons by the amplifier maker's account. Debuted March 23, 1974; last used October 1974.",
+  "who": "Owsley Stanley, per McIntosh",
+  "source_url": "https://www.mcintoshlabs.com/about/news/mcintosh-and-the-grateful-deads-wall-of-sound"
+ },
+ {
+  "name": "Sphere",
+  "place": "Las Vegas, USA",
+  "year": "2023",
+  "kind": "Venue",
+  "what": "About 1,600 permanently installed and 300 mobile Holoplot X1 modules with 167,000 individually amplified drivers, using beamforming and wave field synthesis behind the LED surface.",
+  "who": "Holoplot",
+  "source_url": "https://www.nasdaq.com/press-release/sphere-entertainment-unveils-the-most-advanced-concert-grade-audio-system-in-the"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "term": "A-weighting, dB(A)",
+  "definition": "A filter that follows the way the human ear responds to different frequencies; readings taken with it are given in dB(A).",
+  "section": "loudness",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ },
+ {
+  "term": "Absorption coefficient",
+  "definition": "A score from 0 to 1 for how much sound a surface soaks up. Zero is a perfect reflector, 1 is a perfect absorber such as an open window, and the score changes with frequency.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Agent of change",
+  "definition": "A planning principle: whoever introduces a change, such as new housing beside a music venue, is responsible for managing its noise impact.",
+  "section": "rooms",
+  "source_url": "https://www.designingbuildings.co.uk/wiki/Agent_of_change"
+ },
+ {
+  "term": "Aparelhagem",
+  "definition": "A sound-and-light party machine from Belém, in the Brazilian state of Pará.",
+  "section": "world",
+  "source_url": "https://dol.com.br/especiais/873687/desde-1945-descubra-como-surgiram-as-aparelhagens-no-para"
+ },
+ {
+  "term": "Bass reflex",
+  "definition": "A vented or ported cabinet whose tuned port adds output near its tuning frequency; about 3 dB more efficient than a sealed box of the same size.",
+  "section": "speakers",
+  "source_url": "https://blogs.qsc.com/live-sound/?p=3025"
+ },
+ {
+  "term": "Bi-amp / tri-amp",
+  "definition": "Separate amplifiers for each band after the crossover. Woodstock's cabinets were tri-amped in 1969.",
+  "section": "basics",
+  "source_url": "https://www.cepro.com/news/mcintosh_recalls_woodstock_festivals_50th_anniversary/11088/"
+ },
+ {
+  "term": "Bi-amplification and tri-amplification",
+  "definition": "Splitting the signal into two or three frequency bands and giving each its own amplifier.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview"
+ },
+ {
+  "term": "Blues dance",
+  "definition": "A paying house party with a hired sound system in postwar Black Britain; also called a shebeen.",
+  "section": "culture",
+  "source_url": "https://direct.djmag.com/features/history-uk-sound-system-culture"
+ },
+ {
+  "term": "Box men",
+  "definition": "The old term for the crew who carry, stack and wire the boxes; Stone Love calls them maintenance crew.",
+  "section": "culture",
+  "source_url": "https://afropop.org/articles/julian-henriques-interview"
+ },
+ {
+  "term": "C-weighting, dB(C)",
+  "definition": "A wide-band weighting used to measure peak, impact or explosive noise; readings taken with it are given in dB(C).",
+  "section": "loudness",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ },
+ {
+  "term": "Cardioid sub array",
+  "definition": "Subwoofers arranged with delay and a polarity flip so that bass cancels behind the array.",
+  "section": "bass",
+  "source_url": "https://www.prosoundweb.com/moving-air-inside-subwoofer-designs-configurations/4/"
+ },
+ {
+  "term": "Class D",
+  "definition": "A switching amplifier whose output transistors are fully on or off, using pulse-width modulation; over 90% efficient, and not digital.",
+  "section": "speakers",
+  "source_url": "https://www.soundonsound.com/techniques/what-class-d-amplification"
+ },
+ {
+  "term": "Compression driver",
+  "definition": "A small diaphragm that squeezes air into the throat of a horn; about 30% efficient in practice, against a theoretical 50%.",
+  "section": "speakers",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf"
+ },
+ {
+  "term": "Compressor",
+  "definition": "Evens out changes in volume.",
+  "section": "basics",
+  "source_url": "https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html"
+ },
+ {
+  "term": "Critical distance",
+  "definition": "The distance from a loudspeaker at which its direct sound and the room's reflections are equally loud. Beyond it the room dominates.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Crossfader",
+  "definition": "A horizontal fader that blends between two channels. It arrived in 1977 on the Citronic SMP101 and the GLI PMX 7000.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers"
+ },
+ {
+  "term": "Crossover",
+  "definition": "Splits one signal into frequency bands so each driver gets only the range it is built for.",
+  "section": "basics",
+  "source_url": "https://andertons.co.uk/pa-system-guide"
+ },
+ {
+  "term": "Dance Stack",
+  "definition": "Funktion-One's club stack, used in the first Berghain main-room system.",
+  "section": "clubs",
+  "source_url": "https://mixmag.net/read/berghain-updates-soundsystem-funktion-one-news"
+ },
+ {
+  "term": "Dante",
+  "definition": "Audinate's system for carrying many audio channels over network gear; Audinate was spun out of NICTA in 2006 to commercialize it.",
+  "section": "desk",
+  "source_url": "https://www.audinate.com/about/history"
+ },
+ {
+  "term": "Decibel (dB)",
+  "definition": "A step on a ratio scale: 3 dB more is double the sound energy and 10 dB more is 10 times the energy.",
+  "section": "loudness",
+  "source_url": "https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf"
+ },
+ {
+  "term": "Deejay",
+  "definition": "In Jamaican usage, the voice on the microphone who chats or toasts over the records; elsewhere called the MC.",
+  "section": "culture",
+  "source_url": "https://eprints-gro.gold.ac.uk/1710/1/MEDCO_Henriques_2007a.pdf"
+ },
+ {
+  "term": "Delay tower",
+  "definition": "A second set of speakers further back in a large crowd, delayed so its sound arrives together with the sound from the main PA.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/the-top-10-technical-concepts-you-should-know/"
+ },
+ {
+  "term": "DI box",
+  "definition": "Takes an instrument cable in and gives the mixer a signal on an XLR connector.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Diffusion",
+  "definition": "Spreading reflected sound over a wide area with a diffuser, a surface that reflects rather than absorbs, to break up hard reflections.",
+  "section": "rooms",
+  "source_url": "https://www.soundonsound.com/sound-advice/q-when-are-diffusors-good-idea"
+ },
+ {
+  "term": "Dolby Atmos",
+  "definition": "An audio format that places sounds as objects in a room, including overhead. Ministry of Sound ran a club residency with it through 2016.",
+  "section": "clubs",
+  "source_url": "https://www.soundonsound.com/techniques/dolby-atmos-ministry-sound"
+ },
+ {
+  "term": "Driver",
+  "definition": "The part of a loudspeaker that moves air: a voice coil in a magnet's field, attached to a cone or diaphragm.",
+  "section": "speakers",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/spk.html"
+ },
+ {
+  "term": "DSP",
+  "definition": "Digital signal processing, often inside the amplifier, used to fit the output to the speakers and the room.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Dubplate",
+  "definition": "A one-off disc cut for a sound system, often before a tune is on sale, used as a weapon in a clash.",
+  "section": "culture",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/08/the-roots-of-dub"
+ },
+ {
+  "term": "Efficiency",
+  "definition": "Acoustic power out divided by electrical power in.",
+  "section": "speakers",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/m_gander_j_eargle_direct_radiators_versus_horn_loading_design_principles_and_historical_perspective_in_sou.pdf"
+ },
+ {
+  "term": "End-fire array",
+  "definition": "Subwoofers in a row front to back, each delayed so that output builds toward the audience and cancels behind.",
+  "section": "bass",
+  "source_url": "https://www.prosoundweb.com/tech-talk-building-directional-subwoofer-arrays/"
+ },
+ {
+  "term": "Engineer (sound system)",
+  "definition": "The crew member who designs, builds, maintains and tunes the set.",
+  "section": "culture",
+  "source_url": "https://eprints-gro.gold.ac.uk/1710/1/MEDCO_Henriques_2007a.pdf"
+ },
+ {
+  "term": "Equalizer (EQ)",
+  "definition": "Boosts or cuts chosen frequency bands.",
+  "section": "basics",
+  "source_url": "https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html"
+ },
+ {
+  "term": "Exchange rate",
+  "definition": "How many decibels halve the permitted exposure time: 3 for NIOSH, 5 for OSHA.",
+  "section": "loudness",
+  "source_url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf"
+ },
+ {
+  "term": "Exclusive",
+  "definition": "A record only one sound has, often with its label scratched off so rivals cannot identify it.",
+  "section": "culture",
+  "source_url": "https://99percentinvisible.org/episode/511-wickedest-sound/transcript/"
+ },
+ {
+  "term": "Feedback",
+  "definition": "The squeal when sound from a loudspeaker is picked up again by the microphone feeding it and goes round the loop until it rings.",
+  "section": "desk",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/feedback-fact-and-fiction"
+ },
+ {
+  "term": "FIR filter",
+  "definition": "A digital filter defined by its own impulse response that can shape phase as well as level, at the cost of delay.",
+  "section": "speakers",
+  "source_url": "https://www.prosoundweb.com/another-tool-in-the-box-a-conceptual-explanation-of-fir-filters/"
+ },
+ {
+  "term": "Flown PA",
+  "definition": "Speakers hung in the air from a frame or grid above the audience.",
+  "section": "history",
+  "source_url": "https://fohonline.com/?p=381315"
+ },
+ {
+  "term": "FOH engineer",
+  "definition": "The person who mixes what the audience hears.",
+  "section": "desk",
+  "source_url": "https://pro.harman.com/insights/entertainment/touring/on-tour-with-front-of-house-tech-and-systems-engineer-brendan-hines/"
+ },
+ {
+  "term": "Foldback",
+  "definition": "Sending a mix back to the stage so performers can hear themselves.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Free party",
+  "definition": "An unlicensed, free-entry rave run by a sound system, or rig.",
+  "section": "world",
+  "source_url": "https://ra.co/news/77299"
+ },
+ {
+  "term": "Front of house (FOH)",
+  "definition": "The audience side of a show. The FOH mixing position sits out in the room with the crowd.",
+  "section": "desk",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/8._liston_k.pdf"
+ },
+ {
+  "term": "Gain before feedback",
+  "definition": "How loud a system can go before it rings. Shure says overall gain drops 3 dB each time the number of open microphones doubles.",
+  "section": "desk",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/feedback-fact-and-fiction"
+ },
+ {
+  "term": "Ground stack",
+  "definition": "Speakers piled up from the floor: bass cabinets at the bottom, mids and highs on top, sometimes on scaffolding.",
+  "section": "history",
+  "source_url": "https://www.prosoundweb.com/modern-pioneers-the-history-of-pa-part-2/3/"
+ },
+ {
+  "term": "Horn",
+  "definition": "A tapered flare between a driver and the air that raises efficiency and controls where the sound goes.",
+  "section": "speakers",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/spk.html"
+ },
+ {
+  "term": "In-ear monitors (IEMs)",
+  "definition": "Earphones, often custom-molded, that carry a performer's mix in place of wedges.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "J-array",
+  "definition": "A line array with tapered splays: nearly straight at the top for long throw, curving more toward the bottom to cover the front.",
+  "section": "array",
+  "source_url": "https://www.prosoundweb.com/tech-topic-hyped-or-not/"
+ },
+ {
+  "term": "J-horn",
+  "definition": "Richard Long's handmade bass cabinet with a scoop at the bottom.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2016/05/richard-long-feature"
+ },
+ {
+  "term": "Jazz kissa",
+  "definition": "A Japanese cafe or bar built around listening to jazz records on a high-quality system. The first, Blackbird, opened in Tokyo in 1929.",
+  "section": "rooms",
+  "source_url": "https://www.nationalgeographic.com/culture/article/japanese-jazz-kissa-cafe"
+ },
+ {
+  "term": "Klipschorn",
+  "definition": "A large corner horn loudspeaker, 5 feet tall. Alex Rosner installed them at the Loft in New York.",
+  "section": "clubs",
+  "source_url": "https://uk.news.yahoo.com/shush-enjoy-music-listening-bars-093735235.html"
+ },
+ {
+  "term": "LAeq,T",
+  "definition": "The A-weighted equivalent continuous level: the steady level with the same energy as the real, varying sound over time T.",
+  "section": "loudness",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf"
+ },
+ {
+  "term": "Levan horn",
+  "definition": "The bass horn Richard Long built for the Paradise Garage, placed at the bottom of the arrays and named for DJ Larry Levan.",
+  "section": "clubs",
+  "source_url": "https://reverb.com/news/the-disco-soundsystems-that-birthed-modern-dance-music"
+ },
+ {
+  "term": "Limiter",
+  "definition": "A ceiling on signal level that protects amplifiers and speakers. Woodstock ran four LA-2A limiters ahead of its power amps.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/es-LATAM/articulos/the-history-of-the-sound-at-woodstock"
+ },
+ {
+  "term": "Line source",
+  "definition": "A tall, continuous source whose level falls about 3 dB per doubling of distance within its near field.",
+  "section": "array",
+  "source_url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf"
+ },
+ {
+  "term": "Listening bar",
+  "definition": "A bar where recorded music played on a high-end system is the main event.",
+  "section": "rooms",
+  "source_url": "https://www.nationalgeographic.com/travel/article/what-are-listening-bars-and-where-to-find-the-best-in-tokyo"
+ },
+ {
+  "term": "Mains",
+  "definition": "The main loudspeakers facing the audience, usually either side of the stage.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Mixing console",
+  "definition": "The mixer, board or desk: every source gets a channel with level and tone controls, and the channels are blended.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Monitor (wedge)",
+  "definition": "A speaker pointed at the performers so they can hear themselves; the wedge is the floor version.",
+  "section": "basics",
+  "source_url": "https://reverb.com/news/charlie-watkins-wem-pa-and-the-rise-of-festival-sound"
+ },
+ {
+  "term": "Monitor engineer",
+  "definition": "The person who mixes what the performers hear on stage.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Music Noise Level (MNL)",
+  "definition": "The UK Pop Code's measure of concert sound at neighbors' buildings, taken over 15 minutes at 1 m from the facade.",
+  "section": "rules",
+  "source_url": "https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf"
+ },
+ {
+  "term": "Mutual coupling",
+  "definition": "Subwoofers placed within a quarter to half wavelength of each other acting as one larger source, for up to 6 dB more output.",
+  "section": "bass",
+  "source_url": "https://blogs.qsc.com/live-sound/what-does-subwoofers-mutual-coupling-mean/"
+ },
+ {
+  "term": "Object-based mixing",
+  "definition": "Placing each sound at a position in space and letting a processor work out which loudspeakers play it.",
+  "section": "array",
+  "source_url": "https://l-isa.l-acoustics.com/technology/overview"
+ },
+ {
+  "term": "PA (public address)",
+  "definition": "Gear that amplifies a source and spreads it to a larger audience. Also called a sound reinforcement system.",
+  "section": "basics",
+  "source_url": "https://au.yamaha.com/en/education/greatstart/articles/music-technology/pro-audio.html"
+ },
+ {
+  "term": "Paredão",
+  "definition": "A wall of stacked speakers mounted on or towed by a vehicle in Brazil.",
+  "section": "world",
+  "source_url": "https://www.correio24horas.com.br/somsalvador/cultura-do-paredao-se-impoe-com-forca-na-cidade-de-salvador-0324"
+ },
+ {
+  "term": "Passive speaker",
+  "definition": "A loudspeaker with no amplifier inside; it needs an external one.",
+  "section": "basics",
+  "source_url": "https://andertons.co.uk/pa-system-guide"
+ },
+ {
+  "term": "Picó",
+  "definition": "A mobile, usually family-owned sound system of Colombia's Caribbean coast; its selector is a picotero.",
+  "section": "world",
+  "source_url": "https://daily.bandcamp.com/features/pico-sound-system-culture-from-the-colombian-caribbean-feature"
+ },
+ {
+  "term": "Point source",
+  "definition": "A source whose level falls 6 dB per doubling of distance, following the inverse square law.",
+  "section": "array",
+  "source_url": "https://www.prosoundweb.com/tech-topic-hyped-or-not/"
+ },
+ {
+  "term": "Power alley",
+  "definition": "The strip down the middle between left and right sub stacks where their outputs add; cancellations sit on either side.",
+  "section": "bass",
+  "source_url": "https://www.prosoundweb.com/the-power-alley-discussion-solutions-to-the-troubling-interaction-of-subwoofers/"
+ },
+ {
+  "term": "Power amplifier",
+  "definition": "Raises the mixer's small signal enough to drive a loudspeaker.",
+  "section": "basics",
+  "source_url": "https://www.thomann.co.uk/onlineexpert_page_choosing_a_pa_system_sound_sources_signal_paths.html"
+ },
+ {
+  "term": "Powered speaker",
+  "definition": "A loudspeaker with its amplifier built in. Also called active.",
+  "section": "basics",
+  "source_url": "https://www.crutchfield.com/learn/live-sound-buying-guide.html?c=29"
+ },
+ {
+  "term": "Quadraphonic",
+  "definition": "Four speaker groups around the audience with sound moved between them, as Pink Floyd did with the Azimuth Co-ordinator.",
+  "section": "history",
+  "source_url": "https://collections.vam.ac.uk/item/O76817/sound-equipment-azimuth-azimuth-co-ordinator/"
+ },
+ {
+  "term": "Room mode",
+  "definition": "A standing wave between room surfaces at a frequency set by the room's dimensions, producing bass peaks and dips.",
+  "section": "bass",
+  "source_url": "https://www.soundonsound.com/techniques/room-improvement"
+ },
+ {
+  "term": "Rotary mixer",
+  "definition": "A DJ mixer with knobs for channel levels and no crossfader. The Bozak CMA-10-2DL and the UREI 1620 set the pattern.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers"
+ },
+ {
+  "term": "RT60 (reverberation time)",
+  "definition": "How long a sound takes to fade by 60 dB after the source stops. Small rooms are typically under 1 second, concert halls often over 2.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Sabin",
+  "definition": "The unit of sound absorption: the absorption of one square foot of perfectly absorbing surface. Named for Wallace Sabine.",
+  "section": "rooms",
+  "source_url": "https://britannica.com/science/acoustics/Reverberation-time"
+ },
+ {
+  "term": "Sealed box",
+  "definition": "An airtight cabinet that traps the driver's rear wave; bass rolls off at 12 dB per octave below its resonance.",
+  "section": "speakers",
+  "source_url": "https://blogs.qsc.com/live-sound/?p=3025"
+ },
+ {
+  "term": "Selector",
+  "definition": "The crew member who chooses and plays the records.",
+  "section": "culture",
+  "source_url": "https://eprints-gro.gold.ac.uk/1710/1/MEDCO_Henriques_2007a.pdf"
+ },
+ {
+  "term": "Set",
+  "definition": "The equipment itself: amplifiers, preamps, effects, crossovers and speaker boxes.",
+  "section": "culture",
+  "source_url": "https://eprints-gro.gold.ac.uk/1710/1/MEDCO_Henriques_2007a.pdf"
+ },
+ {
+  "term": "Side fills",
+  "definition": "Speakers at the edges of the stage that fire a full mix across it.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Signal chain",
+  "definition": "The order sound travels through a system: microphone or player, console, processing, amplifier, loudspeaker.",
+  "section": "basics",
+  "source_url": "https://www.thomann.co.uk/onlineexpert_page_choosing_a_pa_system_sound_sources_signal_paths.html"
+ },
+ {
+  "term": "Slave amp",
+  "definition": "Charlie Watkins' name for a WEM transistor amplifier built to be added to other amplifiers, so one PA could grow by stacking more of them.",
+  "section": "history",
+  "source_url": "https://www.soundonsound.com/people/charlie-watkins"
+ },
+ {
+  "term": "Snake (multicore)",
+  "definition": "A thick cable that carries every stage signal to the console; digital consoles replaced it with fiber or network cable.",
+  "section": "desk",
+  "source_url": "https://lsionline.com/news/webb-and-doyle-introduce-digico-rsquo-s-d5-live-at-plasa--rda1v7"
+ },
+ {
+  "term": "Sonic dominance",
+  "definition": "Julian Henriques' term for being placed inside sound at a dancehall session.",
+  "section": "culture",
+  "source_url": "https://eprints-gro.gold.ac.uk/4257/1/HenriquesSonicBodiesIntro.pdf"
+ },
+ {
+  "term": "Sound clash",
+  "definition": "A contest between sound systems playing against each other, decided by the crowd.",
+  "section": "culture",
+  "source_url": "https://99percentinvisible.org/episode/511-wickedest-sound/transcript/"
+ },
+ {
+  "term": "Sound horeg",
+  "definition": "Truck-mounted towers of loudspeakers and subwoofers at street parties in East Java, Indonesia.",
+  "section": "world",
+  "source_url": "https://www.dawn.com/news/1936883"
+ },
+ {
+  "term": "Sound system (Jamaican sense)",
+  "definition": "A crew plus its own custom-built set of amplifiers and speaker stacks, playing records to a dance.",
+  "section": "culture",
+  "source_url": "https://eprints-gro.gold.ac.uk/1710/1/MEDCO_Henriques_2007a.pdf"
+ },
+ {
+  "term": "Standing wave",
+  "definition": "A fixed pattern of loud and quiet spots that forms when the distance between parallel surfaces, or a multiple of it, equals the wavelength of a frequency.",
+  "section": "rooms",
+  "source_url": "https://www.prosoundweb.com/unique-signatures-breaking-down-acoustic-behavior-to-understand-how-sound-reacts-in-rooms/"
+ },
+ {
+  "term": "Static sound system",
+  "definition": "A stationary sound system playing at a fixed spot at Notting Hill Carnival.",
+  "section": "culture",
+  "source_url": "https://nhcarnival.org/?p=152"
+ },
+ {
+  "term": "String up",
+  "definition": "To assemble and wire a sound system's set at a venue.",
+  "section": "culture",
+  "source_url": "https://eprints.goldsmiths.ac.uk/22858/1/502410.pdf"
+ },
+ {
+  "term": "Systems engineer",
+  "definition": "The person responsible for how the PA is rigged, powered, controlled, time-aligned and tuned.",
+  "section": "desk",
+  "source_url": "https://pro.harman.com/insights/entertainment/touring/on-tour-with-front-of-house-tech-and-systems-engineer-brendan-hines/"
+ },
+ {
+  "term": "Tactile floor",
+  "definition": "A dancefloor with transducers underneath that shake it, so bass is felt through the body. fabric in London opened with one in 1999.",
+  "section": "clubs",
+  "source_url": "https://mixmag.net/read/fabric-upgrades-vibrating-room-1-dancefloor-first-time-in-25-years-1999-opening-news"
+ },
+ {
+  "term": "Teknival",
+  "definition": "A multi-day free gathering of many sound systems.",
+  "section": "world",
+  "source_url": "https://www.publicsenat.fr/actualites/politique/rave-parties-quelles-legislations-chez-nos-voisins-europeens"
+ },
+ {
+  "term": "Temporary threshold shift",
+  "definition": "A short-lived drop in hearing after loud sound; the Amsterdam festival trial counted a drop of 10 dB or more.",
+  "section": "loudness",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145740"
+ },
+ {
+  "term": "Time alignment",
+  "definition": "Delaying speakers or drivers so that their sound arrives together.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/timing-is-everthing-lessons-learned-back-in-the-day-in-building-large-scale-loudspeaker-systems/"
+ },
+ {
+  "term": "Tweeter array",
+  "definition": "A cluster of high-frequency drivers hung over a dancefloor. Alex Rosner built them for the Loft around 1971 at David Mancuso's urging: four JBL tweeters per box, crossed over at about 5 kHz.",
+  "section": "clubs",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/02/alex-rosner-interview"
+ },
+ {
+  "term": "Version",
+  "definition": "An alternate cut of a record, mostly without the vocal, used for deejaying over; by the mid-1970s most reggae singles carried one on the flip side.",
+  "section": "culture",
+  "source_url": "https://daily.redbullmusicacademy.com/2018/08/the-roots-of-dub"
+ },
+ {
+  "term": "Voice coil",
+  "definition": "A coil of wire in a magnet's gap; the amplifier's current pushes it back and forth, and it drives the cone.",
+  "section": "speakers",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/spk.html"
+ },
+ {
+  "term": "Wave field synthesis",
+  "definition": "Rebuilding a sound's wavefront from many closely spaced small loudspeakers, after Huygens' principle.",
+  "section": "array",
+  "source_url": "https://www.ioa.org.uk/system/files/proceedings/d_de_vries_mm_boone_wave_field_synthesis_and_analysis_the_state_of_the_art.pdf"
+ },
+ {
+  "term": "Wavefront Sculpture Technology",
+  "definition": "L-Acoustics' published conditions for a stack of boxes to behave as one continuous line source.",
+  "section": "array",
+  "source_url": "https://www.l-acoustics.com/wp-content/uploads/2026/06/Wavefront_Sculpture_Technology_convention.pdf"
+ },
+ {
+  "term": "Wedge",
+  "definition": "A floor loudspeaker angled up at the performer.",
+  "section": "desk",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "WMAS",
+  "definition": "Wireless Multichannel Audio Systems: wideband digital wireless that carries many microphone and in-ear channels in one block of spectrum.",
+  "section": "desk",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-10-18/html/2024-23959.htm"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "q": "On Christmas Eve 1915, a crowd heard a carol concert through an early loudspeaker outside which building?",
+  "options": [
+   "Carnegie Hall",
+   "San Francisco City Hall",
+   "The White House",
+   "Madison Square Garden"
+  ],
+  "answer": 1,
+  "why": "About 100,000 people heard it outside San Francisco City Hall, through a system built by Magnavox's founders, amplified by about 10 watts.",
+  "section": "history"
+ },
+ {
+  "q": "How long is one wave of a 20 Hz bass note?",
+  "options": [
+   "About 17 centimeters",
+   "About 1.7 meters",
+   "About 17 meters",
+   "About 170 meters"
+  ],
+  "answer": 2,
+  "why": "At the speed of sound, 20 Hz works out to about 17 meters, and 20 kHz to about 17 millimeters. Most of what bass does follows from that.",
+  "section": "bass"
+ },
+ {
+  "q": "The Grateful Dead's own 1974 spec sheet put the Wall of Sound's power at how many watts?",
+  "options": [
+   "2,640",
+   "26,400",
+   "264,000",
+   "2.6 million"
+  ],
+  "answer": 1,
+  "why": "26,400 watts by the band's sheet; McIntosh, which supplied the amplifiers, gives 28,800. Both figures are in the history chapter.",
+  "section": "history"
+ },
+ {
+  "q": "In Jamaican sound system culture, what is a version?",
+  "options": [
+   "A live remix played by the band",
+   "An alternate cut of a record, mostly without the vocal, for deejaying over",
+   "A cover of an American hit",
+   "A second sound system run by the same crew"
+  ],
+  "answer": 1,
+  "why": "By the mid-1970s most reggae singles carried a version on the flip side.",
+  "section": "culture"
+ },
+ {
+  "q": "Who made the first dubplate versions while cutting discs for Duke Reid?",
+  "options": [
+   "King Tubby",
+   "Prince Buster",
+   "Coxsone Dodd",
+   "Jah Shaka"
+  ],
+  "answer": 0,
+  "why": "King Tubby found he could make them while cutting discs for Duke Reid; who first played a version at a dance is contested.",
+  "section": "culture"
+ },
+ {
+  "q": "Which company's V-DOSC, designed by Christian Heil, is called the first line array system in JBL's own history?",
+  "options": [
+   "Meyer Sound",
+   "Funktion-One",
+   "L-Acoustics",
+   "d&b audiotechnik"
+  ],
+  "answer": 2,
+  "why": "V-DOSC came from Christian Heil's L-Acoustics in the early 1990s; the line array chapter has the dates and the physics.",
+  "section": "array"
+ },
+ {
+  "q": "David Mancuso held the first Loft party on which date?",
+  "options": [
+   "July 4, 1969",
+   "February 14, 1970",
+   "December 31, 1975",
+   "May 1, 1977"
+  ],
+  "answer": 1,
+  "why": "Valentine's Day 1970, on audiophile equipment from the start, with Alex Rosner's Klipschorns.",
+  "section": "clubs"
+ },
+ {
+  "q": "What is a jazz kissa?",
+  "options": [
+   "A Tokyo record label",
+   "A Japanese cafe or bar built around listening to jazz records on a serious system",
+   "A kind of horn loudspeaker",
+   "A Kingston dance"
+  ],
+  "answer": 1,
+  "why": "The first, Blackbird, opened near the University of Tokyo in 1929.",
+  "section": "rooms"
+ },
+ {
+  "q": "Where was the August 11, 1973 party often called hip-hop's start?",
+  "options": [
+   "A Brooklyn roller rink",
+   "A community room at 1520 Sedgwick Avenue in the Bronx",
+   "A Harlem nightclub",
+   "Central Park"
+  ],
+  "answer": 1,
+  "why": "Cindy Campbell threw it and her brother Clive, Kool Herc, played the records. The room cost $25; no recording of the night exists.",
+  "section": "world"
+ },
+ {
+  "q": "In NIOSH's recommended limit, every 3 dB increase above 85 dBA does what to the safe exposure time?",
+  "options": [
+   "Leaves it the same",
+   "Cuts it by a quarter",
+   "Halves it",
+   "Cuts it to a tenth"
+  ],
+  "answer": 2,
+  "why": "NIOSH uses 85 dBA for eight hours with a 3 dB exchange rate, so each 3 dB halves the time. OSHA's legal limit uses 90 dBA and 5 dB.",
+  "section": "loudness"
+ }
+]

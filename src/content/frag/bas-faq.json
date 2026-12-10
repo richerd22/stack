@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is a PA system and how does it work?",
+  "a": "A PA, or public address system, turns sound into an electrical signal, amplifies it and turns it back into sound aimed at an audience. The chain runs from microphone or player to mixing console, processing, power amplifier and loudspeaker, and it is the same in principle for one speaker or a stadium.",
+  "section": "basics"
+ },
+ {
+  "q": "What is the difference between active and passive speakers?",
+  "a": "An active, or powered, speaker has its amplifier built in and needs mains power at every box. A passive speaker has no amplifier inside, is lighter, and one external amplifier can run several of them.",
+  "section": "basics"
+ },
+ {
+  "q": "What does a crossover do in a speaker system?",
+  "a": "A crossover divides one signal into frequency bands and sends each to the driver built for it: highs to tweeters, mids to woofers, lows to subwoofers. Bill Hanley's Woodstock cabinets in 1969 were crossed over at 50 Hz and 8 kHz.",
+  "section": "basics"
+ },
+ {
+  "q": "Who invented the PA system?",
+  "a": "Peter Jensen and Edwin Pridham demonstrated their Magnavox loudspeaker system in the San Francisco area in December 1915, including a Christmas Eve carol concert at City Hall. It built on Hughes's carbon microphone (1875), Lodge's moving-coil loudspeaker (1898) and de Forest's Audion amplifier tube (1906).",
+  "section": "history"
+ },
+ {
+  "q": "What PA did the Beatles use at Shea Stadium?",
+  "a": "Mix magazine's reconstruction of the August 15, 1965 show has the vocals playing through Electro-Voice LR4 column speakers set out on the field, with the PA carrying vocals only; Shure's historian describes the stadium's house system as too weak. It was not a Shure Vocal Master, which was not released until 1967, and who supplied the PA has never been established.",
+  "section": "history"
+ },
+ {
+  "q": "Who did the sound at Woodstock, and how many watts was it?",
+  "a": "Bill Hanley of Hanley Sound, founded in Medford, Massachusetts in 1957. His crew put the system at approximately 10,000 watts RMS, driven by more than 20 McIntosh MC3500 tube amplifiers, for a crowd that reached 400,000 or more.",
+  "section": "history"
+ },
+ {
+  "q": "How big was the Grateful Dead's Wall of Sound?",
+  "a": "It had more than 600 speakers, stood three stories tall and weighed about 75 tons. The band's 1974 spec sheet gives 26,400 watts; the amplifier maker McIntosh gives 28,800 watts from 48 of its MC2300 amplifiers. It toured from March to October 1974.",
+  "section": "history"
+ },
+ {
+  "q": "Which sound companies has Clair Global bought?",
+  "a": "Showco in 2000, Britannia Row Productions in 2017, Eighth Day Sound in 2020 and Sound Image in 2023, followed in 2025 by LD Systems, Ampco Flashlight Group, Wichie Sound and Clearwing. Most kept their own names as brands within the group.",
+  "section": "basics"
+ }
+]

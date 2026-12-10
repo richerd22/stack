@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Electro-Voice",
+  "founded": "1927",
+  "country": "USA",
+  "founders": "Al Kahn, Lou Burroughs",
+  "known": "Began as Radio Engineers; microphones and loudspeakers",
+  "source_url": "https://www.electrovoice.com/our-history"
+ },
+ {
+  "name": "Klipsch",
+  "founded": "1946",
+  "country": "USA",
+  "founders": "Paul W. Klipsch",
+  "known": "Klipschorn corner horn (patented 1946), La Scala (1963)",
+  "source_url": "https://www.klipsch.com/intl/klipsch-milestones/"
+ },
+ {
+  "name": "Crown",
+  "founded": "1947",
+  "country": "USA",
+  "founders": "Clarence C. Moore, Ruby Moore",
+  "known": "DC300 amplifier (1967), Micro-Tech (1984), I-Tech (2004)",
+  "source_url": "https://pro.harman.com/insights/?p=15581"
+ },
+ {
+  "name": "RCF",
+  "founded": "1949",
+  "country": "Italy",
+  "founders": "",
+  "known": "Drivers, ART powered speakers (1996), TT+ touring line (2006)",
+  "source_url": "https://www.rcf.it/en/timeline"
+ },
+ {
+  "name": "Cerwin-Vega",
+  "founded": "1954",
+  "country": "USA",
+  "founders": "",
+  "known": "Speakers, subwoofers and amplifiers",
+  "source_url": "https://cerwinvega.com/about-us"
+ },
+ {
+  "name": "Martin Audio",
+  "founded": "1971",
+  "country": "UK",
+  "founders": "Dave Martin",
+  "known": "Folded horn-loaded bass cabinets",
+  "source_url": "https://martin-audio.com/about"
+ },
+ {
+  "name": "Turbosound",
+  "founded": "1978",
+  "country": "UK",
+  "founders": "Tony Andrews, Tim Isaac, John Newsham",
+  "known": "TMS-3, Flashlight, Floodlight",
+  "source_url": "https://www.turbosound.com/our-story.html"
+ },
+ {
+  "name": "Meyer Sound",
+  "founded": "1979",
+  "country": "USA",
+  "founders": "John Meyer, Helen Meyer",
+  "known": "UPA-1 (1980), SIM (1984), HD-1 (1989), self-powered MSL-4 (1995), Constellation (2006)",
+  "source_url": "https://meyersound.com/about/"
+ },
+ {
+  "name": "d&b audiotechnik",
+  "founded": "1981",
+  "country": "Germany",
+  "founders": "Jurgen Daubert, Rolf Belz",
+  "known": "Loudspeakers driven only by its own amplifiers",
+  "source_url": "https://www.dbaudio.com/global/en/about-db/"
+ },
+ {
+  "name": "L-Acoustics",
+  "founded": "1984",
+  "country": "France",
+  "founders": "Christian Heil",
+  "known": "V-DOSC (1992), K Series (2008), K2 (2014), L Series (2023), HYRISS",
+  "source_url": "https://www.popsci.com/gear/l-acoustics-concert-sound-concepts-line-array-history-hyriss-immersive-audio-launch"
+ },
+ {
+  "name": "Funktion-One",
+  "founded": "1992",
+  "country": "UK",
+  "founders": "Tony Andrews, John Newsham",
+  "known": "Resolution, Evolution and Vero systems",
+  "source_url": "https://funktion-one.com/about"
+ },
+ {
+  "name": "Powersoft",
+  "founded": "1995",
+  "country": "Italy",
+  "founders": "Luca Lastrucci, Claudio Lastrucci, Antonio Peruch",
+  "known": "Class D touring amplifiers, switch-mode supplies",
+  "source_url": "https://powersoft.com/en/about"
+ }
+]

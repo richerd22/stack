@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How long is a 40 Hz sound wave?",
+  "a": "About 23 feet. A wavelength is the speed of sound, 344 meters per second at sea level and 21 C, divided by the frequency, so a 20 Hz wave is about 17 meters long and a 20 kHz wave about 17 millimeters.",
+  "section": "bass"
+ },
+ {
+  "q": "Why is the bass louder in the middle of the dance floor?",
+  "a": "Left and right subwoofer stacks play the same signal, and only along the center line do their outputs arrive together at every frequency. Elsewhere one stack is closer, and cancellations appear that equalization cannot fix; this pattern is called the power alley.",
+  "section": "bass"
+ },
+ {
+  "q": "Why do subwoofers sit on the ground at concerts?",
+  "a": "On the floor a sub radiates into half a sphere, which one ProSoundWeb author equates to 6 dB more level. The cost is uneven coverage: people near the stack get far more bass than people at the back.",
+  "section": "bass"
+ },
+ {
+  "q": "What is a cardioid subwoofer array?",
+  "a": "A group of subwoofers in which one box faces backward or sits behind the others, delayed and polarity-flipped, so that bass cancels behind the array. Published figures for rear rejection run from about 15 to 20 dB.",
+  "section": "bass"
+ },
+ {
+  "q": "Does a line array lose only 3 dB per doubling of distance?",
+  "a": "Only in its near field, above a frequency set by its height and out to a distance that grows with frequency. Lower down and further away it behaves like a point source and loses 6 dB per doubling.",
+  "section": "array"
+ },
+ {
+  "q": "What is a class D amplifier, and is it digital?",
+  "a": "A class D amplifier switches its output transistors fully on or off and uses pulse-width modulation, reaching over 90% efficiency. It is not digital; a filter smooths the pulses back into audio.",
+  "section": "speakers"
+ },
+ {
+  "q": "How many speakers are in Sphere in Las Vegas?",
+  "a": "Sphere Entertainment says its system has about 1,600 fixed and 300 mobile HOLOPLOT modules containing 167,000 individually amplified drivers. Mix reported about 1,600 cabinets of nearly 100 drivers each. All the figures are official; no independent count has been published.",
+  "section": "array"
+ },
+ {
+  "q": "Why did early PA systems use horns?",
+  "a": "Early amplifiers made about 10 watts, and horn drivers were 20-30% efficient, far more than a bare cone. Horns stayed in later systems mainly to control where high frequencies go.",
+  "section": "speakers"
+ }
+]

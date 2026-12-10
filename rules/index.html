@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The rules: noise limits around the world | The Stack</title><meta name="description" content="Most countries have no law on how loud a show may be for the people inside it. A 2018 count found 18 legal instruments worldwide, 12 of them in Europe. Where limits exist, most of the figures sit between 99 and 103 dB(A), but each is averaged over a different length of time and measured at a differe"><link rel="canonical" href="https://stack.cold.fyi/rules/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0a0b"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="The rules: noise limits around the world | The Stack"><meta property="og:description" content="Most countries have no law on how loud a show may be for the people inside it. A 2018 count found 18 legal instruments worldwide, 12 of them in Europe. Where limits exist, most of the figures sit between 99 and 103 dB(A), but each is averaged over a different length of time and measured at a differe"><meta property="og:url" content="https://stack.cold.fyi/rules/">
+<meta property="og:image" content="https://stack.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-stencil-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('stack-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The rules: noise limits around the world", "description": "Most countries have no law on how loud a show may be for the people inside it. A 2018 count found 18 legal instruments worldwide, 12 of them in Europe. Where limits exist, most of the figures sit between 99 and 103 dB(A), but each is averaged over a different length of time and measured at a differe", "url": "https://stack.cold.fyi/rules/", "inLanguage": "en", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://stack.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Stack: how sound systems work", "url": "https://stack.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Stack", "item": "https://stack.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "The rules: noise limits around the world", "item": "https://stack.cold.fyi/rules/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a legal decibel limit for concerts?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the country, and most have none for audiences. A December 2018 scan found 18 legal instruments worldwide, 12 of them in Europe; France sets 102 dB(A) and 118 dB(C) over 15 minutes by decree, and Switzerland caps the hourly level at 100 dB(A). The UK's safety regulator says there is no specific legislation for audiences and recommends an event average of no more than 107 dB(A)."}}]}</script><style>@font-face{font-family:'Big Shoulders Stencil';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/big-shoulders-stencil-latin-900-normal.woff2) format('woff2')}@font-face{font-family:'Big Shoulders Stencil';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-stencil-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Stack: flight-case black, stencil lettering, a VU-meter amber. The hub's instrument is a four-way stack you can sweep. */
+:root{
+  color-scheme:dark;
+  --bg:#0a0a0b; --paper:#141416; --paper2:#1e1e21; --ink:#f1ece2; --muted:#9d988e; --line:rgba(241,236,226,.13); --beam:#ffb000; --beam-ink:#170f00; --red:#ff4a3a; --blue:#5fe08a; --link:#ffb000; --hl:#3a2a00; --case:#060607; --case2:#111113; --etch:#b3ad9f; --glow:rgba(255,176,0,.28);
+  --f-display:"Big Shoulders Stencil","Oswald","Arial Narrow",Impact,sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#f1ede4; --paper:#faf7f0; --paper2:#e3ddcf; --ink:#141312; --muted:#625c52; --line:rgba(20,19,18,.16); --beam:#0b6b45; --beam-ink:#ffffff; --red:#c0391b; --blue:#a35a00; --link:#0a5a3a; --hl:#f3dc8a; --glow:rgba(11,107,69,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#f1ede4; --paper:#faf7f0; --paper2:#e3ddcf; --ink:#141312; --muted:#625c52; --line:rgba(20,19,18,.16); --beam:#0b6b45; --beam-ink:#ffffff; --red:#c0391b; --blue:#a35a00; --link:#0a5a3a; --hl:#f3dc8a; --glow:rgba(11,107,69,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.9rem,9.4vw,7rem)/.98 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);text-shadow:0 0 28px var(--glow);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.rig{max-width:37rem;width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:1rem;align-items:stretch}
+.boxes{min-height:clamp(17rem,34vw,25rem);display:flex;flex-direction:column;gap:5px;background:#050506;padding:7px;border-radius:5px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.box{position:relative;background:#19191c;border:1px solid #2c2c31;border-radius:3px;display:flex;align-items:center;justify-content:center;gap:9%;padding:.5rem;transition:border-color .12s,box-shadow .12s}
+.box::before,.box::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#3a3a40;top:5px}.box::before{left:5px}.box::after{right:5px}
+.box i{display:block;border-radius:50%;aspect-ratio:1;background:radial-gradient(circle,#0a0a0b 0 22%,#232327 23% 58%,#0e0e10 59% 66%,#2a2a2f 67%);transition:box-shadow .12s}
+.box span{position:absolute;left:7px;bottom:4px;font:800 .7rem/1 var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:#6b6b72}
+.b-hi{flex:1.1}.b-hi i{width:24%;border-radius:4px;aspect-ratio:2.6;background:linear-gradient(#0a0a0b,#26262b 45%,#0a0a0b)}
+.b-mid{flex:1.6}.b-mid i{width:30%}.b-low{flex:2.2}.b-low i{width:38%}.b-sub{flex:3}.b-sub i{width:43%}
+.box.on{border-color:#ffb000;box-shadow:0 0 22px rgba(255,176,0,.35),inset 0 0 18px rgba(255,176,0,.12)}.box.on span{color:#ffb000}
+.box.on i{box-shadow:0 0 0 2px rgba(255,176,0,.55),0 0 16px rgba(255,176,0,.4)}
+.rig.play .box.on i{animation:thump var(--t,.2s) ease-in-out infinite alternate}
+@keyframes thump{to{transform:scale(1.045)}}
+@media (prefers-reduced-motion:reduce){.rig.play .box.on i{animation:none}}
+.rd{background:var(--case);color:#f1ece2;border:1px solid rgba(241,236,226,.14);border-radius:5px;padding:.9rem 1rem;font-family:var(--f-mono);min-width:0}
+.rd p{display:flex;justify-content:space-between;gap:.6rem;margin:.35rem 0;font:400 .72rem/1.35 var(--f-mono);color:#9d988e}
+.rd p b{color:#f1ece2;font-weight:600;text-align:right}
+.rd .hz{display:block;border-bottom:1px solid rgba(241,236,226,.16);padding-bottom:.5rem;margin:0 0 .5rem}
+.rd .hz output{display:block;font:900 clamp(2rem,7vw,2.9rem)/1 var(--f-display);color:#ffb000;letter-spacing:.01em}
+.rd .hz b{display:block;text-align:left;font:800 1rem/1.2 var(--f-display);letter-spacing:.12em;text-transform:uppercase;margin-top:.2rem}
+.rd input[type=range]{width:100%;accent-color:#ffb000;margin:.5rem 0 .2rem}
+.rd .ctl{display:block;margin-top:.5rem}.rd .ctl span{display:block;font-size:.62rem;line-height:1.4;margin-top:.5rem}
+.rd button{font:600 .7rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:#ffb000;color:#170f00;border:0;border-radius:3px;padding:.6rem .8rem;cursor:pointer}
+.rd button[aria-pressed=true]{background:#ff4a3a;color:#fff}
+@media (max-width:420px){.rig{grid-template-columns:minmax(0,7.5rem) minmax(0,1fr);gap:.7rem}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn+sup.fn::before{content:",";margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#170f00}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Stack</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Channel list</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What a sound system is</span><span class="td">10 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From the megaphone to the Wall of Sound</span><span class="td">12 min</span></a></li><li><a href="/culture/"><span class="tn">03</span><span class="tt">Sound system culture: Kingston to London</span><span class="td">12 min</span></a></li><li><a href="/world/"><span class="tn">04</span><span class="tt">The street systems: the Bronx, free parties, pico and beyond</span><span class="td">12 min</span></a></li><li><a href="/speakers/"><span class="tn">05</span><span class="tt">How a loudspeaker works</span><span class="td">10 min</span></a></li><li><a href="/bass/"><span class="tn">06</span><span class="tt">Bass: why low end plays by different rules</span><span class="td">8 min</span></a></li><li><a href="/array/"><span class="tn">07</span><span class="tt">The line array and what came after</span><span class="td">11 min</span></a></li><li><a href="/clubs/"><span class="tn">08</span><span class="tt">The famous rooms and the people who built them</span><span class="td">13 min</span></a></li><li><a href="/rooms/"><span class="tn">09</span><span class="tt">Why the room matters more than the speakers</span><span class="td">10 min</span></a></li><li><a href="/desk/"><span class="tn">10</span><span class="tt">The desk: front of house, monitors and the people</span><span class="td">11 min</span></a></li><li><a href="/loudness/"><span class="tn">11</span><span class="tt">Loudness, decibels and your ears</span><span class="td">11 min</span></a></li><li><a href="/rules/" aria-current=page class=on><span class="tn">12</span><span class="tt">The rules: noise limits around the world</span><span class="td">10 min</span></a></li><li><a href="/systems/"><span class="tn">DB</span><span class="tt">Famous systems</span><span class="td"></span></a></li><li><a href="/makers/"><span class="tn">DB</span><span class="tt">Every maker</span><span class="td"></span></a></li><li><a href="/limits/"><span class="tn">DB</span><span class="tt">Noise limits by country</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">12</span> · about 10 min · updated December 2026</p>
+<h1>The rules: noise limits around the world</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#is-there-a-legal-decibel-limit-at-concerts">Is there a legal decibel limit at concerts?</a></li><li><a href="#why-can-t-the-limits-be-compared-number-for-number">Why can't the limits be compared number for number?</a></li><li><a href="#how-does-switzerland-s-tier-system-work">How does Switzerland's tier system work?</a></li><li><a href="#what-did-france-change-in-2017">What did France change in 2017?</a></li><li><a href="#how-do-belgium-and-the-netherlands-handle-it">How do Belgium and the Netherlands handle it?</a></li><li><a href="#what-do-germany-norway-sweden-and-austria-use">What do Germany, Norway, Sweden and Austria use?</a></li><li><a href="#which-places-have-no-limit-for-the-audience">Which places have no limit for the audience?</a></li><li><a href="#what-about-the-neighbors">What about the neighbors?</a></li><li><a href="#who-protects-the-crew">Who protects the crew?</a></li><li><a href="#do-venues-follow-the-limits">Do venues follow the limits?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Most countries have no law on how loud a show may be for the people inside it. A 2018 count found 18 legal instruments worldwide, 12 of them in Europe. Where limits exist, most of the figures sit between 99 and 103 dB(A), but each is averaged over a different length of time and measured at a different spot, so the numbers do not compare as neatly as they look. The rules for the neighbors outside, and for the crew working the show, are separate sets with numbers of their own.</p>
+<h3 id="is-there-a-legal-decibel-limit-at-concerts">Is there a legal decibel limit at concerts?<a class="anchor" href="#is-there-a-legal-decibel-limit-at-concerts" aria-label="Link to this">#</a></h3>
+<p>In most of the world, no. A scan of the law in December 2018 found 18 legal instruments anywhere aimed at protecting audiences' hearing: 12 in Europe and six in cities or states in North and South America.<sup class="fn"><a href="#src-277" data-n="277">277</a></sup> The authors' summary for the WHO Bulletin was that most countries have not introduced such rules.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></p>
+<p>What does exist comes in four strengths, and the difference matters more than the number attached:</p>
+<ul>
+<li><strong>Law</strong>: binding, with duties on the organizer. France, Switzerland and Flanders work this way.<sup class="fn"><a href="#src-253" data-n="253">253</a></sup><sup class="fn"><a href="#src-278" data-n="278">278</a></sup><sup class="fn"><a href="#src-279" data-n="279">279</a></sup></li>
+<li><strong>Official guidance</strong>: a recommendation from a health or safety authority, which a city or a license may enforce. Norway, Sweden and the UK's audience figures are of this kind.<sup class="fn"><a href="#src-280" data-n="280">280</a></sup><sup class="fn"><a href="#src-281" data-n="281">281</a></sup><sup class="fn"><a href="#src-282" data-n="282">282</a></sup></li>
+<li><strong>Covenant</strong>: a voluntary agreement between government and the trade, as in the Netherlands.<sup class="fn"><a href="#src-283" data-n="283">283</a></sup></li>
+<li><strong>Industry standard</strong>: a technical norm that is not a statute, as in Germany.<sup class="fn"><a href="#src-223" data-n="223">223</a></sup></li>
+</ul>
+<p>Over all of them sits the World Health Organization's 2022 standard, 100 dB averaged over 15 minutes, which is a recommendation.<sup class="fn"><a href="#src-259" data-n="259">259</a></sup><sup class="fn"><a href="#src-254" data-n="254">254</a></sup> Its detail is in <a href="/loudness/">the loudness chapter</a>.</p>
+<p>[[MODULE:LIMITS]]</p>
+<h3 id="why-can-t-the-limits-be-compared-number-for-number">Why can't the limits be compared number for number?<a class="anchor" href="#why-can-t-the-limits-be-compared-number-for-number" aria-label="Link to this">#</a></h3>
+<p>Because each one is a level over a stretch of time, and the stretches differ. An average taken over an hour forgives a loud 15 minutes that a 15-minute average would catch, and an average over a whole event forgives more still.</p>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Top audience level</th>
+<th>Averaged over</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WHO</td>
+<td>100 dB(A)</td>
+<td>15 minutes</td>
+<td>Recommendation<sup class="fn"><a href="#src-254" data-n="254">254</a></sup></td>
+</tr>
+<tr>
+<td>France</td>
+<td>102 dB(A) and 118 dB(C)</td>
+<td>15 minutes</td>
+<td>Law<sup class="fn"><a href="#src-253" data-n="253">253</a></sup></td>
+</tr>
+<tr>
+<td>Netherlands</td>
+<td>103 dB(A)</td>
+<td>15 minutes</td>
+<td>Voluntary covenant<sup class="fn"><a href="#src-268" data-n="268">268</a></sup></td>
+</tr>
+<tr>
+<td>Germany</td>
+<td>99 dB</td>
+<td>30 minutes</td>
+<td>Industry standard<sup class="fn"><a href="#src-284" data-n="284">284</a></sup></td>
+</tr>
+<tr>
+<td>Norway</td>
+<td>99 dB(A)</td>
+<td>30 minutes</td>
+<td>National guidance<sup class="fn"><a href="#src-280" data-n="280">280</a></sup></td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>100 dB(A)</td>
+<td>60 minutes</td>
+<td>Law<sup class="fn"><a href="#src-278" data-n="278">278</a></sup></td>
+</tr>
+<tr>
+<td>Flanders</td>
+<td>100 dB(A)</td>
+<td>60 minutes</td>
+<td>Law<sup class="fn"><a href="#src-279" data-n="279">279</a></sup></td>
+</tr>
+<tr>
+<td>Sweden</td>
+<td>100 dB(A)</td>
+<td>The measurement period</td>
+<td>Guideline values<sup class="fn"><a href="#src-281" data-n="281">281</a></sup></td>
+</tr>
+<tr>
+<td>UK</td>
+<td>107 dB(A)</td>
+<td>The whole event</td>
+<td>Guidance<sup class="fn"><a href="#src-282" data-n="282">282</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The second variable is where the microphone stands. A 2020 review for the Institute of Acoustics found that Switzerland, Germany and the UK guidance measure where the audience level is highest, or at the mix position with a correction added, while Norway, the Netherlands and some Belgian rules accept a "representative" spot, which is often <a href="/desk/">front of house</a>.<sup class="fn"><a href="#src-223" data-n="223">223</a></sup> The crowd pressed against the barrier and the engineer at the desk are not standing in the same sound, so 100 dB at one is not 100 dB at the other.</p>
+<h3 id="how-does-switzerland-s-tier-system-work">How does Switzerland's tier system work?<a class="anchor" href="#how-does-switzerland-s-tier-system-work" aria-label="Link to this">#</a></h3>
+<p>Switzerland's rule sits in a federal ordinance known as V-NISSG, and it works in tiers.<sup class="fn"><a href="#src-278" data-n="278">278</a></sup> The louder the event, the more the organizer has to do.</p>
+<table>
+<thead>
+<tr>
+<th>Hourly level</th>
+<th>What the organizer owes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Up to 93 dB(A)</td>
+<td>No notification needed<sup class="fn"><a href="#src-285" data-n="285">285</a></sup></td>
+</tr>
+<tr>
+<td>Above 93, up to 96 dB(A)</td>
+<td>Report the event 14 days ahead, hand out free earplugs, post warning notices and monitor the level<sup class="fn"><a href="#src-278" data-n="278">278</a></sup><sup class="fn"><a href="#src-285" data-n="285">285</a></sup></td>
+</tr>
+<tr>
+<td>Above 96, up to 100 dB(A)</td>
+<td>The top tier: 100 dB(A) is the hourly maximum, and the level may never pass 125 dB(A) as a fast maximum reading<sup class="fn"><a href="#src-278" data-n="278">278</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The level is an LAeq over any 60-minute window, taken at the loudest spot in the audience at ear height.<sup class="fn"><a href="#src-278" data-n="278">278</a></sup> At the top tier, an event running longer than three hours has to record the level in five-minute averages and keep the record for six months, and has to give the audience a recovery zone covering at least 10% of the audience area at no more than 85 dB(A).<sup class="fn"><a href="#src-278" data-n="278">278</a></sup> Amplified events aimed only at under-16s stop at an hourly 93 dB.<sup class="fn"><a href="#src-285" data-n="285">285</a></sup></p>
+<h3 id="what-did-france-change-in-2017">What did France change in 2017?<a class="anchor" href="#what-did-france-change-in-2017" aria-label="Link to this">#</a></h3>
+<p>It lowered the number and added one for bass. Decree 2017-1244 of August 7, 2017 cut the limit from 105 dB(A) to 102 dB(A) and set a second limit of 118 dB(C), each averaged over 15 minutes and applying at any place open to the public.<sup class="fn"><a href="#src-253" data-n="253">253</a></sup> The C-weighted figure is the one that catches the bass.</p>
+<p>Venues holding more than 300 people, nightclubs excepted, have to record the level continuously and display it. Existing venues were given until October 1, 2018 to comply.<sup class="fn"><a href="#src-253" data-n="253">253</a></sup> For activities aimed at children up to the age of six the limits are 94 dB(A) and 104 dB(C) over 15 minutes.<sup class="fn"><a href="#src-253" data-n="253">253</a></sup></p>
+<h3 id="how-do-belgium-and-the-netherlands-handle-it">How do Belgium and the Netherlands handle it?<a class="anchor" href="#how-do-belgium-and-the-netherlands-handle-it" aria-label="Link to this">#</a></h3>
+<p>Flanders sorts amplified music into three categories under its environmental rulebook, VLAREM II:<sup class="fn"><a href="#src-279" data-n="279">279</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Level</th>
+<th>Duties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Up to 85 dB(A) LAeq,15min</td>
+<td>No formalities</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Above 85, up to 95 dB(A) LAeq,15min</td>
+<td>Measure through the whole event or fit a limiter; the level must be visible to the operator and the maximum posted</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Above 95, up to 100 dB(A) LAeq,60min</td>
+<td>Permission from the municipality, the level recorded unless a limiter is fitted, free earplugs</td>
+</tr>
+</tbody>
+</table>
+<p>The city of Ghent adds a practical check for the lowest category: 92 dB(A) as a slow maximum reading.<sup class="fn"><a href="#src-286" data-n="286">286</a></sup></p>
+<p>The Netherlands took the other road. Its limit of 103 dB(A), averaged over 15 minutes, sits in a covenant, a voluntary agreement between the government and the music and events trade. The first agreements date from 2014 and the 103 from 2018.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup><sup class="fn"><a href="#src-260" data-n="260">260</a></sup> A fourth version was signed on December 6, 2023 by 12 parties, with hospitality venues and sound technicians among those who joined.<sup class="fn"><a href="#src-283" data-n="283">283</a></sup></p>
+<p>The 103 has a condition built in: it assumes visitors wear earplugs that take 15 dB off.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup> In February 2020 the Dutch current-affairs program Nieuwsuur reported that measurement results were supposed to go to an independent party that was never set up, and quoted an audiologist who co-wrote the national health institute's report saying that at 103 dB hearing protection really is needed.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup> Dutch public health services give organizers stricter advice than the covenant does: stay under 100 dB(A) for adults, with a health target near 92 at the most exposed public spot, and 88 dB(A) over 15 minutes for children's events.<sup class="fn"><a href="#src-269" data-n="269">269</a></sup></p>
+<h3 id="what-do-germany-norway-sweden-and-austria-use">What do Germany, Norway, Sweden and Austria use?<a class="anchor" href="#what-do-germany-norway-sweden-and-austria-use" aria-label="Link to this">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Limit</th>
+<th>Peak or maximum</th>
+<th>Also required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Germany</td>
+<td>99 dB over 30 minutes, for venues running between 95 and 99 dB</td>
+<td>135 dB peak</td>
+<td>Audience informed from 85 dB; the level shown to the sound operator; free earplugs offered in any case<sup class="fn"><a href="#src-284" data-n="284">284</a></sup></td>
+</tr>
+<tr>
+<td>Norway</td>
+<td>99 dB LAeq over 30 minutes</td>
+<td>130 dB LCpeak</td>
+<td>Warning threshold at 92 dB<sup class="fn"><a href="#src-280" data-n="280">280</a></sup></td>
+</tr>
+<tr>
+<td>Sweden, no under-13s admitted</td>
+<td>100 dB LAeq</td>
+<td>115 dB LAFmax</td>
+<td>Guideline values, not a statute<sup class="fn"><a href="#src-281" data-n="281">281</a></sup></td>
+</tr>
+<tr>
+<td>Sweden, children and adults admitted</td>
+<td>97 dB LAeq</td>
+<td>110 dB LAFmax</td>
+<td>Aim below 90 dB LAeq at children's discos<sup class="fn"><a href="#src-281" data-n="281">281</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>Germany's figure comes from DIN 15905-5, an industry standard and not a statute, in an edition dated 2007.<sup class="fn"><a href="#src-223" data-n="223">223</a></sup> The city of Hamburg points its clubs to it as the state of the art: tell the audience about the risk from 85 dB; between 85 and 94, hold the half-hour level to 94 or keep an eye on it; between 95 and 99, limit it to 99 with peaks of 135, or measure properly. The loudest spot the public can reach is the one that counts.<sup class="fn"><a href="#src-284" data-n="284">284</a></sup></p>
+<p>Norway's is a guide from the Directorate of Health, first issued in 2011, that municipalities are advised to apply across the whole audience area.<sup class="fn"><a href="#src-280" data-n="280">280</a></sup> Sweden's values are general advice from the Public Health Agency under the Environmental Code, issued in 2014, and they change with who is let in: a venue that admits children under 13 gets the lower pair.<sup class="fn"><a href="#src-281" data-n="281">281</a></sup></p>
+<p>Austria's 2011 guideline comes at the problem from the speaker end. Where the level near the loudspeakers exceeds 100 dB LAeq, the audience has to be kept back from them.<sup class="fn"><a href="#src-223" data-n="223">223</a></sup></p>
+<h3 id="which-places-have-no-limit-for-the-audience">Which places have no limit for the audience?<a class="anchor" href="#which-places-have-no-limit-for-the-audience" aria-label="Link to this">#</a></h3>
+<p>The UK is the plainest case, because the regulator says so. The Health and Safety Executive's event guidance states there is "no specific legislation" setting noise limits for audiences.<sup class="fn"><a href="#src-282" data-n="282">282</a></sup> It then makes strong recommendations:<sup class="fn"><a href="#src-282" data-n="282">282</a></sup></p>
+<ul>
+<li>The level averaged over the whole event should not exceed 107 dB(A) anywhere in the audience, with peaks no higher than 140 dB(C).</li>
+<li>The audience should be warned in advance if the event average is likely to pass 96 dB(A).</li>
+<li>Nobody in the audience should be within 3 m of a loudspeaker where that is practical, and never within 1 m.</li>
+</ul>
+<p>In the US the federal figures, 85 dBA recommended by NIOSH and 90 dBA enforced by OSHA, are workplace limits and not audience limits.<sup class="fn"><a href="#src-255" data-n="255">255</a></sup> The two American city rules on record are about earplugs, not decibels:</p>
+<ul>
+<li><strong>San Francisco</strong> has required earplugs to be available in venues above a certain size since 2002.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></li>
+<li><strong>Minneapolis</strong> passed an ordinance on April 11, 2014, effective April 19 and tied to the liquor license, covering about 185 bars and clubs with live music.<sup class="fn"><a href="#src-287" data-n="287">287</a></sup> Reports from the time differ on its reach: one written before the vote said it applied only where a free supply of plugs was provided to the venue, and one written after said live-music bars must offer them.<sup class="fn"><a href="#src-270" data-n="270">270</a></sup><sup class="fn"><a href="#src-287" data-n="287">287</a></sup></li>
+</ul>
+<p>Jamaica's Noise Abatement Act of 1997 sets no decibel figure either. Its test is distance: sound that carries more than 100 m from its source and could reasonably annoy people nearby is restricted, and entertainment near homes, hotels or guest houses has to stop by 2 a.m.<sup class="fn"><a href="#src-69" data-n="69">69</a></sup> The country's sound-system culture lives with that rule, and <a href="/culture/">the culture chapter</a> tells that side.</p>
+<h3 id="what-about-the-neighbors">What about the neighbors?<a class="anchor" href="#what-about-the-neighbors" aria-label="Link to this">#</a></h3>
+<p>The limit outside the fence is a different rule with a different purpose: sleep, not hearing. In the UK the reference is the Noise Council's Code of Practice on Environmental Noise Control at Concerts, known in the trade as the Pop Code, which licensing authorities use as guidance.<sup class="fn"><a href="#src-288" data-n="288">288</a></sup> It measures a <strong>Music Noise Level</strong> over 15 minutes, 1 m from the facade of the nearest noise-sensitive building, and its limits run from 09:00 to 23:00:<sup class="fn"><a href="#src-288" data-n="288">288</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Venue and concert days per year</th>
+<th>Music Noise Level</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Urban stadiums or arenas, 1 to 3 days</td>
+<td>Not above 75 dB(A)</td>
+</tr>
+<tr>
+<td>Other urban and rural venues, 1 to 3 days</td>
+<td>Not above 65 dB(A)</td>
+</tr>
+<tr>
+<td>Any venue, 4 to 12 days</td>
+<td>No more than 15 dB(A) above background</td>
+</tr>
+</tbody>
+</table>
+<p>After 23:00 the test stops being a number. Music "should not be audible within noise-sensitive premises with windows open."<sup class="fn"><a href="#src-288" data-n="288">288</a></sup> In practice that is a curfew.</p>
+<p>The code also has a note on bass, the part of a concert that travels. Up to 70 dB in the 63 Hz or 125 Hz octave band is treated as satisfactory, and 80 dB or more as causing significant disturbance.<sup class="fn"><a href="#src-288" data-n="288">288</a></sup></p>
+<p>Norway's guide sets neighbor limits by time of day, for venues with up to six event days a year, measured as a 30-minute average outside noise-sensitive buildings:<sup class="fn"><a href="#src-280" data-n="280">280</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Event under 2 hours</th>
+<th>Event over 2 hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day, 07:00-19:00</td>
+<td>80 dB</td>
+<td>75 dB</td>
+</tr>
+<tr>
+<td>Evening, 19:00-23:00</td>
+<td>75 dB</td>
+<td>70 dB</td>
+</tr>
+<tr>
+<td>Night, 23:00-07:00</td>
+<td>Maximum 55 dB (LAFmax)</td>
+<td>Maximum 55 dB (LAFmax)</td>
+</tr>
+</tbody>
+</table>
+<p>The wider argument over sound in a city has <a href="https://noise.cold.fyi/">a guide of its own</a>.</p>
+<h3 id="who-protects-the-crew">Who protects the crew?<a class="anchor" href="#who-protects-the-crew" aria-label="Link to this">#</a></h3>
+<p>Workplace law, and its numbers are lower. The person behind the bar and the person behind the desk are covered where the person on the dance floor often is not.</p>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Values</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Great Britain</td>
+<td>Lower action value 80 dB(A), upper action value 85 dB(A), limit 87 dB(A) at the ear with hearing protection counted</td>
+<td>Control of Noise at Work Regulations 2005<sup class="fn"><a href="#src-289" data-n="289">289</a></sup></td>
+</tr>
+<tr>
+<td>Ireland</td>
+<td>80, 85 and 87 dB(A), with peaks of 135, 137 and 140 dB(C)</td>
+<td>Regulator's guide to the law, 2009<sup class="fn"><a href="#src-250" data-n="250">250</a></sup></td>
+</tr>
+<tr>
+<td>US, recommended</td>
+<td>85 dBA over eight hours, 3 dB exchange rate</td>
+<td>NIOSH, 1998<sup class="fn"><a href="#src-255" data-n="255">255</a></sup></td>
+</tr>
+<tr>
+<td>US, enforceable</td>
+<td>90 dBA over eight hours, 5 dB exchange rate</td>
+<td>OSHA<sup class="fn"><a href="#src-255" data-n="255">255</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The British and Irish figures are daily or weekly averages of a person's own exposure, not readings in the room.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup><sup class="fn"><a href="#src-250" data-n="250">250</a></sup> The British regulations came into force on April 6, 2006, and the music and entertainment sectors were given two more years, until April 6, 2008.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup></p>
+<p>Set those against the audience numbers and the gap is plain: a bartender working a British show is limited to 87 dB(A) across a working day, while the guidance for the crowd is 107.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup><sup class="fn"><a href="#src-282" data-n="282">282</a></sup> The two figures are measured differently, one at the ear with protection counted and one in the open room, which is how both can hold at once.</p>
+<h3 id="do-venues-follow-the-limits">Do venues follow the limits?<a class="anchor" href="#do-venues-follow-the-limits" aria-label="Link to this">#</a></h3>
+<p>The few studies point one way. The WHO Bulletin's 2020 summary says compliance rates "seem to be better" where limits are enforced, and warns that voluntary rules carry no penalty.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Rule</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bavaria, discotheques</td>
+<td>A voluntary limit</td>
+<td>16 of 20 venues exceeded it, in a 2008 study<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></td>
+</tr>
+<tr>
+<td>Switzerland, one festival</td>
+<td>The national legal limit</td>
+<td>258 of 296 measurements complied, 87%<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></td>
+</tr>
+<tr>
+<td>San Francisco</td>
+<td>Earplugs available in venues above a certain size</td>
+<td>13 of 18 venues complied, reported in 2015<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>Three studies are a thin base, and the Bulletin's authors also note that festivals with long traditions of monitoring may explain some of the better numbers.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Is there a legal decibel limit for concerts?</dt><dd>It depends on the country, and most have none for audiences. A December 2018 scan found 18 legal instruments worldwide, 12 of them in Europe; France sets 102 dB(A) and 118 dB(C) over 15 minutes by decree, and Switzerland caps the hourly level at 100 dB(A). The UK&#x27;s safety regulator says there is no specific legislation for audiences and recommends an event average of no more than 107 dB(A).</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=stack.cold.fyi%20-%20rules">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/loudness/"><span>Previous</span>Loudness, decibels and your ears</a><a class="nx" href="/"><span>Back to</span>The front page</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-69" value="69"><a href="https://laws.moj.gov.jm/library/statute/the-noise-abatement-act/download" rel="noopener" target="_blank">Ministry of Justice, Jamaica: The Noise Abatement Act, 1997-03-26</a></li><li id="src-223" value="223"><a href="https://www.ioa.org.uk/system/files/proceedings/8._liston_k.pdf" rel="noopener" target="_blank">Institute of Acoustics (Wiggins and Liston): Sound Distribution for Safe Listening in Entertainment Venues: A Review of Existing Policies and Regulations, Proc. IOA 42(1) (2020)</a></li><li id="src-250" value="250"><a href="https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf" rel="noopener" target="_blank">Health and Safety Authority (Ireland): The Noise of Music: Sound advice for the music and entertainment sectors (Feb 2009)</a></li><li id="src-253" value="253"><a href="https://www.banquedesterritoires.fr/les-lieux-de-musiques-amplifiees-et-les-festivals-vont-devoir-baisser-dun-ton" rel="noopener" target="_blank">Banque des Territoires: Les lieux de musiques amplifiees et les festivals vont devoir baisser d&#x27;un ton (Decree 2017-1244)</a></li><li id="src-254" value="254"><a href="https://www.itu.int/dms_pub/itu-t/opb/tut/T-TUT-EHT-2024-3-PDF-E.pdf" rel="noopener" target="_blank">ITU-T: Technical Paper HSTP-SLD-Venue, Guidelines for safe listening at venues and events (April 2024)</a></li><li id="src-255" value="255"><a href="https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf" rel="noopener" target="_blank">NIOSH: Criteria for a Recommended Standard: Occupational Noise Exposure, Pub. 98-126 (June 1998)</a></li><li id="src-259" value="259"><a href="https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss" rel="noopener" target="_blank">WHO: WHO releases new standard to tackle rising threat of hearing loss (2022-03-02)</a></li><li id="src-260" value="260"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7265940" rel="noopener" target="_blank">Bulletin of the WHO (Beach, Cowan, Mulder, O&#x27;Brien): Regulations to reduce risk of hearing damage in concert venues, 98(5):367-369 (2020)</a></li><li id="src-268" value="268"><a href="https://nos.nl/nieuwsuur/artikel/2321925-maximaal-veilig-geluidsniveau-bij-concerten-blijkt-alleen-veilig-met-oordoppen" rel="noopener" target="_blank">NOS Nieuwsuur: Maximaal veilig geluidsniveau bij concerten blijkt alleen veilig met oordoppen (2020-02-07)</a></li><li id="src-269" value="269"><a href="https://veiligheidsregiogroningen.nl/app/uploads/2026/02/Factsheet_Gehoorschadepreventie_bij_evenementen.pdf" rel="noopener" target="_blank">Veiligheidsregio Groningen / GGD: Factsheet Gehoorschadepreventie bij evenementen (Nov 2025)</a></li><li id="src-270" value="270"><a href="https://www.minnpost.com/politics-policy/2014/04/concerted-push-prevent-hearing-loss-minneapolis/" rel="noopener" target="_blank">MinnPost: A concerted push to prevent hearing loss in Minneapolis (April 2014)</a></li><li id="src-277" value="277"><a href="https://researchportalplus.anu.edu.au/en/publications/overview-of-laws-and-regulations-aimed-at-protecting-the-hearing-/" rel="noopener" target="_blank">European Journal of Public Health (Beach, Mulder, O&#x27;Brien, Cowan): Overview of laws and regulations aimed at protecting the hearing of patrons within entertainment venues, 31(1):227-233 (2021, abstract)</a></li><li id="src-278" value="278"><a href="https://www.bag.admin.ch/de/schall-anforderungen-v-nissg" rel="noopener" target="_blank">Swiss Federal Office of Public Health (BAG): Schall - Anforderungen V-NISSG</a></li><li id="src-279" value="279"><a href="https://publicaties.vlaanderen.be/view-file/59162" rel="noopener" target="_blank">Flemish government publications: VLAREM II amplified music flowchart (Sept 2023)</a></li><li id="src-280" value="280"><a href="https://www.helsebiblioteket.no/innhold/nasjonale-veiledere/musikkanlegg" rel="noopener" target="_blank">Helsebiblioteket / Helsedirektoratet: Musikkanlegg og helse, IS-0327 (2011)</a></li><li id="src-281" value="281"><a href="https://www.folkhalsomyndigheten.se/contentassets/af078ffb8b8c41e5ad7c35de0e20420d/fohmfs-2014-15.pdf" rel="noopener" target="_blank">Folkhalsomyndigheten: FoHMFS 2014:15, general advice on high sound levels</a></li><li id="src-282" value="282"><a href="https://www.hse.gov.uk/event-safety/noise.htm" rel="noopener" target="_blank">Health and Safety Executive: Event safety - Noise</a></li><li id="src-283" value="283"><a href="https://www.rijksoverheid.nl/actueel/nieuws/2023/12/06/horeca-en-geluidstechnici-doen-mee-met-aanpak-voorkomen-gehoorschade" rel="noopener" target="_blank">Rijksoverheid: Horeca en geluidstechnici doen mee met aanpak voorkomen gehoorschade (2023-12-06)</a></li><li id="src-284" value="284"><a href="https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/verbraucherschutz/gesundheit-umwelt/laerm/freizeitlaerm-88328" rel="noopener" target="_blank">Hamburg.de: Freizeitlaerm</a></li><li id="src-285" value="285"><a href="https://www.zh.ch/de/umwelt-tiere/laerm-schall/schall-laser.html" rel="noopener" target="_blank">Canton Zurich: Schall und Laser</a></li><li id="src-286" value="286"><a href="https://stad.gent/nl/wonen-bouwen/omgevingsvergunning/omgevingsvergunning-voor-elektronisch-versterkte-muziek" rel="noopener" target="_blank">Stad Gent: Omgevingsvergunning voor elektronisch versterkte muziek</a></li><li id="src-287" value="287"><a href="https://www.mprnews.org/story/2014/04/11/free-earplugs-minneapolis" rel="noopener" target="_blank">MPR News: Free earplugs in Minneapolis (2014-04-11)</a></li><li id="src-288" value="288"><a href="https://www.gov.je/SiteCollectionDocuments/Leisure%20and%20entertainment/ID%20Code%20of%20Practice%20on%20Environmental%20Noise%2020110517%20RWJ.pdf" rel="noopener" target="_blank">Noise Council (copy hosted by Government of Jersey): Code of Practice on Environmental Noise Control at Concerts</a></li><li id="src-289" value="289"><a href="https://hse.gov.uk/noise/regulations.htm" rel="noopener" target="_blank">Health and Safety Executive: The Control of Noise at Work Regulations 2005</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any manufacturer, sound company, venue, artist or agency named here. General information, not medical, legal or safety advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 289 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=stack.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("stack-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sy", "#systems"], ["ma", "#makers"], ["li", "#limits"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the stack: sweep a frequency, light the box that carries it, work out the wavelength; optional tone */
+  var rig = $("rig");
+  if (rig) {
+    var sl = $("i-hz"), tone = $("tone"), ctx = null, osc = null, gain = null;
+    var bands = [[100, "sub", "Subs"], [300, "low", "Bass"], [3000, "mid", "Mids"], [1e9, "hi", "Highs"]];
+    var what = [[45, "The bottom of a pipe organ"], [80, "Kick drum, sub bass"], [160, "Bass guitar"], [300, "The body of a snare"], [1000, "The human voice"], [3000, "Where speech gets its edge"], [8000, "Cymbals, consonants"], [1e9, "Air and shimmer"]];
+    var hz = function () { return 20 * Math.pow(1000, sl.value / 1000); };
+    var level = function (f) { return f < 60 ? 0.2 : f < 150 ? 0.12 : f < 1000 ? 0.06 : 0.035; };
+    function draw() {
+      var f = hz(), m = 343 / f, b = bands.filter(function (x) { return f < x[0]; })[0], w = what.filter(function (x) { return f < x[0]; })[0];
+      $("r-hz").textContent = f < 1000 ? Math.round(f) + " Hz" : (f / 1000).toFixed(f < 10000 ? 2 : 1) + " kHz";
+      $("r-box").textContent = b[2]; $("r-what").textContent = w[1];
+      $("r-wl").textContent = m >= 1 ? m.toFixed(1) + " m \u00b7 " + (m * 3.281).toFixed(1) + " ft" : (m * 100).toFixed(1) + " cm \u00b7 " + (m * 39.37).toFixed(1) + " in";
+      all(".box", rig).forEach(function (el) { el.classList.toggle("on", el.dataset.b === b[1]); });
+      rig.style.setProperty("--t", Math.max(0.06, Math.min(0.5, 12 / f)) + "s");
+      if (osc) { osc.frequency.setTargetAtTime(f, ctx.currentTime, 0.02); gain.gain.setTargetAtTime(level(f), ctx.currentTime, 0.03); }
+    }
+    function stop() { if (osc) { try { gain.gain.setTargetAtTime(0, ctx.currentTime, 0.02); osc.stop(ctx.currentTime + 0.15); } catch (e) {} osc = null; } rig.classList.remove("play"); tone.setAttribute("aria-pressed", "false"); tone.textContent = "Hear it"; }
+    sl.addEventListener("input", draw);
+    tone.addEventListener("click", function () {
+      if (osc) return stop();
+      try {
+        ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+        if (ctx.state === "suspended") ctx.resume();
+        osc = ctx.createOscillator(); gain = ctx.createGain(); gain.gain.value = 0;
+        osc.type = "sine"; osc.connect(gain); gain.connect(ctx.destination); osc.start();
+        rig.classList.add("play"); tone.setAttribute("aria-pressed", "true"); tone.textContent = "Stop"; draw();
+      } catch (e) { tone.hidden = true; }
+    });
+    document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); });
+    draw();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

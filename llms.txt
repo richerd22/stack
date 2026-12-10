@@ -1,0 +1,45 @@
+# The Stack: how sound systems work - speakers, bass, line arrays, sound system culture, clubs and loudness
+
+> An independent, cited field guide to how sound systems work: every box in the chain, the Wall of Sound, Jamaican sound system culture, why bass goes through walls, the line array, the famous rooms, the desk and the noise limits.
+
+Independent cited field guide, 30,284 words, 289 sources, updated December 2026. Independent. Not affiliated with any manufacturer, sound company, venue, artist or agency. General information, not medical, legal or safety advice.
+
+## Sections
+- [What a sound system is](https://stack.cold.fyi/basics/): A sound system does three things in a row: it turns sound into an electrical signal, makes that signal bigger, and turns it back into sound pointed at people. Bell engineers described it that way in 1923, and a stadium rig still works that way with more boxes at every step. Most tours do not own those boxes. They hire them from sound companies, and one of those companies, Clair Global, has bought at least eight other firms since 2000.
+- [From the megaphone to the Wall of Sound](https://stack.cold.fyi/history/): Electric public address arrived in San Francisco in December 1915 with about 10 watts, and within six years it was carrying a presidential inauguration. The loudspeakers that early rock bands toured with were built for cinemas in the 1930s and 1940s. Between 1965 and 1974 the job went from a vocals-only PA at Shea Stadium to a 75-ton wall of more than 600 speakers, and one of the companies formed to haul that gear around is still at it.
+- [Sound system culture: Kingston to London](https://stack.cold.fyi/culture/): In Jamaica a sound system is a crew and the custom-built set it plays records through, and has been since about 1950, when a Kingston hardware store owner wired a former RAF radar engineer's amplifier to a turntable. Selectors, deejays, engineers and the people who carry the boxes turned it into an instrument, a contest and a record business. Jamaican migrants took it to Britain in the 1950s, where it ran through house parties and Notting Hill Carnival into jungle, grime and dubstep.
+- [The street systems: the Bronx, free parties, pico and beyond](https://stack.cold.fyi/world/): The Kingston idea - own your speakers, take them to the people, make them louder than the next crew's - turned up in the Bronx in 1973, on an English common in 1992, and on its own terms in Cartagena, Mexico City, Belém and East Java. Each place has its own word for it and its own argument with the authorities. Some now hold heritage status; others are capped, banned or seized.
+- [How a loudspeaker works](https://stack.cold.fyi/speakers/): A loudspeaker is a coil of wire in a magnet's field, glued to a cone. Current moves the coil, the coil moves the cone, the cone moves air. Everything else - horns, boxes, ports, amplifiers, processing - exists because a cone on its own is bad at that last step, and for the first half-century of public address there were only about 10 watts to do it with.
+- [Bass: why low end plays by different rules](https://stack.cold.fyi/bass/): A 20 Hz note is about 17 meters long and a 20 kHz note is about 17 millimeters, and almost every strange thing bass does follows from that. A wave longer than the box that makes it leaves in all directions, so subwoofers cannot be pointed the way a horn can. They can be grouped, delayed and flipped until their outputs add in front and cancel behind, and that is how a modern show aims its low end.
+- [The line array and what came after](https://stack.cold.fyi/array/): In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil's company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6 dB for an ordinary speaker - but only above a certain frequency and only out to a certain distance, a limit the inventors printed in their own paper. Other makers soon built their own, and the curved hang became the shape of touring sound. The systems that followed stop treating speakers as left and right and place each sound in space.
+- [The famous rooms and the people who built them](https://stack.cold.fyi/clubs/): Much of the club sound system was worked out in New York from about 1965 by a few obsessives: a defense engineer who hung tweeters from a ceiling because a party host told him to, and a carpenter who used a nightclub as his test bench. A second line runs from a failed amplifier at the first Glastonbury to stacks in Berlin, New York and Ibiza. The record of who installed what is patchy. Some rooms have a published parts list, and others have only the memories of the people who played them.
+- [Why the room matters more than the speakers](https://stack.cold.fyi/rooms/): A loudspeaker makes the sound once. The room then plays it back many more times, off every wall, floor and ceiling, and past a certain distance most of what reaches a listener is the room. Hard materials such as concrete return nearly everything that hits them, low frequencies are the hardest to stop, and bass is what the neighbors hear. That last fact has produced planning policy in Britain, and the opposite instinct - a small quiet room, one good system, nobody talking - has been a business model in Japan since the 1920s.
+- [The desk: front of house, monitors and the people](https://stack.cold.fyi/desk/): A show has at least two mixes: the one the audience hears, built at a console out in the room, and the one the performers hear on stage. Around those two desks sit the people who rig, power, time and tune the PA and the people who keep the radio microphones from colliding. Since the late 1980s the consoles have gone digital, the fat copper cable has given way to fiber and networks, and in the US and the UK large blocks of the spectrum that wireless microphones used have been handed to other users.
+- [Loudness, decibels and your ears](https://stack.cold.fyi/loudness/): The decibel scale is logarithmic. Three dB more is twice the sound energy, and under the US workplace health agency's rule it also halves the time a worker may be exposed. The World Health Organization's 2022 standard for venues recommends an average of no more than 100 decibels over 15 minutes, and a field trial at an Amsterdam festival measured an average of 100 dBA over four and a half hours. The loudest-concert records are a different kind of number, and the accounts of them disagree.
+- [The rules: noise limits around the world](https://stack.cold.fyi/rules/): Most countries have no law on how loud a show may be for the people inside it. A 2018 count found 18 legal instruments worldwide, 12 of them in Europe. Where limits exist, most of the figures sit between 99 and 103 dB(A), but each is averaged over a different length of time and measured at a different spot, so the numbers do not compare as neatly as they look. The rules for the neighbors outside, and for the crew working the show, are separate sets with numbers of their own.
+
+## Tools and data
+- Famous sound systems: the rooms, the rigs and who built them: https://stack.cold.fyi/systems/ (data https://stack.cold.fyi/systems.json)
+- Loudspeaker and pro audio makers: who they are and what they are known for: https://stack.cold.fyi/makers/ (data https://stack.cold.fyi/makers.json)
+- Concert and club noise limits by country: https://stack.cold.fyi/limits/ (data https://stack.cold.fyi/limits.json)
+- https://stack.cold.fyi/sections.json, https://stack.cold.fyi/sources.json, https://stack.cold.fyi/timeline.json
+- Everything on one page: https://stack.cold.fyi/all/
+
+## Sister guides
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

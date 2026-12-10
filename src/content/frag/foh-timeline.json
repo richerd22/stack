@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1961",
+  "label": "Foldback at a Judy Garland show",
+  "detail": "McCune Audio sends a mix back to the stage at the San Francisco Civic Auditorium, described as one of the first recognized uses of foldback.",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1969",
+  "label": "The wedge",
+  "detail": "Bill Hanley is widely credited with the floor speaker angled up at the performer, from his work with Neil Young and Buffalo Springfield.",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1976-05-31",
+  "label": "The Who at Charlton",
+  "detail": "The Who play The Valley in London. Louder gives 126 dB at 100 feet; Guinness's 2025 feature gives 120 dBA at 50 m in its text and 126 in its list.",
+  "source_url": "https://www.guinnessworldrecords.com/news/2025/4/the-drummer-louder-than-a-jet-engine-musicians-who-reached-peak-decibel-levels",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1985",
+  "label": "A stage with no wedges",
+  "detail": "Mix dates Marty Garcia's Ear Monitors to 1985 and calls Todd Rundgren's Utopia tour that year the first wedgeless stage with every band member on them.",
+  "source_url": "https://www.mixonline.com/technology/1985-future-sonics-ear-monitors-first-ear-monitoring-system-383726",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1987",
+  "label": "Yamaha DMP7",
+  "detail": "Yamaha releases what its history page calls its first digital mixer; a Yamaha training page gives the fully digital DMP7D of 1991 that title.",
+  "source_url": "https://usa.yamaha.com/products/contents/proaudio/about/history/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1998",
+  "label": "NIOSH sets 85 dBA",
+  "detail": "NIOSH's revised criteria recommend 85 dBA as an eight-hour time-weighted average with a 3 dB exchange rate.",
+  "source_url": "https://stacks.cdc.gov/view/cdc/6376/cdc_6376_DS1.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2006",
+  "label": "Audinate spun out",
+  "detail": "The research institute NICTA spins out Audinate to commercialize its Dante audio networking.",
+  "source_url": "https://www.audinate.com/about/history",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-04-11",
+  "label": "Minneapolis earplug ordinance",
+  "detail": "The city council passes an ordinance on free earplugs at bars and clubs with live music, effective April 19 and covering about 185 venues.",
+  "source_url": "https://www.mprnews.org/story/2014/04/11/free-earplugs-minneapolis",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-08-07",
+  "label": "France lowers its limit",
+  "detail": "Decree 2017-1244 cuts the limit from 105 dB(A) to 102 dB(A) and adds 118 dB(C), each over 15 minutes.",
+  "source_url": "https://www.banquedesterritoires.fr/les-lieux-de-musiques-amplifiees-et-les-festivals-vont-devoir-baisser-dun-ton",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-07-13",
+  "label": "US wireless mics leave 600 MHz",
+  "detail": "Wireless microphones have to be out of 617-652 MHz and 663-698 MHz.",
+  "source_url": "https://www.fcc.gov/node/228899",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-03-02",
+  "label": "WHO venue standard",
+  "detail": "The WHO publishes its Global standard for safe listening venues and events, recommending a maximum average of 100 decibels.",
+  "source_url": "https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-02-15",
+  "label": "FCC adopts WMAS rules",
+  "detail": "The FCC adopts rules for Wireless Multichannel Audio Systems; they take effect November 18, 2024.",
+  "source_url": "https://www.mixonline.com/news/fcc-allows-wmas-improving-wireless-mic-use",
+  "era": "2000-now"
+ }
+]

@@ -101,7 +101,7 @@ The boom came afterward, for a plain economic reason. LPs and serious hi-fi were
 
 The dated openings read like a discography: Masako in 1953, Mozu in 1955, Downbeat in Yokohama in 1956, then Dig in 1961, with a strict no-talking rule, and its sister Dug in 1967, where talking was allowed. Masahiro Goto opened Eagle the same year. Haruki Murakami ran his own bar, Peter Cat, from 1974 to 1981 while writing his first three novels.[^rm-natgeo-kissa]
 
-Counts of the peak differ. National Geographic says the cafes grew to more than 800 nationwide, without naming a year, and counts some 400 today.[^rm-natgeo-kissa] Wikipedia gives around 600 jazz kissa at the height in the mid-1970s.[^rm-wiki-jazzkissa]
+National Geographic says the cafes grew to more than 800 nationwide, without naming a year, and counts some 400 today.[^rm-natgeo-kissa]
 
 ### What is the system in a kissa?
 

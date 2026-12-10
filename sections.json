@@ -262,7 +262,7 @@
   "title": "The famous rooms and the people who built them",
   "short": "Much of the club sound system was worked out in New York from about 1965 by a few obsessives: a defense engineer who hung tweeters from a ceiling because a party host told him to, and a carpenter who used a nightclub as his test bench. A second line runs from a failed amplifier at the first Glastonbury to stacks in Berlin, New York and Ibiza. The record of who installed what is patchy. Some rooms have a published parts list, and others have only the memories of the people who played them.",
   "url": "https://stack.cold.fyi/clubs/",
-  "words": 4807,
+  "words": 4788,
   "sources": [
    170,
    171,
@@ -298,8 +298,7 @@
    201,
    202,
    203,
-   204,
-   205
+   204
   ]
  },
  {
@@ -308,17 +307,18 @@
   "title": "Why the room matters more than the speakers",
   "short": "A loudspeaker makes the sound once. The room then plays it back many more times, off every wall, floor and ceiling, and past a certain distance most of what reaches a listener is the room. Hard materials such as concrete return nearly everything that hits them, low frequencies are the hardest to stop, and bass is what the neighbors hear. That last fact has produced planning policy in Britain, and the opposite instinct - a small quiet room, one good system, nobody talking - has been a business model in Japan since the 1920s.",
   "url": "https://stack.cold.fyi/rooms/",
-  "words": 2371,
+  "words": 2353,
   "sources": [
    172,
    173,
    174,
    186,
    190,
-   192,
-   194,
-   200,
-   203,
+   191,
+   193,
+   199,
+   202,
+   205,
    206,
    207,
    208,
@@ -333,9 +333,7 @@
    217,
    218,
    219,
-   220,
-   221,
-   222
+   220
   ]
  },
  {
@@ -346,6 +344,8 @@
   "url": "https://stack.cold.fyi/desk/",
   "words": 2418,
   "sources": [
+   221,
+   222,
    223,
    224,
    225,
@@ -370,9 +370,7 @@
    244,
    245,
    246,
-   247,
-   248,
-   249
+   247
   ]
  },
  {
@@ -384,6 +382,8 @@
   "words": 2424,
   "sources": [
    109,
+   248,
+   249,
    250,
    251,
    252,
@@ -408,9 +408,7 @@
    271,
    272,
    273,
-   274,
-   275,
-   276
+   274
   ]
  },
  {
@@ -422,16 +420,18 @@
   "words": 3389,
   "sources": [
    69,
-   223,
-   250,
+   221,
+   248,
+   251,
+   252,
    253,
-   254,
-   255,
-   259,
-   260,
+   257,
+   258,
+   266,
+   267,
    268,
-   269,
-   270,
+   275,
+   276,
    277,
    278,
    279,
@@ -442,9 +442,7 @@
    284,
    285,
    286,
-   287,
-   288,
-   289
+   287
   ]
  }
 ]

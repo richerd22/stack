@@ -30,7 +30,7 @@ Thirteen members of Spiral Tribe were arrested. The case ran for two years, cost
 
 Two years later came section 63 of the Criminal Justice and Public Order Act 1994, which had to define the thing it was restricting. The result is one of the stranger sentences in British statute: "'music' includes sounds wholly or predominantly characterised by the emission of a succession of repetitive beats".[^cul-legislation-s63]
 
-As enacted, the section covered a gathering "on land in the open air of 100 or more persons" with amplified music played during the night. An officer of at least the rank of superintendent could direct people to leave, and coming back within seven days was an offense.[^cul-legislation-s63] The Anti-social Behaviour Act 2003 cut the number to 20 in England and Wales from January 20, 2004, extended the section to gatherings of 20 or more trespassers that are not in the open air, and added an offense of preparing for or attending another such gathering within 24 hours of a direction. In Scotland the figure is still 100.[^cul-w-legislation-s63-current] The 20 that VICE gives matches the amended text, not the 1994 one.[^cul-vice-castlemorton]
+As enacted, the section covered a gathering "on land in the open air of 100 or more persons" with amplified music played during the night. An officer of at least the rank of superintendent could direct people to leave, and coming back within seven days was an offense.[^cul-legislation-s63] The Anti-social Behaviour Act 2003 cut the number to 20 in England and Wales from January 20, 2004, extended the section to gatherings of 20 or more trespassers that are not in the open air, and added an offense of preparing for or attending another such gathering within 24 hours of a direction. In Scotland the figure is still 100.[^cul-w-legislation-s63-current]
 
 After the trial Spiral Tribe left for mainland Europe - France, the Netherlands, Berlin, the Czech Republic, Italy, Austria. The rigs LSD and Circus Lunatics went the same way. The collective renamed itself SP23 in 2011.[^cul-vice-castlemorton][^cul-ra-castlemorton]
 
@@ -38,9 +38,9 @@ After the trial Spiral Tribe left for mainland Europe - France, the Netherlands,
 
 A **teknival** is a free party scaled up: many sound systems, several days, one field. Spiral Tribe put on the first at Beauvais, in France, in the summer of 1993, and Debbie Spiral coined the name.[^cul-w-djmag-spiraltribe]
 
-France has regulated them since 2001, under a framework that requires organizers to declare an event in advance. An undeclared one carries a €1,500 fine and seizure of the equipment for up to six months.[^cul-publicsenat-rave] In March 2026 the Interior Ministry told the National Assembly that declaration applies above 500 expected participants, filed with the prefecture at least a month ahead.[^cul-w-an-rave-2026] Dazed reports that the RIPOST law later that year cut the figure to 250.[^cul-dazed-ripost]
+France has regulated them since 2001, under a framework that requires organizers to declare an event in advance. An undeclared one carries a €1,500 fine and seizure of the equipment for up to six months.[^cul-publicsenat-rave] In March 2026 the Interior Ministry told the National Assembly that declaration applies above 500 expected participants, filed with the prefecture at least a month ahead.[^cul-w-an-rave-2026]
 
-On May 1, 2026 an undeclared teknival took over a former military site near Bourges. The prefecture counted about 17,000 people; other estimates run from 20,000 to 40,000.[^cul-publicsenat-rave][^cul-dazed-ripost] Dazed reports that the RIPOST law, passed that August, raised the stakes for organizing an undeclared event to as much as two years in prison, a €30,000 fine and possible confiscation.[^cul-dazed-ripost] One DJ called it "a new tool of mass control".[^cul-dazed-ripost] Italy went further in 2022: its "decreto anti-rave" allows up to six years and €10,000 for unauthorized gatherings of more than 50.[^cul-publicsenat-rave]
+On May 1, 2026 an undeclared teknival took over a former military site near Bourges. The prefecture counted about 17,000 people; other estimates run from 20,000 to 40,000.[^cul-publicsenat-rave][^cul-dazed-ripost] The RIPOST law followed in August. Dazed reports that it cut the declaration threshold to 250 and raised the stakes for organizing an undeclared event to as much as two years in prison, a €30,000 fine and possible confiscation.[^cul-dazed-ripost] One DJ called it "a new tool of mass control".[^cul-dazed-ripost] Italy went further in 2022: its "decreto anti-rave" allows up to six years and €10,000 for unauthorized gatherings of more than 50.[^cul-publicsenat-rave]
 
 ### What is a picó?
 
@@ -50,7 +50,7 @@ The Kingston parallels are close. In the 1970s records from Nigeria and Zaire ca
 
 The traditional cabinet is the **turbo**, a tall bass tower with an ornately painted front. More speakers get tied to trees, lampposts and balconies. The paintings have their own authors: William Gutiérrez Peñaloza painted the wolves of El Gran Lobo.[^cul-mixmag-pico]
 
-El Rey de Rocha shows how far a picó can grow. Founded in 1985 in Rocha, in Arjona, Bolívar, it moved to Cartagena in 1986 and is run by Ángela Arias and her seven children.[^cul-sst-superpicos] The researcher Jorge Enrique Giraldo Barbosa describes the modern "super-picó" class, in figures from 2025 that are his and not measured: up to 50,000 watts, a stage about 14 meters high and 10 wide, a crew of up to 35, and a cost of 1 to 1.5 billion pesos, about US$250,000 to 375,000.[^cul-sst-superpicos]
+El Rey de Rocha shows how far a picó can grow. Founded in 1985 in Rocha, in Arjona, Bolívar, it moved to Cartagena in 1986 and is run by Ángela Arias and her seven children.[^cul-sst-superpicos] The researcher Jorge Enrique Giraldo Barbosa sizes up the modern "super-picó" class in his own 2025 estimates, not measurements: up to 50,000 watts, a stage about 14 meters high and 10 wide, a crew of up to 35, and a cost of 1 to 1.5 billion pesos, about US$250,000 to 375,000.[^cul-sst-superpicos]
 
 Official opinion has moved. In 2015 members of Cartagena's district council campaigned to ban champeta dancing in public places. In 2024 a picó owner told Mixmag: "City officials have realised that picós aren't some sort of social problem."[^cul-mixmag-pico]
 
@@ -82,7 +82,7 @@ The record depends on who is asked. CBC says TermPro, the competition's official
 
 ### What do the courts say about DJ systems in India?
 
-The record here is the court docket. On September 21, 2018 the Bombay High Court refused to lift Maharashtra's restriction on DJ and "Dolby" systems for Ganesh immersion and Navratri. The state told the court such a system pushes levels above 100 dB, against rules that allow 50 to 75 dB by day and 40 to 70 dB at night. The petitioner was the Professional Audio and Lighting Association.[^cul-bs-bombay-hc]
+In India the fight runs through the courts. On September 21, 2018 the Bombay High Court refused to lift Maharashtra's restriction on DJ and "Dolby" systems for Ganesh immersion and Navratri. The state told the court such a system pushes levels above 100 dB, against rules that allow 50 to 75 dB by day and 40 to 70 dB at night. The petitioner was the Professional Audio and Lighting Association.[^cul-bs-bombay-hc]
 
 In Pune six years later the argument reached the drums. On August 30, 2024 the National Green Tribunal capped dhol-tasha troupes at 30 players for the immersion processions, limited loudspeakers to 100 watts per pandal and barred DJ sets. On September 12 the Supreme Court stayed the cap on players. Chief Justice Chandrachud: "Let them do their Dhol-Tasha, this is the heart of Pune."[^cul-statesman-dhol]
 

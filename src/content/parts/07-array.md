@@ -1,6 +1,6 @@
 ## The line array and what came after
 
-**The short version:** In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil's company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6 dB for an ordinary speaker - but only above a certain frequency and only out to a certain distance, a limit the inventors printed in their own paper. Other makers soon built their own, and the curved hang became the shape of touring sound. The systems that followed stop treating speakers as left and right and place each sound in space.
+**The short version:** In 1992 a French physicist, Christian Heil, and his colleague Marcel Urban published the conditions under which a column of loudspeakers behaves like one continuous source, and Heil's company built a speaker that met them. Sound from such a source falls 3 dB each time the distance doubles, against 6 dB for an ordinary speaker - but only above a certain frequency and out to a certain distance, limits the inventors printed themselves. The curved hang became the shape of touring sound, and the systems that came after it drop left and right altogether to place each sound in space.
 
 ### What came before the line array?
 
@@ -12,7 +12,7 @@ Concert systems went another way. Through the 1970s and 1980s the big rigs were 
 
 ### Who is Christian Heil?
 
-A physicist who ended up at concerts. Popular Science gives his doctorate as particle physics; Systems Contractor News says theoretical physics.[^spk-popsci-lacoustics][^spk-scn-heil] The second account has a Pink Floyd concert pushing him toward working with bands.[^spk-scn-heil] He founded a company called C.HEIL.TEA in September 1984. It became L-Acoustics, with headquarters at Marcoussis, south of Paris.[^spk-popsci-lacoustics]
+A physicist who ended up at concerts. Popular Science gives his doctorate as particle physics; Systems Contractor News says theoretical physics.[^spk-popsci-lacoustics][^spk-scn-heil] In the second telling, a Pink Floyd concert pushed him toward working with bands.[^spk-scn-heil] He founded a company called C.HEIL.TEA in September 1984. It became L-Acoustics, with headquarters at Marcoussis, south of Paris.[^spk-popsci-lacoustics]
 
 In 1992 Heil and Marcel Urban presented a paper, "Sound Fields Radiated by Multiple Sound Sources Arrays", at the 92nd Audio Engineering Society convention in Vienna.[^spk-wst-2001] The loudspeaker built on it, **V-DOSC**, the "Variable Curvature Line Source Array", dates from the same year.[^spk-popsci-lacoustics]
 
@@ -45,7 +45,7 @@ Pat Brown's measurement is the plainest statement of the hybrid. In his words, "
 
 The top end has its own problem. Air absorbs high frequencies, so over a long throw the treble can fall at 6 dB or more per doubling whatever the array is doing.[^spk-psw-vanveen]
 
-The 2021 measurement has a point beyond the array question. Levels 30 cm from the loudspeakers were up to 8.6 dBA higher than at 1 meter, so that an hour at 1 meter is equivalent to about 8 minutes at 30 cm. The authors support keeping a minimum distance of about 1 meter between people and loudspeakers.[^spk-wiggins-liston] More on that arithmetic is in [the loudness chapter](/loudness/).
+The 2021 measurement has a point beyond the array question. Levels 30 cm from the loudspeakers were up to 8.6 dBA higher than at 1 meter, so that an hour at 1 meter is equivalent to about 8 minutes at 30 cm. The authors support keeping a minimum distance of about 1 meter between people and loudspeakers.[^spk-wiggins-liston] The arithmetic of exposure is in [loudness](/loudness/).
 
 ### Why do line arrays hang in a curve?
 
@@ -55,7 +55,7 @@ The classic shape is the **J-array**, with tapered splays: nearly straight at th
 
 The rule behind the curve is that the angle between boxes should be inversely proportional to the distance to the listeners they point at. Boxes aimed at the far seats are nearly parallel, so their outputs pile up. Boxes aimed at the front are splayed wide, so theirs spread out. In the same example the back rows are about 18 dB down on the front for a single speaker, and it takes at least 12 dB of steering from the array's shape to bring that to 6 dB or less.[^spk-psw-vanveen]
 
-Heil and his co-authors call the field this produces "pseudo-cylindrical": 3 dB per doubling along the plane where the audience sits, which is the sculpture in the name.[^spk-wst-2001] Van Veen argues that "pseudo-cylindrical" is the more accurate term for the whole business.[^spk-psw-vanveen] The paper is plain about the cost. Curving an array extends its near field and lowers its level on axis, which trades throw for coverage.[^spk-wst-2001]
+Heil and his co-authors call the field this produces "pseudo-cylindrical": 3 dB per doubling along the plane where the audience sits, which is the sculpture in the name.[^spk-wst-2001] Van Veen argues the same word is the more accurate one for the whole business.[^spk-psw-vanveen] The paper is plain about the cost. Curving an array extends its near field and lowers its level on axis, which trades throw for coverage.[^spk-wst-2001]
 
 ### Why did line arrays take over touring?
 
@@ -103,4 +103,4 @@ Mix's report at the time has about 1,600 cabinets of nearly 100 drivers each, an
 
 None of it is visible. The system is "completely hidden behind Sphere's 160,000 square foot interior LED display plane", and software compensates for what the screen takes out of the sound on the way through.[^spk-sphere-pr][^spk-mix-sphere] The venue says it uses "3D Audio-Beamforming" and wave field synthesis, and lists "infrasound haptic seating" separately.[^spk-sphere-pr] **Beamforming** is the line array's idea taken to its end: time the signals to enough small drivers and the sound can be steered without moving anything. For a touring engineer who would prefer not to learn all of this in an afternoon, there is a preset that accepts a normal stereo mix.[^spk-mix-sphere]
 
-Every one of those figures comes from Sphere or HOLOPLOT. No independent measurement of the system has been published.
+Every one of those figures comes from Sphere or HOLOPLOT. Nobody has published an independent measurement.

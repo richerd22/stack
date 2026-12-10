@@ -30,7 +30,7 @@ So a subwoofer facing the audience is also playing to the stage behind it, the b
 
 The floor is free amplification. A subwoofer hanging in open air radiates into a full sphere. Put it on the ground and the same energy goes into half a sphere, which Jerrold Stevens, writing in ProSoundWeb in 2018, equates to 6 dB more level. A solid wall nearby can add up to about 3 dB on top of that. His advice is the standard advice: "Subwoofers should be located on the floor if at all possible."[^spk-psw-stevens]
 
-Then he spends the rest of the article on what it costs. Ground subs are at head height, so the people at the front are far closer to them than the people at the back. His outdoor example, a calculation and not a measurement: set the bass to 100 dB at a mix position 100 feet away, and it is about 120 dB at 10 feet and 94 dB at 200 feet. That is a 26 dB spread between the rail and the back of the field.[^spk-psw-stevens]
+Then he spends the rest of the article on the bill. Ground subs are at head height, so the people at the front are far closer to them than the people at the back. His outdoor example, worked on paper: set the bass to 100 dB at a mix position 100 feet away, and it is about 120 dB at 10 feet and 94 dB at 200 feet. That is a 26 dB spread between the rail and the back of the field.[^spk-psw-stevens]
 
 Timing is the other cost. With the main speakers flown 25 feet above subs on the floor, the front row needs about 13 milliseconds of delay on the subs to line them up with the mains, and the mix position needs about 2.7 milliseconds. One delay setting cannot be right in both places. Stevens concludes that flown mains argue for flown subs.[^spk-psw-stevens] Shows do both, and the choice is a trade between free level and even coverage.
 
@@ -52,7 +52,7 @@ Delaying one side moves the sweet spot without widening it. "The only real way" 
 
 ### How do you aim something that will not aim?
 
-By using more than one of it. A single subwoofer is omnidirectional, but two or more can be arranged so that their outputs arrive together in front and out of step behind. There are two standard recipes.
+By using more than one of it. A single subwoofer is omnidirectional, but two or more can be arranged so that their outputs arrive together in front and out of step behind. What sits behind a sub array is usually a stage full of open microphones, and keeping bass off it is the point. There are two standard recipes.
 
 A **cardioid** (or gradient) array turns one sub in a group to face backward, or places it behind the others, then delays it and flips its polarity. Behind the array, its output arrives as the mirror image of the forward-facing boxes and cancels them.[^spk-psw-leerman]
 
@@ -66,8 +66,6 @@ An **end-fire** array lines subs up in a row from back to front, all facing the 
 | QSC KS212C cardioid subwoofer | 15 dB | Maker's specification[^spk-qsc-enclosures] |
 
 EAW says the forward output of its two-box version is "nearly identical" to that of an ordinary pair.[^spk-eaw-directional]
-
-What sits behind a sub array is usually a stage full of open microphones, and keeping bass off it is the purpose.
 
 None of it is free. Steve Bush's list: matched boxes, extra amplifier and processing channels, measurement gear, and someone who knows how to use it.[^spk-psw-bush]
 

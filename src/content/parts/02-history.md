@@ -6,13 +6,13 @@
 
 A megaphone adds no power. It funnels the voice one way, and the voice still runs on lungs. A PA needs three inventions that arrived separately: David Edward Hughes demonstrated a carbon microphone in 1875, Oliver Lodge built a moving-coil loudspeaker in 1898, and in 1906 Lee de Forest's Audion became the first device capable of amplifying an electrical signal.[^bas-psw-tidey-2017]
 
-The people who put them together were Peter Jensen and Edwin Pridham, working in Napa, California. In December 1915 they demonstrated their system at their laboratory, at the Pan Pacific Exposition and in Golden Gate Park.[^bas-psw-coules-2026] On December 24 it amplified a Christmas carol concert on the steps of San Francisco City Hall, which the trade press counts as the first recorded use of an electric PA for a musical concert. The audience is an estimate: 100,000.[^bas-psw-coules-2026] Output was about 10 watts, through large flared horns.[^bas-psw-tidey-2017]
+The people who put them together were Peter Jensen and Edwin Pridham, working in Napa, California. In December 1915 they demonstrated their system at their laboratory, at the Pan Pacific Exposition and in Golden Gate Park.[^bas-psw-coules-2026] On December 24 it amplified a Christmas carol concert on the steps of San Francisco City Hall, which the trade press counts as the first recorded use of an electric PA for a musical concert, in front of an estimated 100,000 people.[^bas-psw-coules-2026] Output was about 10 watts, through large flared horns.[^bas-psw-tidey-2017]
 
 Six days later the system did something stranger. Governor Hiram Johnson was too ill to give a speech at the San Francisco Civic Auditorium, so Jensen and Pridham put a carbon microphone in his home a few miles away and wired it to the loudspeakers in the hall.[^bas-psw-coules-2026] The company became Magnavox in 1917, and by 1919 Jensen and Pridham had a 25-watt amplifier.[^bas-psw-coules-2026]
 
 ### When did a president first use a PA?
 
-On September 19, 1919, Woodrow Wilson spoke at Balboa Stadium in San Diego, the first time a US president used an electric amplifying device.[^bas-sdhc-wilson] San Diego's historical journal puts the crowd at about 50,000 and does not name the equipment; the trade press says 75,000 and a Magnavox system.[^bas-sdhc-wilson][^bas-psw-tidey-2017]
+On September 19, 1919, Woodrow Wilson spoke at Balboa Stadium in San Diego, the first time a US president used an electric amplifying device.[^bas-sdhc-wilson] The crowd was about 50,000 by the city's historical journal and 75,000 by the trade press, which also names the equipment: a Magnavox system.[^bas-sdhc-wilson][^bas-psw-tidey-2017]
 
 Then the telephone company took over. On March 4, 1921, Bell Telephone wired the east portico of the Capitol for Warren Harding's inauguration, with a speaker box by the podium known as the "Bellampliphone". It was the first amplified inaugural address.[^bas-ohio-harding]
 
@@ -26,7 +26,7 @@ Talking pictures paid for the loudspeaker's adolescence. Warner Bros licensed Be
 
 Western Electric's "Wide Range" system did not get it right. Its long horn paths delayed the midrange so much that a tap-dance test gave two taps for every one.[^bas-lansing-shearer] In 1933 John Hilliard at MGM asked Western Electric for a new loudspeaker. By 1934 nothing had come, so MGM built its own.[^bas-lansing-shearer]
 
-The result, by 1935, was the **Shearer Horn**: a folded low-frequency horn with four Lansing 15XS drivers, multicellular horns by Robert Stephens on top, flat from 50 to 8,000 Hz. Douglas Shearer, who ran MGM's sound department, backed it, and it took a technical achievement award at the 1936 Academy ceremony.[^bas-lansing-shearer] It was a two-way design: lows from the folded horn, everything else from the horns on top.
+The result, by 1935, was the **Shearer Horn**, a two-way design: a folded low-frequency horn with four Lansing 15XS drivers, multicellular horns by Robert Stephens on top, flat from 50 to 8,000 Hz. Douglas Shearer, who ran MGM's sound department, backed it, and it took a technical achievement award at the 1936 Academy ceremony.[^bas-lansing-shearer]
 
 When Western Electric divested ERPI in 1936, its managers formed the Altec Service Company, the "All Technical Services" company.[^bas-lansing-altec] On May 1, 1941, Altec bought the nearly bankrupt Lansing Manufacturing and became Altec Lansing, with 23 employees.[^bas-lansing-altec] Hilliard and Jim Lansing designed its **Voice of the Theatre** series, introduced in 1945 and built to get high output from very little amplifier power. The A-4 was the most used, and many are still in cinemas.[^bas-theatrecrafts-vott] Lansing left and founded JBL, whose D130 of 1947 was a 15-inch driver with the first commercial 4-inch voice coil.[^bas-theatrecrafts-vott][^bas-psw-coules-2015-p3]
 
@@ -34,13 +34,11 @@ Early rock PAs were built from those cinema boxes. Clair Brothers ran Altec Voic
 
 ### Why couldn't anyone hear the Beatles at Shea Stadium?
 
-On August 15, 1965, the Beatles played to 55,600 people at Shea Stadium in New York, in what the trade press calls the first stadium concert.[^bas-mix-shea][^bas-psw-coules-2015] The PA carried vocals only. The guitars had the 100-watt amplifiers Vox supplied for that year's tour and nothing else.[^bas-mix-shea]
+On August 15, 1965, the Beatles played to 55,600 people at Shea Stadium in New York, in what the trade press calls the first stadium concert.[^bas-mix-shea][^bas-psw-coules-2015] The PA carried vocals only. The guitars had the 100-watt amplifiers Vox supplied for that year's tour and nothing else.[^bas-mix-shea] Common wisdom dates the stadium sound industry from that night.[^bas-shure-woodstock]
 
 What the vocals came out of is disputed. Mix magazine's reconstruction has them playing through Electro-Voice LR4 column speakers "splayed about the field toward fans", not through the stadium's own system.[^bas-mix-shea] Shure's company historian describes the house PA, the one used for Mets announcements, as nowhere near powerful enough, and says the band could not be heard over the crowd.[^bas-shure-woodstock] Nobody has established who supplied the system. The promoter Sid Bernstein may have contracted it, or it may have come with the recording crew, and the PA engineer has never been identified.[^bas-mix-shea]
 
 One popular version of the story is wrong on the dates. The PA is often said to have been a Shure Vocal Master, a product Shure did not introduce until 1967.[^bas-avn-harvey] Bill Hanley's Beatles show at Shea was the 1966 one, not this one.[^bas-mix-shea]
-
-Common wisdom dates the stadium sound industry from this concert.[^bas-shure-woodstock]
 
 ### Who did the sound at Woodstock?
 
@@ -58,7 +56,7 @@ He designed for 200,000 people. At least 400,000 came.[^bas-shure-woodstock] The
 | Microphones | About 20 Shure mics[^bas-shure-woodstock] |
 | Power | "Approximately 10,000 watts RMS into 8 ohms", per Hanley Sound's Harold Cohen[^bas-cepro-woodstock] |
 
-The Altec 1567A was the same mixer model the Beatles' unidentified engineer had used at Shea.[^bas-mix-shea][^bas-shure-woodstock] Accounts differ at the edges: JBL's history has Crown amplifiers alongside the McIntosh ones, which neither Shure's account nor the McIntosh-based one does.[^bas-jbl-history][^bas-shure-woodstock][^bas-cepro-woodstock]
+The Altec 1567A was the same mixer model the Beatles' unidentified engineer had used at Shea.[^bas-mix-shea][^bas-shure-woodstock] JBL's history adds Crown amplifiers alongside the McIntoshes; the other accounts mention only McIntosh.[^bas-jbl-history][^bas-shure-woodstock][^bas-cepro-woodstock]
 
 Hanley's stated aim was that the last row should hear what the front row heard.[^bas-shure-woodstock] He is also credited with the first multi-core "snake", the single fat cable that carries every microphone line from stage to mixer, at the Fillmore East.[^bas-psw-coules-2015-p2] He has since been called the "Father of Festival Sound".[^bas-shure-woodstock] What happened to festivals after that is in [the festival guide](https://wristband.cold.fyi/).
 
@@ -74,7 +72,7 @@ Pink Floyd were meanwhile sending sound around the room. On May 12, 1967, at "Ga
 
 After WEM the British trade went to horns. In the wake of Iron Butterfly's 1970 tour, Kelsey-Morris put together arguably the first PA on sale in Britain with horn-loaded speakers, the "bin and horn" system. Dave Hartstone's IES was the original big hire company, sold up by 1973, and from 1974 Midas worked on a modular package PA built from "Blocks", flight-cased enclosures of four amplifiers totaling 1 kilowatt.[^bas-duncan-1984]
 
-Sound system culture, from Kingston outward, is a separate history and gets [its own chapter](/culture/).
+Sound system culture, from Kingston outward, is a separate history with [its own chapter](/culture/).
 
 ### How big was the Grateful Dead's Wall of Sound?
 
@@ -97,11 +95,11 @@ Standing a PA behind open microphones ought to howl. The newsletter gives the fi
 
 It lasted about six months. The expense and difficulty of moving it were too much, and after October 1974 the Dead dropped the system and stopped touring for 18 months.[^bas-h-relix-wall][^bas-mcintosh-wall]
 
-One of its amplifiers had a second career. McIntosh says Jerry Garcia's MC2300, nicknamed "Budman", sold for $378,000 at Sotheby's in October 2021.[^bas-mcintosh-wall]
+One of its amplifiers had a second career. Jerry Garcia's MC2300, nicknamed "Budman", sold for $378,000 at Sotheby's in October 2021.[^bas-mcintosh-wall]
 
 ### Who were the first touring sound companies?
 
-Gene and Roy Clair got a PA as a Christmas present from their grocer father in 1954, and bought a loudspeaker re-coning business in 1963.[^bas-psw-clair] After the Four Seasons came Cream at the Spectrum in Philadelphia in 1968, about 18,000 people and the first large show under the Clair name.[^bas-psw-clair-p2] That year they bought a Crown DC300 at the AES show.[^bas-psw-clair-p2] The DC300, from 1967, was one of the first truly reliable and powerful solid-state amplifiers and weighed 45 lb; the trade's own histories rate it at 150 or 300 watts a channel.[^bas-psw-coules-2026][^bas-psw-clair-p2]
+Gene and Roy Clair got a PA as a Christmas present from their grocer father in 1954, and bought a loudspeaker re-coning business in 1963.[^bas-psw-clair] After the Four Seasons came Cream at the Spectrum in Philadelphia in 1968, about 18,000 people and the first large show under the Clair name.[^bas-psw-clair-p2] That year they bought a Crown DC300 at the AES show.[^bas-psw-clair-p2] The DC300, from 1967, was one of the first truly reliable and powerful solid-state amplifiers and weighed 45 lb; trade histories rate it at 150 or 300 watts a channel.[^bas-psw-coules-2026][^bas-psw-clair-p2]
 
 Clair's **S4** came next: one cabinet, four-way, with two 18-inch and four 10-inch drivers, two high-frequency drivers with 2-inch throats and two ring radiators, 405 lb, developed by Gene Clair and Stan Shaak.[^bas-foh-kennedy] It was sized so two fit across a trailer. It was previewed on a Rod Stewart tour in 1974, and the Rolling Stones hired it for 1975 after Mick Jagger heard it.[^bas-psw-clair-p3] Ben Duncan's 1984 history puts the S4 at 1971.[^bas-duncan-1984] Either way it stayed in service more than 36 years, and S4s played the closing of Shea Stadium in 2008.[^bas-psw-clair-p3] In 1977 Clair debuted its own console, the CBA32, the first live desk with parametric EQ.[^bas-psw-coules-2026]
 
@@ -115,7 +113,7 @@ Then the wattage race. Tycobrahe in 1974 rated its standard 6,000-watt arena sys
 | 1974 | Tycobrahe, California Jam | 54,000 W RMS[^bas-psw-caljam] | Two 54-foot, six-level towers; about 225 tweeters; over 200,000 people[^bas-psw-caljam] |
 | 1976 | Tasco, The Who at the Valley, London | 76,000 W[^bas-foh-kennedy] | 80 Crown and 20 Phase Linear amps[^bas-foh-kennedy] |
 
-The 1974 trade write-up of the California Jam reports 105 dB SPL at one mile and 120 to 126 dB at the mix tower, 160 feet out, without saying how either was weighted or measured.[^bas-psw-caljam] The Tasco system was measured at 126 dB at 100 feet, weighting again not given.[^bas-foh-kennedy] What figures like that mean is in [the loudness chapter](/loudness/).
+The California Jam was reported at 105 dB SPL at one mile and 120 to 126 dB at the mix tower, 160 feet out, with no word on how either was weighted or measured.[^bas-psw-caljam] The Tasco system was measured at 126 dB at 100 feet, weighting again not given.[^bas-foh-kennedy] What figures like that mean is in [the loudness chapter](/loudness/).
 
 By California Jam II, on March 18, 1978, TFA Electrosound was touring a five-way system that its own Mick Whelan called the first PA built directly into flight cases.[^bas-foh-kennedy] TFA had been bought up with Pink Floyd's investment money.[^bas-duncan-1984] Other names from the decade: Heil Sound, McCune, Silverfish of Rochester, Northwest Sound, Stanal Sound, and Audio Analysts, which rented out the S4 under licence from Clair around the 1976 Montreal Olympics.[^bas-foh-kennedy]
 
@@ -127,4 +125,4 @@ Clair was hanging speakers for Elvis Presley by 1971: a two-way mono cluster cov
 
 By December 1985 a flown arena system looked like this: 64 JBL Concert Series 4873 cabinets over a Neil Diamond audience, hung by Stanal Sound, each box with 14 hanging points rated between 2,000 and 5,000 lb depending on the angle of pull.[^bas-psw-scheirman] Stanal's Miller told the trade press at the time: "Whenever you suspend anything in the air above people's heads, safety is the prime consideration."[^bas-psw-scheirman]
 
-Christian Heil's L-Acoustics V-DOSC arrived in the early 1990s (the dates are in [the line array chapter](/array/)), and JBL's own history calls it the first line array system.[^bas-psw-coules-2026][^bas-jbl-history] That story is in [the line array chapter](/array/).
+Christian Heil's L-Acoustics V-DOSC arrived in the early 1990s, and JBL's own history calls it the first line array system.[^bas-psw-coules-2026][^bas-jbl-history] That story, dates included, is in [the line array chapter](/array/).

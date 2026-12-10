@@ -32,13 +32,13 @@ It is a question of where the amplifier sits. A **powered** (or active) speaker 
 
 The big touring systems went through this argument in the early 1970s, in a slightly different form. The question then was where to put the electronics that split and shape the signal. In Britain, Kelsey-Morris moved the crossover ahead of the power amplifier in 1971, and the original Midas PA sold to Supertramp in 1972 used active crossovers.[^bas-duncan-1984] The same year, John Meyer and Bob Cavin at McCune Sound Service built the JM-3, a three-way system with its amplifiers and electronics in an external rack.[^bas-psw-coules-2015-p3]
 
-The stadium systems in the table further down still drive their speakers from separate racks: 82 d&b D80 amplifiers for the Red Hot Chili Peppers in 2022, and 136 L-Acoustics LA12X amplified controllers for Oasis in 2025.[^bas-psw-rhcp][^bas-usitt-oasis]
+Stadium systems still drive their speakers from separate racks: 82 d&b D80 amplifiers for the Red Hot Chili Peppers in 2022, and 136 L-Acoustics LA12X amplified controllers for Oasis in 2025.[^bas-psw-rhcp][^bas-usitt-oasis]
 
 ### What does a crossover do?
 
 No single driver plays everything well. A **crossover** divides one signal into frequency bands and sends each to the driver built for it: highs to tweeters, mids to woofers, lows to subwoofers.[^bas-andertons]
 
-Put a separate amplifier on each band and the system is **bi-amped** or **tri-amped**. Two festival rigs from the years when this was new show the idea with real numbers. Bill Hanley's Altec cabinets at Woodstock in 1969 were tri-amped, with crossover points at 50 Hz and 8 kHz.[^bas-cepro-woodstock] Tycobrahe's system at the California Jam in 1974 was bi-amped at 800 Hz, and each of its 2,000-watt amplifiers sent 1,500 watts to the lows and 500 to the highs.[^bas-psw-caljam] The lopsided split is the useful part: low notes eat most of the power, which is one reason bass gets [a chapter to itself](/bass/).
+Put a separate amplifier on each band and the system is **bi-amped** or **tri-amped**. Bill Hanley's Altec cabinets at Woodstock in 1969 were tri-amped, with crossover points at 50 Hz and 8 kHz.[^bas-cepro-woodstock] Tycobrahe's system at the California Jam in 1974 was bi-amped at 800 Hz, and each of its 2,000-watt amplifiers sent 1,500 watts to the lows and 500 to the highs.[^bas-psw-caljam] The lopsided split is the useful part: low notes eat most of the power, which is one reason bass gets [a chapter to itself](/bass/).
 
 ### What does the processing do?
 
@@ -60,13 +60,13 @@ They are the same loudspeakers given different jobs by where they point.
 
 The Oasis stadium system of 2025 had every one of these on a single plot: main arrays, side hangs, rear hangs for the seats at 270 degrees, ground subs in cardioid stacks, front-fills, out-fills, "shadow-fills" at the mix position, and delay towers.[^bas-usitt-oasis]
 
-Delays are older than they look. At the California Jam in 1974, Tycobrahe put an auxiliary array 1,000 feet from the stage and fed it through an 859 millisecond delay. The trade article printed that June says it turned out not to be needed.[^bas-psw-caljam]
+Delays are older than they look. At the California Jam in 1974, Tycobrahe put an auxiliary array 1,000 feet from the stage and fed it through an 859 millisecond delay. It turned out not to be needed.[^bas-psw-caljam]
 
-Two companies have a claim on the wedge. In Britain, Charlie Watkins of WEM told the story of Roger Chapman of Family, who could not hear his vocals, propping a 1x12 monitor on a rolled-up towel. The story is told as the first wedge.[^bas-reverb-watkins] In Pennsylvania, Clair Brothers introduced what it called slant monitors in 1970 and took them out with Blood, Sweat & Tears.[^bas-foh-kennedy] On a current stadium tour much of that job has moved into the performers' ears: Green Day's 2024 tour carried 12 in-ear mixes.[^bas-usitt-greenday]
+Two companies have a claim on the wedge. In Britain, Charlie Watkins of WEM told how Roger Chapman of Family, unable to hear his vocals, propped a 1x12 monitor on a rolled-up towel - in Watkins' telling, the first wedge.[^bas-reverb-watkins] In Pennsylvania, Clair Brothers introduced what it called slant monitors in 1970 and took them out with Blood, Sweat & Tears.[^bas-foh-kennedy] On a current stadium tour much of that job has moved into the performers' ears: Green Day's 2024 tour carried 12 in-ear mixes.[^bas-usitt-greenday]
 
 ### What does a system look like in a theater, an arena and a stadium?
 
-The trade press prints the parts lists, so the scale can be read straight off real tours and rooms. Model names are the makers'; counts are per side where marked.
+The trade press prints parts lists, so scale can be read straight off real tours and rooms. Counts are per side where marked.
 
 | Scale | Show or room | Mains | Subs | Fills and delays | Amps and desk | Supplier |
 |---|---|---|---|---|---|---|
@@ -77,19 +77,15 @@ The trade press prints the parts lists, so the scale can be read straight off re
 | Stadium | Red Hot Chili Peppers, 2022[^bas-psw-rhcp] | 20 d&b GSL8 per side | 30 SL-SUBs, flown and in a ground array | Side hangs of 16 + 4 GSL8/GSL12; 10 Y10P front fills; 4 delay positions of 12 KSL8 | 82 D80; Yamaha PM5000 analog console | Clair Global with Eighth Day Sound |
 | Stadium | Oasis, 2025[^bas-usitt-oasis] | 4 K1-SB over 14 K1 over 2 K2 per side | 48 KS28 on the ground in 16 cardioid stacks of 3; 16 K1-SB side sub hangs | 12 K2 per side rear hangs; 6 K3 front-fills; 20 A15 out-fills; typically 4 delay towers of 12 K1 over 4 K2 | 136 LA12X | Britannia Row |
 
-The club is a bar and restaurant by day and a stage at night, and its whole system runs off five amplifiers in a rack onstage.[^bas-psw-zebulon]
+The club is a bar and restaurant by day and a stage at night, and its whole system runs off five amplifiers in a rack onstage.[^bas-psw-zebulon] Clubs get [a chapter of their own](/clubs/).
 
 The theater tour carried little. Little Big Town's 30 dates in 2020 brought a small amount of PA, rented more where needed and otherwise used a different house system at each stop.[^bas-psw-lbt] The show's level was set in rehearsal, in a 1,000-seat theater in Nashville, to a C-weighted range of 95 to 106 dB - a working range for that show, not a measurement of record.[^bas-psw-lbt]
 
 A comedian needs a full arena system too. Theo Von's 2024 tour of arenas, many of them on college campuses, is spoken word, and it still carried 12 boxes a side with outfills, subs and front fills.[^bas-psw-theovon]
 
-The stadium grows outward more than upward. The Oasis main hang is 20 boxes a side; the delay towers behind it add 16 boxes each, there were six of them in Manchester, and where the roof allowed it the system added ring delays of eight to 11 further hangs.[^bas-usitt-oasis] The run was 41 stadium shows in 17 cities between July 4 and November 23, 2025.[^bas-usitt-oasis]
+The stadium grows outward more than upward. The Oasis counts come from L-Acoustics' own release about its boxes. The main hang is 20 boxes a side; the delay towers behind it add 16 boxes each, there were six of them in Manchester, and where the roof allowed it the system added ring delays of eight to 11 further hangs.[^bas-usitt-oasis] The run was 41 stadium shows in 17 cities between July 4 and November 23, 2025.[^bas-usitt-oasis]
 
 Digital is not compulsory at the top. The Chili Peppers' front-of-house console in 2022 was a Yamaha PM5000, an analog desk, and Green Day's stadium tour in 2024 mixed out front, most nights, on a Rupert Neve Designs 5088 analog console, with an Avid S6L on monitors.[^bas-psw-rhcp][^bas-usitt-greenday]
-
-The Oasis counts come from an L-Acoustics release, so they are the maker's list of its own boxes.
-
-Club systems have [a chapter of their own](/clubs/).
 
 ### Who owns the gear?
 

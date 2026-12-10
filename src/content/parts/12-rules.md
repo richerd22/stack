@@ -4,7 +4,7 @@
 
 ### Is there a legal decibel limit at concerts?
 
-In most of the world, no. A scan of the law in December 2018 found 18 legal instruments anywhere aimed at protecting audiences' hearing: 12 in Europe and six in cities or states in North and South America.[^foh-beach-ejph-2021] The authors' summary for the WHO Bulletin was that most countries have not introduced such rules.[^foh-beach-bullwho-2020]
+In most of the world, no. A scan of the law in December 2018 found 18 legal instruments anywhere aimed at protecting audiences' hearing: 12 in Europe and six in cities or states in North and South America.[^foh-beach-ejph-2021]
 
 What does exist comes in four strengths, and the difference matters more than the number attached:
 
@@ -95,7 +95,7 @@ The UK is the plainest case, because the regulator says so. The Health and Safet
 In the US the federal figures, 85 dBA recommended by NIOSH and 90 dBA enforced by OSHA, are workplace limits and not audience limits.[^foh-niosh-98-126] The two American city rules on record are about earplugs, not decibels:
 
 - **San Francisco** has required earplugs to be available in venues above a certain size since 2002.[^foh-beach-bullwho-2020]
-- **Minneapolis** passed an ordinance on April 11, 2014, effective April 19 and tied to the liquor license, covering about 185 bars and clubs with live music.[^foh-mpr-2014] Reports from the time differ on its reach: one written before the vote said it applied only where a free supply of plugs was provided to the venue, and one written after said live-music bars must offer them.[^foh-minnpost-2014][^foh-mpr-2014]
+- **Minneapolis** passed an ordinance on April 11, 2014, effective April 19 and tied to the liquor license, covering about 185 bars and clubs with live music.[^foh-mpr-2014] Its reach depends on which report you read: one from before the vote says it applied only where the venue was given a free supply of plugs, one from after says live-music bars must offer them.[^foh-minnpost-2014][^foh-mpr-2014]
 
 Jamaica's Noise Abatement Act of 1997 sets no decibel figure either. Its test is distance: sound that carries more than 100 m from its source and could reasonably annoy people nearby is restricted, and entertainment near homes, hotels or guest houses has to stop by 2 a.m.[^cul-moj-noise-act] The country's sound-system culture lives with that rule, and [the culture chapter](/culture/) tells that side.
 
@@ -134,9 +134,9 @@ Workplace law, and its numbers are lower. The person behind the bar and the pers
 | US, recommended | 85 dBA over eight hours, 3 dB exchange rate | NIOSH, 1998[^foh-niosh-98-126] |
 | US, enforceable | 90 dBA over eight hours, 5 dB exchange rate | OSHA[^foh-niosh-98-126] |
 
-The British and Irish figures are daily or weekly averages of a person's own exposure, not readings in the room.[^foh-hse-noise-regs][^foh-hsa-noise-of-music] The British regulations came into force on April 6, 2006, and the music and entertainment sectors were given two more years, until April 6, 2008.[^foh-hse-noise-regs]
+The British and Irish figures are daily or weekly averages of one person's own exposure, not readings in the room.[^foh-hse-noise-regs][^foh-hsa-noise-of-music] The British regulations came into force on April 6, 2006, and the music and entertainment sectors were given two more years, until April 6, 2008.[^foh-hse-noise-regs]
 
-Set those against the audience numbers and the gap is plain: a bartender working a British show is limited to 87 dB(A) across a working day, while the guidance for the crowd is 107.[^foh-hse-noise-regs][^foh-hse-event-noise] The two figures are measured differently, one at the ear with protection counted and one in the open room, which is how both can hold at once.
+Set those against the audience numbers and the gap is plain: a bartender working a British show is limited to 87 dB(A) across a working day, while the guidance for the crowd is 107.[^foh-hse-noise-regs][^foh-hse-event-noise] One is measured at the ear with protection counted, the other in the open room, which is how both can hold at once.
 
 ### Do venues follow the limits?
 

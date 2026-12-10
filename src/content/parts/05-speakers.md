@@ -30,9 +30,9 @@ A **horn** fixes the grip. It is a tapered flare between the driver and the open
 
 Because the amplifier was the scarce part. Early power amplifiers were limited to about 10 watts, and horn drivers with efficiencies "on the order of 20% to 30%" were the only way to turn 10 watts into a crowd-sized sound.[^spk-gander-eargle]
 
-It worked. In 1915 Pridham and Jensen's Magnavox, playing through phonograph horns, addressed a crowd reported as 50,000. A year later a Western Electric system covered 12,000 people with 18 loudspeakers.[^spk-gander-eargle] The rest of that story is in [the history chapter](/history/).
+It worked. In 1915 Pridham and Jensen's Magnavox, playing through phonograph horns, addressed a crowd reported as 50,000. A year later a Western Electric system covered 12,000 people with 18 loudspeakers.[^spk-gander-eargle] The rest of that story is in [the history](/history/).
 
-Two JBL engineers, M. Gander and J. Eargle, worked the arithmetic in a 1996 paper. One acoustic watt radiated evenly in every direction gives 109 dB at 1 meter. Their example: a 10-watt amplifier into a 30% efficient horn makes 3 acoustic watts, and a horn that concentrates the sound with a directivity index of 10 dB turns that into about 124 dB at 1 meter, or about 104 dB at 10 meters.[^spk-gander-eargle] It is a calculation, not a measurement, but it shows how far 10 watts could be stretched.
+Two JBL engineers, M. Gander and J. Eargle, ran the numbers in a 1996 paper. One acoustic watt radiated evenly in every direction gives 109 dB at 1 meter. Their example: a 10-watt amplifier into a 30% efficient horn makes 3 acoustic watts, and a horn that concentrates the sound with a directivity index of 10 dB turns that into about 124 dB at 1 meter, or about 104 dB at 10 meters.[^spk-gander-eargle] That is arithmetic on paper, but it shows how far 10 watts could be stretched.
 
 Then the watts got cheap. Amplifier power rose with hi-fi through the mid-1950s and 1960s, and by the early 1970s ported cabinets with cones facing straight out had come to dominate the low frequencies.[^spk-gander-eargle] D.B. Keele summed up what was left of the case for bass horns in 1976: "if one has a lot of space, not much money to spend on drivers and amplifiers, and lots of cheap labor - build a horn."[^spk-gander-eargle]
 
@@ -54,9 +54,9 @@ A driver in free air makes two sounds, one off the front of the cone and one off
 | **Vented** (bass reflex, ported) | A port tuned by its area and length adds output near the tuning frequency | 24 dB per octave | About 3 dB more efficient than a sealed box of the same volume; needs a high-pass filter to protect the driver below tuning |
 | **Band-pass** | Driver sits inside, between two chambers; sound leaves only through a port | 12 dB per octave each side (single-vented), 24 dB on the low side (dual-vented) | Up to about 8 dB more level inside its band, low cone movement, driver is shielded; large, heavy, hard to tune |
 
-All of that is from a QSC engineer's 2022 explainer, and so is the rule that sits under the table: for all three types, efficiency scales with the volume of the box. A small cabinet needs more power than a big one to make the same output.[^spk-qsc-enclosures] The vented box's 3 dB is worth more than it sounds: the same output for about half the amplifier power.[^spk-qsc-enclosures]
+One rule sits under the whole table: for all three types, efficiency scales with the volume of the box, so a small cabinet needs more power than a big one to make the same output.[^spk-qsc-enclosures] The vented box's 3 dB is worth more than it sounds - the same output for about half the amplifier power.[^spk-qsc-enclosures]
 
-Edgar Villchur's sealed "acoustic suspension" design reached the public as the Acoustic Research AR-1, unveiled at the New York Audio Fair in the fall of 1954.[^spk-x-stereophile-villchur]
+The sealed box has its own landmark. Edgar Villchur's "acoustic suspension" design reached the public as the Acoustic Research AR-1, unveiled at the New York Audio Fair in the fall of 1954.[^spk-x-stereophile-villchur]
 
 The fourth type is the bass horn folded up inside a cabinet so that it fits in a truck. Martin Audio says its founder, Dave Martin, "defined the folded horn-loaded bass cabinet principle" in the early 1970s; the boxes became known as bass bins.[^spk-martin-about][^spk-martin-fifty]
 
@@ -64,7 +64,7 @@ The fourth type is the bass horn folded up inside a cabinet so that it fits in a
 
 The landmark is a 1967 box from Elkhart, Indiana. Crown had been founded there in 1947 by Clarence and Ruby Moore as the International Radio and Electronics Corporation, and its DC300 is credited with launching the era of the modern high-power amplifier.[^spk-harman-crown][^spk-mix-dc300]
 
-How powerful it was depends on who is asked and into what load. Harman, Crown's owner since 2000, gives 150 watts per channel.[^spk-harman-crown] Mix gives 340 watts per channel into 4 ohms.[^spk-mix-dc300] Mix adds the details a crew cared about: four rack spaces, about 40 lb, built-in thermal protection, and an original price of $685 - under what the magazine calls the "magic" $1 per watt.[^spk-mix-dc300]
+How powerful it was depends on who is asked and into what load. Harman, Crown's owner since 2000, gives 150 watts per channel.[^spk-harman-crown] Mix gives 340 watts per channel into 4 ohms, along with the details a crew cared about: four rack spaces, about 40 lb, built-in thermal protection, and an original price of $685 - under what the magazine calls the "magic" $1 per watt.[^spk-mix-dc300]
 
 Crown later ran an ad about a 1973 truck rollover in Michigan that left a load of DC 300A amplifiers in a muddy field for about four and a half hours. In the ad's telling, they worked afterward.[^spk-mix-dc300]
 
@@ -91,7 +91,7 @@ Powersoft, founded in Florence in 1995 by Luca Lastrucci, Claudio Lastrucci and 
 
 ### Why put the amplifier inside the speaker?
 
-Put the amplifier in the cabinet and the speaker only ever meets the amplifier it was designed around. Meyer Sound, of Berkeley, California, dates its move to 1989, when the HD-1 studio monitor became "the company's first truly self-powered product", and the MSL-4 followed as "Meyer Sound's first self-powered, high-level sound reinforcement loudspeaker".[^spk-meyer-about] Meyer's own history dates the MSL-4 to 1995.[^spk-meyer-about]
+Put the amplifier in the cabinet and the speaker only ever meets the amplifier it was designed around. Meyer Sound, of Berkeley, California, made the move in 1989 with the HD-1 studio monitor, "the company's first truly self-powered product". In 1995 the MSL-4 brought the idea to the big rigs as "Meyer Sound's first self-powered, high-level sound reinforcement loudspeaker".[^spk-meyer-about]
 
 The same idea reached portable speakers in the same years: the JBL EON in 1995 and the RCF ART 300-A in 1996.[^spk-x-ld-eon][^spk-rcf-timeline]
 

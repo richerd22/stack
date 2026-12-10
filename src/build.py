@@ -241,12 +241,12 @@ MODULES = {**{d["key"]: (lambda d=d: m_dataset(d)) for d in DATASETS}, "timeline
 
 def modules(h):
     def rep(m):
-        k = m.group(1).strip()
+        k = m.group(1).strip().lower()
         if k not in MODULES:
             sys.exit(f"unknown module {k}")
         return MODULES[k]()
-    h = re.sub(r"<p>\[\[MODULE:([a-z]+)\]\]</p>", rep, h)
-    return re.sub(r"\[\[MODULE:([a-z]+)\]\]", rep, h)
+    h = re.sub(r"<p>\[\[MODULE:([A-Za-z]+)\]\]</p>", rep, h)
+    return re.sub(r"\[\[MODULE:([A-Za-z]+)\]\]", rep, h)
 
 
 # ------------------------------------------------------------ render sections

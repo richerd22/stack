@@ -177,7 +177,7 @@
   "title": "How a loudspeaker works",
   "short": "A loudspeaker is a coil of wire in a magnet's field, glued to a cone. Current moves the coil, the coil moves the cone, the cone moves air. Everything else - horns, boxes, ports, amplifiers, processing - exists because a cone on its own is bad at that last step, and for the first half-century of public address there were only about 10 watts to do it with.",
   "url": "https://stack.cold.fyi/speakers/",
-  "words": 2322,
+  "words": 2542,
   "sources": [
    121,
    122,
@@ -262,7 +262,7 @@
   "title": "The famous rooms and the people who built them",
   "short": "Much of the club sound system was worked out in New York from about 1965 by a few obsessives: a defense engineer who hung tweeters from a ceiling because a party host told him to, and a carpenter who used a nightclub as his test bench. A second line runs from a failed amplifier at the first Glastonbury to stacks in Berlin, New York and Ibiza. The record of who installed what is patchy. Some rooms have a published parts list, and others have only the memories of the people who played them.",
   "url": "https://stack.cold.fyi/clubs/",
-  "words": 3054,
+  "words": 4807,
   "sources": [
    170,
    171,
@@ -419,7 +419,7 @@
   "title": "The rules: noise limits around the world",
   "short": "Most countries have no law on how loud a show may be for the people inside it. A 2018 count found 18 legal instruments worldwide, 12 of them in Europe. Where limits exist, most of the figures sit between 99 and 103 dB(A), but each is averaged over a different length of time and measured at a different spot, so the numbers do not compare as neatly as they look. The rules for the neighbors outside, and for the crew working the show, are separate sets with numbers of their own.",
   "url": "https://stack.cold.fyi/rules/",
-  "words": 2276,
+  "words": 3389,
   "sources": [
    69,
    223,

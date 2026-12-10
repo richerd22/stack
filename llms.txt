@@ -2,7 +2,7 @@
 
 > An independent, cited field guide to how sound systems work: every box in the chain, the Wall of Sound, Jamaican sound system culture, why bass goes through walls, the line array, the famous rooms, the desk and the noise limits.
 
-Independent cited field guide, 30,284 words, 289 sources, updated December 2026. Independent. Not affiliated with any manufacturer, sound company, venue, artist or agency. General information, not medical, legal or safety advice.
+Independent cited field guide, 33,370 words, 289 sources, updated December 2026. Independent. Not affiliated with any manufacturer, sound company, venue, artist or agency. General information, not medical, legal or safety advice.
 
 ## Sections
 - [What a sound system is](https://stack.cold.fyi/basics/): A sound system does three things in a row: it turns sound into an electrical signal, makes that signal bigger, and turns it back into sound pointed at people. Bell engineers described it that way in 1923, and a stadium rig still works that way with more boxes at every step. Most tours do not own those boxes. They hire them from sound companies, and one of those companies, Clair Global, has bought at least eight other firms since 2000.

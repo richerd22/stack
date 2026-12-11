@@ -27,6 +27,8 @@ Independent cited field guide, 32,895 words, 287 sources, updated December 2026.
 
 ## Sister guides
 - https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
 - https://run.cold.fyi/ - The Run: how touring works
 - https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
 - https://finale.cold.fyi/ - The Finale: how fireworks work

@@ -271,6 +271,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -420,7 +421,7 @@ def hub():
 <p class="dek">How a sound system works, box by box: the Kingston lawns and the Wall of Sound, why bass goes through walls, what the line array changed, the rooms people cross oceans for, the desk in the middle of the floor and what 100 decibels does to an ear.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start at the source</a><a href="/systems/">Famous systems</a><a href="/limits/">Noise limits by country</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""

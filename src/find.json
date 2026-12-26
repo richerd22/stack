@@ -1,0 +1,149 @@
+{
+ "name": "The Stack",
+ "titles": {
+  "array": "Line arrays explained, and what came after",
+  "bass": "Why bass behaves differently: subs, power alley, stacking",
+  "clubs": "Famous club sound systems: Paradise Garage, Berghain, fabric",
+  "culture": "Sound system culture, from Kingston to London",
+  "desk": "Front of house, monitors and in-ears: who mixes a concert",
+  "history": "PA history: from the megaphone to the Wall of Sound",
+  "rooms": "Why the same sound system sounds different in every room",
+  "rules": "Concert noise limits around the world, explained",
+  "world": "Street sound systems: picó, sonidero, teknival, sound horeg",
+  "loudness": "Decibels, concerts and your hearing"
+ },
+ "noticed": [
+  [
+   "My ears rang all night",
+   "/loudness/#how-common-are-hearing-loss-and-tinnitus"
+  ],
+  [
+   "The speakers hang in a curve",
+   "/array/#why-do-line-arrays-hang-in-a-curve"
+  ],
+  [
+   "The neighbors only hear thump",
+   "/rooms/#why-do-the-neighbors-only-hear-the-bass"
+  ],
+  [
+   "It's louder in the middle",
+   "/bass/#why-is-the-bass-louder-in-the-middle-of-the-floor"
+  ],
+  [
+   "The mic screamed",
+   "/desk/#why-does-a-microphone-squeal"
+  ],
+  [
+   "I felt it before I heard it",
+   "/bass/#can-you-feel-a-sound-you-cannot-hear"
+  ],
+  [
+   "There are speakers halfway back",
+   "/desk/#why-do-delay-towers-need-a-delay"
+  ],
+  [
+   "Why is the desk in the crowd?",
+   "/desk/#what-is-front-of-house-and-why-is-the-mixing-desk-out-in-the-crowd"
+  ],
+  [
+   "The dance stopped at 2 am",
+   "/culture/#why-do-kingston-dances-stop-at-2-a-m"
+  ],
+  [
+   "Nobody could hear the Beatles",
+   "/history/#why-couldn-t-anyone-hear-the-beatles-at-shea-stadium"
+  ],
+  [
+   "The floor is shaking",
+   "/clubs/#why-does-the-floor-at-fabric-shake"
+  ],
+  [
+   "A bar where nobody talks",
+   "/rooms/#what-is-a-jazz-kissa"
+  ]
+ ],
+ "headings": {
+  "basics": {
+   "who-owns-the-gear": "Who owns the sound system at a concert?",
+   "how-big-is-the-business": "How big is the concert sound business?"
+  },
+  "loudness": {
+   "how-long-is-too-long": "How long is too long at a loud concert?"
+  },
+  "rules": {
+   "what-about-the-neighbors": "What about the neighbors' noise limits?",
+   "who-protects-the-crew": "Who protects the crew's hearing?"
+  },
+  "clubs": {
+   "which-makers-followed": "Which club sound system makers followed?"
+  },
+  "rooms": {
+   "what-does-diffusion-do": "What does diffusion do to sound?"
+  },
+  "speakers": {
+   "who-makes-all-this": "Who makes concert loudspeakers?",
+   "what-does-the-dsp-do": "What does a speaker's DSP do?",
+   "what-does-the-box-do": "What does a speaker's box do?"
+  },
+  "culture": {
+   "what-is-the-set": "What is \"the set\" in sound system culture?",
+   "where-can-the-history-be-seen": "Where can you see sound system history?"
+  }
+ },
+ "also": {
+  "desk": {
+   "why-does-a-microphone-squeal": "feedback squeal howl"
+  },
+  "loudness": {
+   "how-common-are-hearing-loss-and-tinnitus": "tinnitus ringing ears"
+  }
+ },
+ "nextdoor": {
+  "bass": [
+   {
+    "at": "why-does-bass-sound-different-in-every-spot-indoors",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/basics/#why-can-i-hear-bass-through-my-wall-but-not-voices",
+    "text": "Why can I hear bass through my wall but not voices?"
+   }
+  ],
+  "loudness": [
+   {
+    "at": "how-common-are-hearing-loss-and-tinnitus",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/health/#does-tinnitus-from-a-concert-go-away",
+    "text": "Does tinnitus from a concert go away?"
+   }
+  ],
+  "desk": [
+   {
+    "at": "why-does-a-microphone-squeal",
+    "name": "The Mic",
+    "url": "https://mic.cold.fyi/stage/#what-causes-microphone-feedback-and-how-do-engineers-stop-it",
+    "text": "What causes microphone feedback, and how do engineers stop it?"
+   }
+  ],
+  "culture": [
+   {
+    "at": "who-was-king-tubby",
+    "name": "The Tape",
+    "url": "https://tape.cold.fyi/studio/#how-do-tape-echo-machines-work",
+    "text": "How do tape echo machines work?"
+   },
+   {
+    "at": "what-is-a-dubplate",
+    "name": "The Horn",
+    "url": "https://horn.cold.fyi/dj/#what-was-the-first-record-with-an-air-horn-on-it",
+    "text": "What was the first record with an air horn on it?"
+   }
+  ],
+  "speakers": [
+   {
+    "at": "what-is-a-compression-driver-and-why-put-a-horn-on-it",
+    "name": "The Organ",
+    "url": "https://organ.cold.fyi/hammond/#what-is-a-leslie-speaker",
+    "text": "What is a Leslie speaker?"
+   }
+  ]
+ }
+}
